@@ -1,0 +1,1366 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مفاهيم — الرغبة والمجتمع · أرشيف البكالوريا الكامل</title>
+<meta name="description" content="أرشيف كامل لمفهومي الرغبة والمجتمع في منهاج البكالوريا المغربية: كل موضوع مقروء من الألف إلى الياء، ثم شهادات الفلاسفة — أفلاطون، سبينوزا، فرويد، هوبز، ابن خلدون، روسو، فيبر، هايدغر وغيرهم.">
+<meta property="og:title" content="مفاهيم — الرغبة والمجتمع">
+<meta property="og:description" content="المنهاج كله، من الألف إلى الياء: الدروس النظرية الكاملة وملفات الفلاسفة، بتصميم أرشيفي سينمائي.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%2314110c'/%3E%3Cpath d='M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4' stroke='%23c1272d' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#14110c;--ink2:#0d0b08;--paper:#eae3d3;--acc:#c1272d;--fa:'Amiri',serif;--fp:'IBM Plex Sans Arabic',sans-serif}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto}
+body{background:var(--ink);color:var(--paper);font-family:var(--fa);font-size:19.5px;line-height:1.95;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--acc);color:var(--paper)}
+::-webkit-scrollbar{width:9px}::-webkit-scrollbar-track{background:var(--ink2)}::-webkit-scrollbar-thumb{background:#4a4438;border:2px solid var(--ink2)}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+[data-th="ink"]{--bg:#14110c;--fg:#e6dfcd;--ac:#c1272d;--dim:rgba(230,223,205,.52);--hair:rgba(230,223,205,.14)}
+[data-th="paper"]{--bg:#eae3d3;--fg:#191510;--ac:#8e2b14;--dim:rgba(25,21,16,.55);--hair:rgba(25,21,16,.16)}
+section{position:relative;background:var(--bg);color:var(--fg)}
+.ui{font-family:var(--fp);font-weight:400;font-size:11px;color:var(--dim)}
+#grain{position:fixed;inset:-40px;z-index:500;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='180' height='180' filter='url(%23n)'/></svg>");animation:grain 7s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-18px,12px)}40%{transform:translate(12px,-20px)}60%{transform:translate(-14px,-14px)}80%{transform:translate(16px,18px)}100%{transform:translate(0,0)}}
+/* ===== المؤشر ===== */
+#cursor{position:fixed;top:0;left:0;z-index:600;pointer-events:none;display:none}
+@media(pointer:fine){body,a,button,input,label{cursor:none}#cursor{display:block}}
+#cursor .c-dot{position:absolute;top:-3px;left:-3px;width:6px;height:6px;border-radius:50%;background:var(--acc)}
+#cursor .c-ring{position:absolute;top:-17px;left:-17px;width:34px;height:34px;border:1px solid rgba(193,39,45,.55);border-radius:50%;transform:scale(.35);opacity:0}
+#cursor .c-label{font-family:var(--fp);font-weight:500;font-size:10px;color:#fff;background:var(--acc);padding:3px 10px;border-radius:20px;opacity:0;white-space:nowrap}
+/* ===== اللودر ===== */
+#loader{position:fixed;inset:0;z-index:400;display:flex}
+.l-col{flex:1;background:var(--ink2)}
+.l-center{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.l-aph{font-family:var(--fa);font-weight:700;font-size:clamp(46px,7.5vw,116px);color:var(--paper);line-height:1.05}
+.l-aph-sub{display:block;margin-top:12px;font-family:var(--fp);font-weight:300;font-size:12px;color:rgba(230,223,205,.55)}
+.l-count{position:absolute;bottom:5vh;right:5vw;font-family:var(--fp);font-weight:600;font-size:clamp(44px,7vw,104px);color:var(--paper);font-variant-numeric:tabular-nums}
+.l-count i{font-style:normal;font-size:.28em;font-weight:300;color:rgba(230,223,205,.5);vertical-align:middle}
+.l-tag{position:absolute;bottom:5vh;left:5vw;font-family:var(--fp);font-weight:300;font-size:11px;color:rgba(230,223,205,.55)}
+/* ===== الشريط العلوي ===== */
+#topbar{position:fixed;top:0;left:0;right:0;z-index:90;display:flex;align-items:center;justify-content:space-between;padding:18px 30px;mix-blend-mode:difference;color:#eae3d3}
+.brand{display:flex;align-items:center;gap:11px}
+.brand svg{width:16px;height:16px}
+.brand b{font-family:var(--fa);font-weight:700;font-size:21px}
+.brand span{font-family:var(--fp);font-weight:300;font-size:10px;color:rgba(234,227,211,.6)}
+#topnav{display:flex;gap:22px}
+#topnav a{font-family:var(--fp);font-weight:400;font-size:12px;position:relative;padding-bottom:3px}
+#topnav a::after{content:"";position:absolute;bottom:0;right:0;left:100%;border-bottom:1px solid #eae3d3;transition:left .35s cubic-bezier(.7,0,.2,1)}
+#topnav a:hover::after{left:0}
+.tb-btn{font-family:var(--fp);font-weight:400;font-size:11.5px;border:1px solid rgba(234,227,211,.5);padding:8px 16px;background:none;color:#eae3d3;transition:.3s}
+.tb-btn:hover{border-color:#eae3d3}
+#progress{position:fixed;top:0;right:0;height:2px;width:100%;background:var(--acc);transform:scaleX(0);transform-origin:right;z-index:95}
+/* ===== البطل ===== */
+#hero{min-height:100svh;background:var(--ink);overflow:hidden;display:flex;align-items:flex-end}
+#river{position:absolute;inset:0;width:100%;height:100%}
+.h-frame{position:absolute;inset:16px;border:1px solid rgba(230,223,205,.14);pointer-events:none}
+.h-meta{position:absolute;top:100px;left:6vw;right:6vw;display:flex;justify-content:space-between;font-family:var(--fp);font-weight:300;font-size:11px;color:rgba(230,223,205,.6)}
+.h-block{position:relative;z-index:2;padding:0 6vw 11vh;width:100%}
+.h-kicker{font-family:var(--fp);font-weight:500;font-size:12px;color:var(--acc);margin-bottom:2.6vw}
+.h-ar .ar-mask{display:block;overflow:hidden;padding-bottom:.08em}
+.h-ar .ar-line{display:block;will-change:transform;font-family:var(--fa);font-weight:700;font-size:clamp(58px,11.5vw,215px);line-height:1.14;color:var(--paper)}
+.h-line{font-family:var(--fp);font-weight:300;font-size:clamp(13px,1.3vw,17px);color:rgba(230,223,205,.72);margin-top:1.6vh}
+.h-line em{font-style:normal;color:var(--acc)}
+.h-sub{font-size:clamp(15px,1.25vw,19px);color:rgba(230,223,205,.62);max-width:74ch;margin-top:1.2vw}
+.h-cue{position:absolute;bottom:4.5vh;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-family:var(--fp);font-weight:300;font-size:10.5px;color:rgba(230,223,205,.55)}
+.h-cue .line{width:1px;height:44px;background:rgba(230,223,205,.5);transform-origin:top}
+/* ===== الشريط ===== */
+.marquee{background:var(--ink);border-top:1px solid rgba(230,223,205,.14);border-bottom:1px solid rgba(230,223,205,.14);overflow:hidden;padding:18px 0;position:relative;z-index:2}
+.mq-inner{display:flex;width:max-content;direction:ltr;animation:mq 42s linear infinite}
+.mq-set{display:flex;align-items:baseline;gap:2.4vw;padding-right:2.4vw;white-space:nowrap;direction:rtl}
+.mq-set .a{font-family:var(--fa);font-weight:700;font-size:25px;color:var(--paper)}
+.mq-set .e{font-family:var(--fp);font-weight:300;font-size:12px;color:var(--acc)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* ===== البيان ===== */
+#manifesto{padding:20vh 6vw 16vh}
+.mf-k{font-family:var(--fp);font-weight:500;font-size:11px;color:var(--ac);margin-bottom:4vh}
+.mf-text{font-size:clamp(21px,2.15vw,33px);line-height:2;max-width:46em}
+.mf-text b{color:var(--ac);font-weight:400}
+/* ===== المنهاج ===== */
+#notebook{padding:14vh 6vw 16vh;overflow:hidden}
+.nb-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:5vh;flex-wrap:wrap;gap:10px}
+.nb-head h2{font-family:var(--fa);font-weight:700;font-size:clamp(40px,6vw,92px);line-height:1}
+.nb-paper{position:relative;padding:9vh 5vw;border:1px solid var(--hair);background:repeating-linear-gradient(to bottom,transparent 0 40px,var(--hair) 40px 41px);background-color:color-mix(in srgb,var(--bg) 92%,#fff 8%)}
+.nb-paper::before{content:"";position:absolute;top:0;bottom:0;right:7vw;width:1px;background:var(--ac);opacity:.5}
+.nb-part{font-family:var(--fa);font-weight:700;font-size:clamp(24px,2.6vw,38px);color:var(--fg);margin:7vh 0 3vh}
+.nb-part:first-child{margin-top:0}
+.nb-part-sub{font-family:var(--fp);font-weight:300;font-size:11px;color:var(--dim);margin-top:-1vh;margin-bottom:1vh}
+.nb-row{position:relative;min-height:41px;display:flex;justify-content:flex-start;align-items:baseline;gap:1.4em;font-family:var(--fa);font-size:clamp(17px,1.6vw,24px);padding-right:1.5vw}
+.nb-row .lab{color:var(--ac);font-size:.82em;white-space:nowrap}
+.nb-row .en{font-family:var(--fp);font-weight:300;font-size:11px;color:var(--dim);white-space:nowrap;margin-right:auto;padding-right:2vw}
+/* ===== خريطة المحاور ===== */
+#axes{overflow:hidden}
+.ax-pin{height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.ax-label{position:absolute;top:9vh;right:6vw;left:6vw;display:flex;justify-content:space-between;font-family:var(--fp);font-weight:500;font-size:11px;color:var(--ac)}
+.ax-label .hint{color:var(--dim);font-weight:300}
+.ax-track{display:flex;align-items:center;height:100%;will-change:transform;padding-right:6vw}
+.ax-panel{position:relative;flex:0 0 auto;width:min(58vw,720px);padding:10vh 3.6vw 0;border-left:1px solid var(--hair);height:64vh;display:flex;flex-direction:column;justify-content:center}
+.ax-num{position:absolute;top:2vh;right:1.4vw;font-family:var(--fp);font-weight:300;font-size:clamp(70px,9vw,150px);line-height:1;color:var(--fg);opacity:.07}
+.ax-ar{font-family:var(--fa);font-weight:700;font-size:clamp(28px,3vw,46px);line-height:1.35;margin-bottom:.8vh}
+.ax-cat{font-family:var(--fp);font-weight:500;font-size:11px;color:var(--ac);margin-bottom:2vh}
+.ax-q{font-family:var(--fa);font-size:17px;line-height:1.95;max-width:48ch;color:var(--fg);opacity:.85}
+.ax-names{margin-top:3vh;display:flex;flex-wrap:wrap;gap:8px 20px}
+.ax-names span{font-family:var(--fp);font-weight:400;font-size:12px;color:var(--dim)}
+.ax-go{margin-top:3.2vh;font-family:var(--fp);font-weight:500;font-size:11px;color:var(--ac);background:none;border:1px solid var(--ac);padding:9px 16px;width:max-content;transition:.3s}
+.ax-panel:hover .ax-go{background:var(--ac);color:#fff}
+.ax-prog{position:absolute;bottom:7vh;right:6vw;left:6vw;height:1px;background:var(--hair)}
+.ax-prog i{display:block;height:100%;background:var(--ac);transform:scaleX(0);transform-origin:right}
+/* ===== السجل ===== */
+#register{padding:16vh 6vw 18vh;overflow:hidden;position:relative}
+#reg-ghost{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:var(--fa);font-weight:700;font-size:17vw;color:var(--fg);opacity:0;pointer-events:none;white-space:nowrap;z-index:0}
+.rg-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:5vh;position:relative;z-index:2;flex-wrap:wrap;gap:10px}
+.rg-head h2{font-family:var(--fa);font-weight:700;font-size:clamp(40px,6vw,92px);line-height:1}
+.rg-row{position:relative;z-index:2;display:grid;grid-template-columns:4.5ch 1.05fr 1.25fr 1fr 30px;gap:1.6vw;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--hair);transition:padding .35s cubic-bezier(.7,0,.2,1)}
+.rg-row:first-of-type{border-top:1px solid var(--hair)}
+.rg-row:hover{padding-right:1.6vw}
+.rg-no{font-family:var(--fp);font-weight:500;font-size:11.5px;color:var(--ac)}
+.rg-name{font-family:var(--fa);font-weight:700;font-size:clamp(19px,2vw,30px);line-height:1.2}
+.rg-sub{font-family:var(--fa);font-size:15px;color:var(--dim)}
+.rg-ax{font-family:var(--fp);font-weight:300;font-size:11px;color:var(--dim)}
+.rg-arr{font-family:var(--fp);color:var(--ac);transition:transform .3s}
+.rg-row:hover .rg-arr{transform:translate(-5px,-5px)}
+.rg-row.is-card .rg-name::after{content:"＋";font-family:var(--fp);font-weight:400;font-size:.55em;color:var(--ac);vertical-align:.5em;margin-right:.5em}
+/* ===== رؤوس الأقسام ===== */
+.part-head{padding:18vh 6vw 10vh}
+.p-no{font-family:var(--fp);font-weight:500;font-size:12px;color:var(--ac)}
+.p-name{font-family:var(--fa);font-weight:700;font-size:clamp(60px,12vw,225px);line-height:1.15;margin:2vh 0}
+.p-name .ar-mask{display:block;overflow:hidden;padding-bottom:.1em}
+.p-name .ar-line{display:block;will-change:transform}
+.p-sub{font-family:var(--fa);font-size:clamp(16px,1.8vw,26px);color:var(--dim)}
+.ps-block{padding:0 6vw 12vh;max-width:1150px}
+.qstrip{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5vw;margin:2vh 0 3vh}
+.qs{border-right:1px solid var(--ac);padding-right:18px}
+.qs blockquote{font-family:var(--fa);font-weight:700;font-size:clamp(18px,1.7vw,25px);line-height:1.8;color:var(--fg)}
+.qs figcaption{font-family:var(--fp);font-weight:400;font-size:11px;color:var(--dim);margin-top:10px}
+.qs figcaption span{color:var(--ac)}
+@media(max-width:800px){.qstrip{grid-template-columns:1fr}}
+.ps-tag{font-family:var(--fp);font-weight:500;font-size:11px;color:var(--ac);margin-bottom:2vh}
+.ps-ar{font-family:var(--fa);font-weight:700;font-size:clamp(30px,3.4vw,52px);line-height:1.4;margin-bottom:1.5vh}
+.ps-note{font-family:var(--fp);font-weight:300;font-size:12px;color:var(--dim);margin-bottom:3vh}
+/* ===== الدرس ===== */
+.lect{margin:0 0 8vh;max-width:920px}
+.l-k{font-family:var(--fp);font-weight:500;font-size:11px;color:var(--ac);margin-bottom:3vh}
+.lg{margin-bottom:4.5vh}
+.plab{font-family:var(--fp);font-weight:500;font-size:10.5px;color:var(--ac);display:block;margin-bottom:12px}
+.t-ar{font-family:var(--fa);font-size:clamp(18.5px,1.6vw,24.5px);line-height:2.1;margin-bottom:1.4em;max-width:42em;color:var(--fg)}
+/* ===== المحور ===== */
+.axis{padding:10vh 6vw 6vh;border-top:1px solid var(--hair)}
+.a-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:1.4vw 2.4vw;margin-bottom:4vh}
+.a-no{font-family:var(--fp);font-weight:500;font-size:12px;color:var(--ac)}
+.a-ar{font-family:var(--fa);font-weight:700;font-size:clamp(32px,3.8vw,58px);line-height:1.3}
+.a-q{width:100%;font-family:var(--fa);font-size:17.5px;line-height:1.95;color:var(--dim);max-width:74ch}
+.a-q b{color:var(--ac);font-weight:400}
+/* ===== الملفات الكبرى ===== */
+.d-label{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin:7vh 0 3vh;flex-wrap:wrap}
+.d-label .t{font-family:var(--fp);font-weight:500;font-size:11px;color:var(--ac)}
+.d-label .s{font-family:var(--fp);font-weight:300;font-size:11px;color:var(--dim)}
+.dossier{position:relative;padding:12vh 6vw 10vh;overflow:hidden}
+.dossier .slash{position:absolute;top:0;left:6vw;right:6vw;height:1px;background:var(--hair);transform:scaleX(0);transform-origin:right}
+.d-no{font-family:var(--fp);font-weight:500;font-size:12px;color:var(--ac)}
+.d-sub{font-family:var(--fa);font-size:17px;color:var(--dim);margin-right:1.4em}
+.d-name{font-family:var(--fa);font-weight:700;font-size:clamp(46px,8vw,150px);letter-spacing:0;line-height:1.05;margin:2.5vh 0 3vh}
+.d-name .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em}
+.d-name .wi{display:inline-block;will-change:transform}
+.d-meta{display:flex;flex-wrap:wrap;gap:1.2vw 3.4vw;font-family:var(--fp);font-weight:300;font-size:11.5px;color:var(--dim);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:14px 0;margin-bottom:6vh}
+.d-meta b{color:var(--fg);font-weight:500}
+.d-essence{font-family:var(--fa);font-size:clamp(20px,2.1vw,31px);line-height:1.7;max-width:34em;margin-bottom:7vh;position:relative;padding-top:3vh}
+.d-essence::before{content:"";position:absolute;top:0;right:0;width:56px;height:2px;background:var(--ac)}
+.d-body{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,.78fr);gap:6vw;align-items:start}
+.dossier.flip .d-body{grid-template-columns:minmax(280px,.78fr) minmax(0,1.6fr)}
+.dossier.flip .d-text{order:1}.dossier.flip .d-side{order:2}
+.d-text p{font-family:var(--fa);font-size:clamp(17px,1.3vw,19.5px);line-height:2;margin-bottom:2.2em;max-width:70ch}
+.d-text p:first-of-type::first-line{color:var(--ac)}
+.d-side{position:sticky;top:11vh}
+.d-quote{border-right:2px solid var(--ac);padding-right:22px;margin-bottom:4.5vh}
+.d-quote .qa{display:block;font-family:var(--fa);font-weight:700;font-size:21px;color:var(--fg);margin-bottom:12px;line-height:1.75}
+.d-quote .qsrc{display:block;font-family:var(--fp);font-weight:300;font-size:10px;color:var(--dim)}
+.d-side .s-lab{font-family:var(--fp);font-weight:400;font-size:11px;color:var(--dim);margin-bottom:14px}
+.d-terms{display:flex;flex-wrap:wrap;gap:10px}
+.stamp{font-family:var(--fp);font-weight:400;font-size:12px;border:1px solid var(--hair);color:var(--fg);background:none;padding:9px 14px;transition:.25s}
+.stamp:hover{background:var(--ac);border-color:var(--ac);color:#fff;transform:rotate(-2deg) translateY(-2px)}
+.d-bgno{position:absolute;bottom:-5vh;left:2vw;font-family:var(--fp);font-weight:300;font-size:26vw;line-height:1;color:var(--fg);opacity:.045;pointer-events:none;user-select:none}
+/* ===== الملفات القابلة للتوسيع ===== */
+.xc-group{margin:7vh 0 4vh}
+.xc-ghead{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:2.6vh;flex-wrap:wrap}
+.xc-ghead .t{font-family:var(--fp);font-weight:500;font-size:11px;color:var(--ac)}
+.xc-ghead .s{font-family:var(--fp);font-weight:300;font-size:11px;color:var(--dim)}
+.xc-all{font-family:var(--fp);font-weight:400;font-size:11px;color:var(--fg);background:none;border:1px solid var(--hair);padding:8px 14px;transition:.25s}
+.xc-all:hover{border-color:var(--ac);color:var(--ac)}
+.xcard{position:relative;border:1px solid var(--hair);background:color-mix(in srgb,var(--bg) 93%,#fff 7%);margin-bottom:12px;transition:border-color .35s}
+.xcard.open{border-color:color-mix(in srgb,var(--ac) 55%,transparent)}
+.xc-head{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px;width:100%;padding:22px 26px;background:none;border:none;color:var(--fg);text-align:right}
+.xc-no{font-family:var(--fp);font-weight:500;font-size:11.5px;color:var(--ac)}
+.xc-id{display:flex;flex-direction:column;gap:3px;min-width:0}
+.xc-name{font-family:var(--fa);font-weight:700;font-size:clamp(22px,2.2vw,32px);line-height:1.25}
+.xc-epi{font-family:var(--fa);font-size:15.5px;color:var(--dim)}
+.xc-plus{position:relative;width:34px;height:34px;border:1px solid var(--hair);flex:0 0 auto;transition:transform .45s cubic-bezier(.7,0,.2,1),border-color .3s}
+.xc-plus::before,.xc-plus::after{content:"";position:absolute;top:50%;left:50%;background:var(--ac);transition:background .3s}
+.xc-plus::before{width:13px;height:1.5px;transform:translate(-50%,-50%)}
+.xc-plus::after{width:1.5px;height:13px;transform:translate(-50%,-50%)}
+.xcard.open .xc-plus{transform:rotate(45deg);border-color:var(--ac)}
+.xc-body{height:0;overflow:hidden}
+.xc-inner{padding:8px 26px 30px}
+.xc-meta{display:flex;flex-wrap:wrap;gap:.8vw 2.6vw;font-family:var(--fp);font-weight:300;font-size:11px;color:var(--dim);border-top:1px dashed var(--hair);padding:16px 0 14px;margin-bottom:2.6vh}
+.xc-meta b{color:var(--fg);font-weight:500}
+.xc-quote{font-family:var(--fa);font-weight:700;font-size:20px;line-height:1.8;color:var(--fg);border-right:2px solid var(--ac);padding-right:18px;margin-bottom:3vh}
+.xc-quote cite{display:block;font-family:var(--fp);font-weight:300;font-style:normal;font-size:10px;color:var(--dim);margin-top:10px}
+.xc-inner p{font-family:var(--fa);font-size:17.5px;line-height:2;margin-bottom:1.6em;max-width:70ch}
+.xc-terms{display:flex;flex-wrap:wrap;gap:8px;margin-top:1vh}
+/* ===== الفاصل ===== */
+#interlude{background:var(--ink);color:var(--paper);min-height:90svh;display:flex;flex-direction:column;justify-content:center;padding:0 6vw;position:relative;overflow:hidden}
+.it-ar{font-family:var(--fa);font-weight:700;font-size:clamp(40px,9vw,150px);color:var(--paper);opacity:.08;position:absolute;top:10vh;left:6vw;line-height:1}
+.it-k{font-family:var(--fp);font-weight:500;font-size:11px;color:var(--acc);margin-bottom:3vh}
+.it-text{font-size:clamp(20px,2.3vw,36px);line-height:2;max-width:44em}
+.it-text b{color:var(--acc);font-weight:400}
+.it-sig{margin-top:5vh;font-family:var(--fp);font-weight:300;font-size:11px;color:rgba(230,223,205,.5)}
+/* ===== الخاتمة ===== */
+#coda{background:var(--ink);color:var(--paper)}
+.cd-inner{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:0 6vw}
+.cd-k{font-family:var(--fp);font-weight:500;font-size:11px;color:var(--acc);margin-bottom:4vh}
+.cd-quote{font-family:var(--fa);font-weight:700;font-size:clamp(30px,4.6vw,74px);line-height:1.6;max-width:26em}
+.cd-sig{margin-top:4vh;font-family:var(--fp);font-weight:300;font-size:11px;color:rgba(230,223,205,.5)}
+/* ===== المراجع ===== */
+#refs{padding:16vh 6vw 14vh}
+.rf-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:5vh;flex-wrap:wrap;gap:10px}
+.rf-head h2{font-family:var(--fa);font-weight:700;font-size:clamp(40px,6vw,92px);line-height:1}
+.rf-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 5vw}
+.rf-row{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--hair);transition:padding .3s}
+.rf-row:hover{padding-right:10px}
+.rf-row .who{font-family:var(--fa);font-weight:700;font-size:18px;white-space:nowrap}
+.rf-row .who i{font-style:normal;font-family:var(--fp);font-weight:300;font-size:10px;color:var(--ac);display:block}
+.rf-row .works{font-family:var(--fa);font-size:15.5px;color:var(--dim);line-height:1.8}
+.rf-note{margin-top:6vh;font-family:var(--fp);font-weight:300;font-size:11.5px;color:var(--dim);max-width:80ch;line-height:2}
+/* ===== الخاتمة الكبرى ===== */
+#colophon{background:var(--paper);color:var(--fg);padding:14vh 6vw 7vh}
+.co-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:6vw;align-items:end}
+.co-big{font-family:var(--fa);font-weight:700;font-size:clamp(56px,10vw,180px);line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--fg)}
+.co-note p{font-family:var(--fa);font-size:17.5px;line-height:2;max-width:60ch;margin-bottom:1.4em;color:var(--fg);opacity:.9}
+.co-links{display:flex;gap:26px;margin-top:3vh;font-family:var(--fp);font-weight:400;font-size:12px}
+.co-links a{color:var(--dim);transition:color .25s}.co-links a:hover{color:var(--ac)}
+.co-base{margin-top:8vh;padding-top:22px;border-top:1px solid var(--hair);display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-family:var(--fp);font-weight:300;font-size:10.5px;color:var(--dim)}
+/* ===== هيرميس ===== */
+#hermes{position:fixed;left:22px;bottom:22px;z-index:120}
+#h-launch{position:relative;width:56px;height:56px;border-radius:50%;background:var(--ink);border:1px solid rgba(234,227,211,.4);display:grid;place-items:center;color:var(--paper)}
+#h-launch svg{width:20px;height:20px}
+#h-launch::after{content:"";position:absolute;inset:-1px;border-radius:50%;border:1px solid rgba(193,39,45,.7);animation:ping 2.6s cubic-bezier(0,0,.2,1) infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.9}80%,100%{transform:scale(1.9);opacity:0}}
+#h-badge{position:absolute;top:-2px;right:-2px;width:16px;height:16px;border-radius:50%;background:var(--acc);color:#fff;font-family:var(--fp);font-size:9px;display:none;place-items:center}
+#h-badge.on{display:grid}
+#h-panel{position:fixed;left:22px;bottom:90px;width:min(412px,calc(100vw - 44px));height:min(640px,74vh);background:#161310;color:#e6dfcd;border:1px solid rgba(230,223,205,.16);display:none;flex-direction:column;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.hp-head{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid rgba(230,223,205,.14)}
+.hp-dot{width:7px;height:7px;border-radius:50%;background:#7da356;animation:blinkdot 2s infinite}
+@keyframes blinkdot{50%{opacity:.3}}
+.hp-title{font-family:var(--fa);font-weight:700;font-size:16px}
+.hp-title b{font-family:var(--fp);font-weight:400;font-size:10px;color:rgba(230,223,205,.5);margin-right:8px}
+.hp-sub{font-family:var(--fp);font-weight:300;font-size:10px;color:rgba(230,223,205,.4);margin-right:auto}
+.hp-close{background:none;border:none;color:rgba(230,223,205,.6);width:24px;height:24px;display:grid;place-items:center}
+.hp-close svg{width:12px;height:12px}
+.hp-chips{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;border-bottom:1px solid rgba(230,223,205,.14);scrollbar-width:none}
+.hp-chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;font-family:var(--fp);font-weight:400;font-size:12px;border:1px solid rgba(230,223,205,.22);background:none;color:rgba(230,223,205,.85);padding:7px 13px;transition:.25s}
+.chip:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+#h-msgs{flex:1;overflow-y:auto;padding:18px 16px;display:flex;flex-direction:column;gap:14px;scrollbar-width:thin}
+.m-user{align-self:flex-start;font-family:var(--fp);font-weight:400;font-size:13px;line-height:1.8;max-width:85%;border:1px solid rgba(230,223,205,.2);padding:9px 14px;color:rgba(230,223,205,.9)}
+.m-bot{max-width:94%}
+.m-head{font-family:var(--fp);font-weight:500;font-size:10px;color:var(--acc);margin-bottom:9px}
+.m-body{font-family:var(--fa);font-size:16px;line-height:1.9;color:rgba(230,223,205,.92)}
+.m-body .arx{display:block;font-weight:700;font-size:17px;margin-top:10px;color:var(--acc)}
+.m-body .caret{display:inline-block;width:8px;height:16px;background:var(--acc);vertical-align:-2px;margin-right:2px;animation:blinkdot 1s infinite}
+.m-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.m-typing{display:inline-flex;gap:5px;padding:4px 0}
+.m-typing i{width:5px;height:5px;border-radius:50%;background:var(--acc);animation:tdot 1.2s infinite}
+.m-typing i:nth-child(2){animation-delay:.18s}.m-typing i:nth-child(3){animation-delay:.36s}
+@keyframes tdot{0%,60%,100%{opacity:.2;transform:translateY(0)}30%{opacity:1;transform:translateY(-4px)}}
+.hp-input{display:flex;gap:0;border-top:1px solid rgba(230,223,205,.14)}
+#h-in{flex:1;background:none;border:none;outline:none;color:#e6dfcd;font-family:var(--fa);font-size:16px;padding:15px 16px}
+#h-in::placeholder{color:rgba(230,223,205,.35)}
+#h-send{background:none;border:none;border-right:1px solid rgba(230,223,205,.14);color:var(--acc);width:54px;display:grid;place-items:center}
+#h-send svg{width:17px;height:17px}
+/* ===== استجابة ===== */
+@media(max-width:1000px){.d-body,.dossier.flip .d-body{grid-template-columns:1fr}.dossier.flip .d-text{order:2}.dossier.flip .d-side{order:1}.d-side{position:static;margin-bottom:4vh}.ax-panel{width:84vw}.co-grid{grid-template-columns:1fr;gap:6vh}.rf-grid{grid-template-columns:1fr}}
+@media(max-width:900px){.rg-row{grid-template-columns:4.5ch 1fr 30px}.rg-sub,.rg-ax{display:none}.xc-head{padding:18px 18px;gap:12px}.xc-inner{padding:6px 18px 24px}}
+@media(max-width:720px){#topnav{display:none}.h-cue{display:none}.nb-row .en{display:none}.d-text p:first-of-type::first-line{color:inherit}#hermes{left:14px;bottom:14px}#h-panel{left:14px;bottom:78px}}
+@media(prefers-reduced-motion:reduce){.mq-inner,#h-launch::after,#grain{animation:none!important}*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div id="grain"></div>
+<div id="cursor"><div class="c-ring"></div><div class="c-dot"></div><div class="c-label"></div></div>
+
+<div id="loader">
+  <div class="l-col"></div><div class="l-col"></div><div class="l-col"></div><div class="l-col"></div><div class="l-col"></div>
+  <div class="l-center">
+    <div class="l-aph">مفاهيم<span class="l-aph-sub">الرغبة والمجتمع · أرشيف البكالوريا الكامل</span></div>
+    <div class="l-count"><span id="l-num">٠٠٠</span><i>من ١٠٠</i></div>
+    <div class="l-tag">من الألف إلى الياء</div>
+  </div>
+</div>
+
+<header id="topbar">
+  <a class="brand" href="#hero" data-anchor>
+    <svg viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1" stroke="currentColor" stroke-width="1.5"/></svg>
+    <b>مفاهيم</b><span>أرشيف البكالوريا</span>
+  </a>
+  <nav id="topnav">
+    <a href="#desire" data-anchor>الرغبة</a>
+    <a href="#society" data-anchor>المجتمع</a>
+    <a href="#roots" data-anchor>الجذور</a>
+    <a href="#register" data-anchor>السجل</a>
+    <a href="#refs" data-anchor>المراجع</a>
+    <a href="#notebook" data-anchor>المنهاج</a>
+  </nav>
+  <button id="h-open-top" class="tb-btn">هِرمِس · القاموس</button>
+</header>
+<div id="progress"></div>
+
+<main>
+  <section id="hero" data-th="ink">
+    <canvas id="river"></canvas>
+    <div class="h-frame"></div>
+    <div class="h-meta"><span>البكالوريا المغربية · وحدتا الفلسفة</span><span>الوحدة الأولى والثانية</span></div>
+    <div class="h-block">
+      <p class="h-kicker">مفهومان · محاورتان · ستة محاور · أربعة عشر درساً من الألف إلى الياء · ستة وثلاثون ملفاً فلسفياً</p>
+      <div class="h-ar"><span class="ar-mask"><span class="ar-line h-title-ar">الرغبة والمجتمع</span></span></div>
+      <p class="h-line">من <em>الجرة المثقوبة</em> إلى <em>العالم الذي صار صورة</em> — قراءة كاملة، موضوعاً موضوعاً</p>
+      <p class="h-sub">من لعبة الرغبة إلى رابطة الاجتماع: جرة أفلاطون المثقوبة، وكوبيديتاس سبينوزا، وبندول شوبنهاور، وأمنية فرويد التي لا تُقهر، وليفياثان هوبز، وعصبية ابن خلدون، وقفص فيبر الحديدي، وأجهزة ألتوسر، والعالم الذي صار صورة — كل موضوع يُقرأ من الألف إلى الياء أولاً، ثم يتكلم فلاسفته بأصواتهم.</p>
+    </div>
+    <div class="h-cue"><span>انزل</span><div class="line"></div></div>
+  </section>
+
+  <div class="marquee" data-th="ink"><div class="mq-inner" id="mq"></div></div>
+
+  <section id="manifesto" data-th="ink">
+    <p class="mf-k">§ ٠٠ · البيان</p>
+    <p class="mf-text" data-scrub>الفلسفةُ لا تبدأُ من الأجوبةِ بل من دفتر: سطرٌ مكتوبٌ بخطِّ اليد — «الرغبة والحاجة» — وفي هذا السطرِ المتواضعِ يُختزلُ وضعُ الإنسانِ كلُّه: كائنٌ يحتاجُ ويرغبُ ويريد، ولا بدَّ له أن يعيشَ مع غيره. يتبعُ هذا الأرشيفُ الدفترَ بوفاءٍ ويفسحُهُ بلا رحمة: كلُّ موضوعٍ يُشرَحُ أولاً من الألفِ إلى الياء، ثم يُفتحُ بابُ الشهاداتِ على الفلاسفةِ أنفسِهم — الملفاتُ الكبرى ممدودةً في ضوءٍ كامل، وملفاتُ الامتدادِ مطويةً تنتظرُ من يفتحُها. وبين الرغبةِ والمجتمعِ خيطٌ واحد: <b>الإنسانُ حيوانٌ لا يستطيعُ أن يرغبَ وحده</b> — والمنهاجُ، مقروءاً هكذا، يتوقفُ عن كونِه مادةَ امتحانٍ ليصيرَ ما كانَ سراً دائماً: خريطةَ كلِّ ما يطيعُ ويقاومُ فينا.</p>
+  </section>
+
+  <section id="notebook" data-th="paper">
+    <div class="nb-head">
+      <h2>المنهاج</h2>
+      <span class="ui">كما ورد في الدفتر · مفهومان، محاورتان، ستة محاور، وثلاثة جذور</span>
+    </div>
+    <div class="nb-paper" id="nb-paper"></div>
+  </section>
+
+  <section id="axes" data-th="paper">
+    <div class="ax-pin">
+      <p class="ax-label"><span>§ ٠٢ · خريطة الدفتر كاملة</span><span class="hint">انزل لتسافر عبر الخريطة — واضغط أي لوحة للنزول إليها</span></p>
+      <div class="ax-track" id="ax-track"></div>
+      <div class="ax-prog"><i id="ax-bar"></i></div>
+    </div>
+  </section>
+
+  <section id="register" data-th="paper">
+    <div id="reg-ghost"></div>
+    <div class="rg-head">
+      <h2>السجل</h2>
+      <span class="ui">فهرس الملفات · ٣٦ مدخلاً — مرِّر لتستحضر الاسم، واضغط لتنزل إلى الملف</span>
+    </div>
+    <div id="reg-list"></div>
+  </section>
+
+  <div id="parts-first"></div>
+
+  <section id="interlude" data-th="ink">
+    <div class="it-ar">الآخر</div>
+    <p class="it-k">فاصل · من الرغبة إلى المجتمع</p>
+    <p class="it-text" data-scrub>الرغبةُ لم تكن قط شأناً خاصاً: فالآخرُ الذي ترغبُه هو المجتمعُ الأول؛ اللغةُ صورتُها العلنية، والتبادلُ اقتصادُها، والعقدُ علاجُها. ومن لعبةِ الرغبةِ إلى رابطةِ الاجتماعِ تمتدُّ حجةٌ واحدة: <b>الإنسانُ حيوانٌ لا يرغبُ وحده</b> — والجزءُ الثاني من الدفترِ لا يفعلُ شيئاً غيرَ توسيعِ الدائرةِ حتى يصيرَ الثنائيُّ جمهوراً والشهوةُ مدينة.</p>
+    <p class="it-sig">— هيئة التحرير · القسم الثاني يفتتح الآن</p>
+  </section>
+
+  <div id="parts-rest"></div>
+
+  <section id="coda" data-th="ink">
+    <div class="cd-inner">
+      <p class="cd-k">§ ٠٤ · الخاتمة</p>
+      <p class="cd-quote" data-scrub>كلُّ ما هو رفيعٌ، بقدرِ صعوبتِه، نادرٌ.</p>
+      <p class="cd-sig">— باروخ سبينوزا، «الأخلاق»، الجزء الخامس، القضية الثانية وما يليها · ١٦٧٧م</p>
+    </div>
+  </section>
+
+  <section id="refs" data-th="paper">
+    <div class="rf-head">
+      <h2>المراجع</h2>
+      <span class="ui">كما وردت في آخر الوحدة · المكتبة التي يقوم عليها الأرشيف</span>
+    </div>
+    <div class="rf-grid" id="rf-grid"></div>
+    <p class="rf-note">هذه قائمةُ «المراجع الإضافية» كما تليها آخرَ الوحدة: الأعمالُ التي اقتُبس منها في الدروس والملفات، مرتبةً على حروفِ أسماءِ أصحابها. ومن أرادَ التوسعَ فل يجعلْها خريطةَ قراءتِه؛ ومن أرادَ الاختصارَ فليكتفِ من كلِّ فيلسوفٍ بنصٍّ واحدٍ — فالنصُّ الواحدُ المقروءُ بتأنٍّ خيرٌ من عشرةٍ تُقشَر.</p>
+  </section>
+</main>
+
+<footer id="colophon" data-th="paper">
+  <div class="co-grid">
+    <div class="co-big">مفاهيم</div>
+    <div class="co-note">
+      <p>يتبعُ هذا الأرشيفُ منهاجَ البكالوريا في الفلسفة — مفهومَ الرغبةِ ومفهومَ المجتمعِ بمحاورِهما الستةِ ومحاورتيهما، ومداخلَ الختامِ عن الحداثةِ والمهندسِ وأزمةِ العقل. كلُّ درسٍ نظريٍّ مكتوبٌ شرحاً كاملاً من الألفِ إلى الياء، وكلُّ فيلسوفٍ وردَ في الملفاتِ له نصُّهُ كاملاً: الملفاتُ الكبرى ممدودة، وملفاتُ الامتدادِ بطاقاتٌ تُفتحُ بضغطة. والأختامُ الهامشيةُ تفتحُ هِرمِس، محرِّكَ القاموس، متى قاومَك مصطلحٌ صعب.</p>
+      <p>صُمِّم هذا الأرشيف ليُقرأ كما تُقرأ الدفاتر: من أولِ سطرٍ إلى آخرِ ختم. الحركة بـ GSAP، والانسياب بـ Lenis، والخطوط من خزانة جوجل: أميري للنصّ، و«بلكس عربي» للهوامش.</p>
+      <div class="co-links">
+        <a href="#hero" data-anchor>العودة إلى النهر</a>
+        <a href="#register" data-anchor>الرجوع إلى السجل</a>
+        <a href="#refs" data-anchor>مراجعُ أخرى</a>
+      </div>
+    </div>
+  </div>
+  <div class="co-base">
+    <span>الرجوع إلى الجرة المثقوبة</span><span>أرشيفٌ واحدٌ · لا ينتهي عند آخر صفحة</span><span>أثينا ↔ فاس · ٢٠٢٥م</span>
+  </div>
+</footer>
+
+<div id="hermes">
+  <div id="h-panel">
+    <div class="hp-head">
+      <span class="hp-dot"></span>
+      <span class="hp-title">هِرمِس<b>قاموس الأرشيف</b></span>
+      <span class="hp-sub">متصل</span>
+      <button class="hp-close" id="h-close" aria-label="إغلاق">
+        <svg viewBox="0 0 12 12" fill="none"><path d="M1 1l10 10M11 1L1 11" stroke="currentColor" stroke-width="1.4"/></svg>
+      </button>
+    </div>
+    <div class="hp-chips" id="h-chips"></div>
+    <div id="h-msgs"></div>
+    <form class="hp-input" id="h-form">
+      <input id="h-in" type="text" autocomplete="off" placeholder="اسأل عن مصطلحٍ صعب…">
+      <button id="h-send" type="submit" aria-label="إرسال">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M18 10H3M9 4l-6 6 6 6" stroke="currentColor" stroke-width="1.6"/></svg>
+      </button>
+    </form>
+  </div>
+  <button id="h-launch" data-cursor="اسأل" aria-label="افتح قاموس هِرمِس">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1" stroke="currentColor" stroke-width="1.6"/></svg>
+    <span id="h-badge">١</span>
+  </button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+<script>
+/* ============================================================
+   مفاهيم — أرشيف البكالوريا الكامل
+   الوحدة الأولى: الرغبة · الوحدة الثانية: المجتمع · الجذور
+   ============================================================ */
+const $=(s,c=document)=>c.querySelector(s);
+const $$=(s,c=document)=>[...c.querySelectorAll(s)];
+const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const AR=n=>String(n).replace(/[0-9]/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+
+/* ================= دفتر المنهاج ================= */
+const NB=[
+ {t:'part',ar:'القسم الأول: مفهوم الرغبة',sub:'من الجرة المثقوبة إلى سخط الحضارة'},
+ {t:'row',lab:'الوضعية المشكلة',ar:'لعبة الرغبة',en:'أفلاطون · شوبنهاور · فرويد'},
+ {t:'row',lab:'المحور الأول',ar:'الرغبة والحاجة',en:'أفلاطون · سبينوزا · هوبز · شوبنهاور · فرويد'},
+ {t:'row',lab:'المحور الثاني',ar:'الرغبة والإرادة',en:'ديكارت · سبينوزا · شوبنهاور · نيتشه · برغسون'},
+ {t:'row',lab:'المحور الثالث',ar:'الرغبة والسعادة',en:'أبيقور · باسكال · كانط · شوبنهاور · فرويد'},
+ {t:'part',ar:'القسم الثاني: مفهوم المجتمع',sub:'من «هي وهو» إلى أجهزة الدولة'},
+ {t:'row',lab:'الوضعية المشكلة',ar:'هي وهو — حوار بين امرأة ورجل',en:'أفلاطون · هيغل · سارتر'},
+ {t:'row',lab:'المحور الأول',ar:'أسس المجتمع',en:'أرسطو · ابن خلدون · هوبز · روسو · لوك'},
+ {t:'row',lab:'المحور الثاني',ar:'الفرد والمجتمع',en:'دوركهايم · ماركس · تارد · فيبر · نيتشه'},
+ {t:'row',lab:'المحور الثالث',ar:'سلطة المجتمع',en:'مكيافيلي · روسو · فيبر · ألتوسر · مل'},
+ {t:'row',lab:'إضافة',ar:'معجم مصطلحات الوحدة والمراجع',en:'هِرمِس · قائمة المراجع'},
+ {t:'roots',ar:'جذور الفلسفة والحداثة',sub:'الأرضية التي تقوم عليها الوحدتان'},
+ {t:'row',lab:'ظهور الحداثة',ar:'العالم صار صورة — هايدغر',en:'هايدغر · موسكوفيتشي · أزمة العقل'},
+ {t:'row',lab:'ولادة المهندس',ar:'موسكوفيتشي',en:''},
+ {t:'row',lab:'أزمة العقل',ar:'أزمة الحداثة',en:''}
+];
+
+/* ================= الدروس النظرية — كل موضوع من الألف إلى الياء ================= */
+const LECT={
+'desire-concept':[
+`الرغبةُ، في أصلِ اللغةِ والاصطلاحِ، ميلُ النفسِ ونزوعُها إلى موضوعٍ غائبٍ تعتبرُه خيراً أو لذةً؛ فهي شعورٌ بنقصٍ أو فراغٍ يستهدفُ ملأَه، وحركةٌ من الداخلِ نحو الخارج، من الذاتِ نحو الموضوع. وقد اتخذت في تاريخِ الفلسفةِ مكانةً مركزيةً: فالنفسُ عند أفلاطون ثلاثيةٌ والقسمُ الشهويُّ فيها جشعٌ لا يهدأ، والرغبةُ عند سبينوزا هي ماهيةُ الإنسانِ نفسِه وطرُقُ بقائِه، وعند شوبنهاور التجسيدُ الفرديُّ لإرادةٍ عمياء تسري في الوجودِ كله، وعند فرويد «أمنيةٌ» لا تُقهر تشتغلُ في اللاوعي وتتحكمُ في الأحلامِ والأعراضِ والزلات. وهكذا ارتقتِ الرغبةُ من مفهومٍ نفسيٍّ ثانويٍّ إلى مفهومٍ أنثروبولوجيٍّ يؤسسُ فهمَ الإنسان: كائنٌ ناقصٌ بطبيعتِه، محكومٌ بالطلب.`,
+`وتثيرُ الرغبةُ إشكالاتٍ متراصةً: هل هي أصليةٌ في الإنسانِ أم مكتسبةٌ يصنعُها المجتمعُ والتربيةُ والإشهارُ؟ وهل هي حيويةٌ تنبعُ من الجسدِ أم رمزيةٌ تنبعُ من المعنى والنقصِ والخيال؟ وهل هي وعيٌ يُدرَكُ ويُدارُ أم لاوعيٌ يعملُ مقاصدَه من وراءِ ظهورنا؟ ثم السؤالُ الأخلاقيُّ الأكبر: هل الرغبةُ شرٌّ يجبُ كبحُه وتهذيبُه، أم طاقةٌ يجبُ تحريرُها وتوجيهُها؟ ومن هذه الأسئلةِ تنبثقُ محاورُ الوحدةِ الثلاثة: الرغبةُ والحاجةُ (ما حدودُ الرغبةِ بين الطبيعيِّ واللامحدود؟)، والرغبةُ والإرادةُ (من يقودُ من؟)، والرغبةُ والسعادةُ (هل يمكنُ لكائنٍ راغبٍ أن يكونَ سعيداً؟).`,
+`وتزدادُ الرغبةُ راهنيةً في الحضارةِ المعاصرة: فالمجتمعاتُ الاستهلاكيةُ صناعةٌ للرغباتِ قبل أن تكونَ صناعةً للأشياء؛ فالإشهارُ يوقظُ النقصَ ويصنعُه ثم يبيعُ دواءَه، والسوقُ تحوِّلُ الرغبةَ من شأنٍ وجوديٍّ إلى محركٍ اقتصادي. وبذلك يعودُ سؤالُ الدفتر — من يحكمُ الرغبة: الحاجةُ أم الإرادةُ أم السوقُ؟ — سؤالاً مزدوجاً: نظرياً في ميتافيزيقا الإنسان، وعملياً في تدبيرِ الحياةِ اليومية. وبهذا الاتساعِ يصيرُ مفهومُ الرغبةِ البابَ الذي تدخلُ منه الوحدةُ كلُّها إلى أعمقِ أسئلتها.`],
+
+'desire-game':[
+`محاورةُ «لعبة الرغبة» تمثلُ المفهومَ تمثيلاً حياً: فالرغبةُ علاقةٌ لعبيةٌ فيها طلبٌ وإغراءٌ وصدٌّ وترددٌ وانتظار؛ واللعبُ هنا ليس عبثاً بل بنيةٌ لها قواعدُها: من يطلبُ ومن يُطلَب، ما الذي يُباحُ وما الذي يُمنَع، متى تُشتاقُ الرغبةُ ومتى تُحبَط. وتكشفُ اللعبةُ أن الرغبةَ ليست خطاً مستقيماً من نقصٍ إلى إشباعٍ يلغي النقص، بل دائرةٌ تدور: كلُّ إشباعٍ يعيدُ فتحَ النقص، وكلُّ حصولٍ يولِّدُ رغبةً جديدة؛ فاللاعبُ لا يخرجُ من اللعبةِ إلا ليعودَ إليها.`,
+`وتلتقي المحاورةُ مع أعمقِ نصوصِ التقليد: فجرةُ أفلاطونِ المثقوبةُ التي لا تمتلئُ مهما أُفرغَ فيها، وبندولُ شوبنهاور الذي يتأرجحُ بين ألمِ الطلبِ ومللِ الحصول، وأمنيةُ فرويد التي لا تُقهرُ وتعودُ في الحلمِ والعرض. كما تكشفُ اللعبةُ بعدَها الاجتماعي: فنحنُ نرغبُ في ما يُرغَبُ فيه؛ الرغبةُ معدية، ومحاكاتُها (تارد) أساسُ الموضاتِ والموجات، والإشهارُ يلعبُ لعبةَ الرغبةِ عن وعيٍ كاملٍ فيشعلُها ثم يجعلُ من إشعالِها سوقاً.`,
+`وهكذا تفتحُ المحاورةُ — قبل أيِّ مذهبٍ — مسارَ الوحدة: فإذا كانت الرغبةُ لعبةً فمن ضابطُ قواعدِها: الحاجةُ (المحورُ الأول)، أم الإرادةُ (المحورُ الثاني)، أم وعدُ السعادةِ (المحورُ الثالث)؟ ولماذا يرضى اللاعبُ بخسارةٍ دائمةٍ في لعبةٍ يعرفُ أنها لا تُربح؟ الجوابُ في المفارقةِ نفسِها: الإنسانُ يرغبُ في الرغبةِ نفسِها، واللعبةُ أجملُ من الجائزة.`],
+
+'desire-ax1':[
+`الحاجةُ نقصٌ محددٌ له سببٌ عضويٌّ وموضوعٌ طبيعيٌّ وإشباعٌ نهائيٌّ يوقفُ الطلب: فالجوعُ يُطفأ بالطعام، والعطشُ بالماء، والبردُ باللباس؛ وهي بهذا مشروطةٌ بالحيوانيةِ في الإنسان، ونقطةُ التقاءِ الجسدِ بالثقافة، إذ تتحولُ بعضُ الحاجاتِ إلى مؤسساتٍ (الحاجةُ إلى الآخر، إلى الاعتراف، إلى الانتماء). أما الرغبةُ فطلبٌ لا يُقاسُ بنقصٍ ولا ينتهي بإشباع: مطلبٌ متخيلٌ يهاجرُ من موضوعٍ إلى موضوع، غايتُه تقديريةٌ لا نهائية، وقوتُه من المعنىِ أكثرَ مما هي من الجسد. فالعلاقةُ بينهما أولُ أسئلةِ الوحدة: هل الرغبةُ وعيٌ بالحاجةِ وتابعٌ لها، أم هي تجاوزٌ لها وتمردٌ عليها؟`,
+`وتتصدرُ المحورَ مواقفُ كبرى: فالنزعةُ الطبيعيةُ ترى الرغبةَ امتداداً للحاجةِ تضبطُها الحياةُ الاجتماعية؛ وأفلاطون يرى الشهوةَ اللانهائيةَ جرةً مثقوبةً لا يمتلئُ قعرُها، والرغبةُ حين تفارقُ مقياسَ الطبيعةِ تصيرُ مرضاً بنيوياً لا يشفيه كثرةُ الماء؛ وسبينوزا يمحو الفرقَ من أصله: فالرغبةُ هي الكوناتوس، سعيُ الذاتِ للبقاءِ في وجودها — جوهرُنا لا عارضُنا؛ وفرويد يقلبُ العلاقة: فالرغبةُ (الأمنية) وليدةُ الحاجةِ التي لحظةَ أن تُشبَعَ تُختزنُ أثراً في الذاكرة ثم تعملُ في اللاوعي مستقلةً عن أيِّ عجزٍ جسدي — فتتحولُ الحاجةُ الفيزيولوجيةُ إلى مصيرٍ لا واعٍ.`,
+`والتركيبُ أن العلاقةَ توليديةٌ لا انفصالية: فالحاجةُ تُنجبُ الرغبة، والرغبةُ تعيدُ تعريفَ الحاجة — فالجوعُ يصيرُ ذوقاً وفناً وإشهاراً. غير أن العصرَ الاستهلاكيَّ يجعلُ الحدَّ بينهما ميدانَ تلاعبٍ ممنهج: فالسوقُ تصنعُ «حاجاتٍ» وهميةً وتبيعُها بوصفها ضروريات، حتى صار التمييزُ بين ما نحتاجهُ فعلاً وما يُرادُ لنا أن نحتاجَهُ فناً نقدياً بذاته. وهكذا يعودُ سؤالُ المحورِ سؤالاً حضارياً: من يرسمُ الحدَّ بين الطبيعيِّ والمتخيَّل في الطلبِ الإنساني؟`],
+
+'desire-ax2':[
+`الإرادةُ في التصورِ الكلاسيكي قدرةٌ عقليةٌ على الاختيارِ والقرارِ والتحكمِ في الميول: قوةُ «لا» و«نعم» التي بواسطتها يعلو الإنسانُ على اندفاعاتِه. وعند ديكارت — أصدقِ ممثلي هذا التصور — الإرادةُ لا نهائيةُ الحيز، والميلُ آنيٌّ والواجبُ مستقبلي، والعقلُ البينُ هو الذي يقودُ الإرادةَ نحو الخير. فالسؤالُ المؤسسُ للمحور: هل الإرادةُ سيادةٌ فوقَ الرغبة، أم قناعٌ تتخفى به الرغبةُ نفسُها؟ من يقودُ من: الحاكمُ أم المحكوم؟`,
+`ويجيبُ الحداثيونَ بقلبِ الصورة: فسبينوزا يحاججُ بأن الوعيَ بالرغبةِ دون معرفةِ أسبابِها هو مصنعُ وهمِ الحرية — فالحجرُ المتحركُ لو وعى سعيَه لظنَّ نفسه حرة؛ وشوبنهاور يحسمُ: «تستطيعُ أن تفعلَ ما تشاء، لكنك لا تستطيعُ أن تشاءَ ما تشاء» — فالطبعُ خِلقةٌ لا تُبدَّل، والمحفزاتُ تحتمُ الإرادةَ كما تحتمُ الأوزانُ الميزان؛ ونيتشه يحلُّ العقدةَ من أساسها: لا موضوعَ «أنا» يقفُ وراءَ الرغبات، فالإرادةُ اسمُ تراتبِ الرغباتِ نفسِها، وحريةُ المرءِ تُقاسُ بقدرتِه على طاعةِ نفسِه؛ وبرغسون ينقلُ الحريةَ من عالمِ القوى إلى الديمومة: فنحنُ أحرارٌ حين تنبثقُ أفعالُنا عن شخصيتِنا كلِّها لا حين ينتصرُ «أنا» سطحيٌّ على «أنا» عميق.`,
+`والتركيبُ أن الإرادةَ ليست طاقةً سحريةً خارجَ الرغبة، بل فنَّ إدارةِ الرغباتِ وترتيبِها وتربيتِها؛ فتحريرُ الإنسانِ من رغباتِه مستحيلٌ (فهي جوهرُه عند سبينوزا)، وتحكيمُ العقلِ فيها ممكنٌ بقدرِ ما تتكونُ معرفةُ أسبابِها. وبين الوهمِ الكاملِ والحتميةِ التامةِ يفتحُ برغسونُ ونيتشهُ طريقاً ثالثة: الحريةُ صيرورةٌ وتحررٌ تدريجي، تصنعُه الذاتُ حين تُعيدُ كتابةَ طبقاتِ رغباتِها كلاً فوقَ كل، حتى تصيرَ — إن صحَّ التعبيرُ — مؤلفةً نفسَها.`],
+
+'desire-ax3':[
+`السعادةُ غايةُ كلِّ راغبٍ ومعلولُ كلِّ رغبة: كلُّ كائنٍ يطلبُ لأنه يريدُ السعادةَ — هكذا يجزمُ التقليدُ منذ أرسطو. لكن ما السعادة؟ وهل علاقتُها بالرغبةِ علاقةُ حصولٍ (فأُشبعُ رغباتي فأكونُ سعيداً)، أم علاقةُ حدٍّ (فأضبطُ رغباتي فأستريح)، أم علاقةُ قلبٍ (فأُقلبُ الرغبةَ نفسَها فأفلتَ من قهرها)؟ هذه البدائلُ الثلاثةُ هي بنيةُ المحورِ ومواقفُه الكبرى.`,
+`فأبيقور يرى السعادةَ تدبيراً للرغبةِ بتصنيفِها إلى طبيعيةٍ ضروريةٍ تُشبَع وتكفي، وطبيعيةٍ غيرِ ضروريةٍ تُضبط، وخاطئةٍ وهميةٍ تُستبعد، وعلى رأسِ فنونِ هذا التصنيفِ يقفُ الحسُّ الراشد؛ وباسكال يكتشفُ القاعَ المظلم: مشاغلُ البشرِ كلُّها تسليةٌ للفرارِ من أنفسِهم — فالرغبةُ رحلةُ هروبٍ لا رحلةَ وصول، والسعادةُ في هذا العالمِ مستحيلة؛ وكانط يصادرُ السعادةَ من أخلاقِ الميل: فهي مثالٌ من نسجِ الخيالِ لا مضمونَ له، والواجبُ فوقَ الرغبة؛ وشوبنهاور يجعلُ السعادةَ سالبةً: كفُّ الإرادةِ عن الإلحاحِ هو أقصى ما يُنال؛ وفرويد يضيفُ الحسابَ الحضاري: السعادةُ ممكنةٌ جزئياً بثمنِ تنازلاتٍ دائمة، فسخطُ الحضارةِ صورتُها النفسيةُ الدائمة.`,
+`والتركيبُ أن السعادةَ ليست معطىً يُنالُ بجمعِ الرغباتِ ولا قدراً يُرفضُ بجلبِها، بل ممارسةُ مسافةٍ بين الذاتِ وطلباتِها: فنُّ أن تكونَ رغباتُك على مقاسِك. وتبدو هذه الحكمةُ راهنيةً إلى أقصى حدٍّ في مجتمعاتِ الوفرةِ التي أثبتتْ أن ازديادَ الحصولِ لا يزيدُ الرفاهَ إلا قليلاً — وهي المفارقةُ التي يجملُها سخطُ الحضارةِ عند فرويد، وينقذُ منها تدبيرُ أبيقورَ القديمُ ما لم ينقذْه اقتصادٌ حديث.`],
+
+'society-concept':[
+`المجتمعُ نسقٌ من العلاقاتِ والروابطِ والمؤسساتِ المشتركةِ بين جماعةٍ من البشر، يتجاوزُ مجردَ التواجدِ والتجمع: فالقطيعُ يجتمعُ ولا يُؤسس، والزحامُ يتلاصقُ ولا يتعاون. خصائصُ المجتمع: التعاونُ والتقسيمُ الوظيفي، والقيمُ والمعاييرُ المشتركة، والرموزُ واللغة، والاستمرارُ عبرَ الأجيال، والسلطةُ التي تصونُ النظام. وهو بهذا ليس محيطاً خارجياً للفرد بل عنصرٌ تكوينيٌّ فيه: فنحنُ نتكلمُ بلسانٍ لم نخترعْه، ونفكرُ بمفاهيمِ جماعتِنا، ونرغبُ في ما ترغبُ فيه — قبل أن نكتشفَ «أنفسنا» داخلَ كلِّ ذلك.`,
+`والإشكالُ المؤسسُ للمفهوم: هل المجتمعُ طبيعيٌّ أم اصطناعي؟ طبيعيٌّ بمعنى أنه ضروريٌّ للإنسانِ كائناً ناقصاً ضعيفاً لا يعيشُ وحده (ابن خلدون)، وكمالاً لطبيعتِه العاقلةِ الناطقة (أرسطو)؛ أم اصطناعيٌّ بمعنى أنه عقدُ ارتضاءٍ ألَّفهُ الخوفُ (هوبز) أو أرادَ به الناسُ تنظيمَ حريتِهم (روسو)؟ ومن هذا السؤالِ تتفرعُ بقيةُ الأسئلة: هل المجتمعُ يخدمُ الفردُ أم الفردُ يخدمُ المجتمع؟ وما مصدرُ السلطةِ فيه: طبيعةٌ أم عقدٌ أم عقيدة؟ ولماذا يطيعُ الأفرادُ نظاماً لم يختاروه كلياً؟`,
+`وتتوزعُ هذه الأسئلةُ على محاورِ الوحدةِ الثلاثة: أسسُ المجتمعِ (الطبيعةُ أم الاتفاق؟)، والفردُ والمجتمعُ (التنشئةُ والضبطُ والاغتراب؟)، وسلطةُ المجتمعِ (العنفُ أم الشرعيةُ أم الإرادةُ العامة؟). وبين هذا كلهِ يظلُّ المفهومُ مشدوداً إلى سؤالِ الوحدةِ الأولى: فالمجتمعُ الذي يستقبلُ الرغباتِ ويربيها ويضبطُها ويحاربُها هو نفسُه ابنُ الرغباتِ التي يديرُها — وهذه الدائرةُ هي موضوعُ الوحدةِ كلِّها.`],
+
+'society-game':[
+`محاورةُ «هي وهو» تختزلُ الاجتماعَ في جزيئه الأول: علاقةُ اثنين. فبدلَ أن يبدأَ المفهومُ من الجمعِ والقطيعِ والدولة، يبدأُ من حوارٍ بين امرأةٍ ورجل: الآخرُ المختلفُ الذي يرغبُ ويُقاوِمُ الرغبةَ، ويكلمني بلغةٍ أفهمُها ولا أملكُها. فالثنائيُّ بدايةُ الاجتماع: فيه أولُ تبادلٍ (كلامٍ وعاطفةٍ ومصلحة)، وأولُ صراعٍ (رغبتانِ لا محدودتانِ في عالمٍ محدود)، وأولُ مؤسسةٍ (القرارُ المشترك: البيتُ والوعدُ والقانونُ المصغر).`,
+`وتطرحُ المحاورةُ سؤالَ الآخرِ بقوةٍ مضاعفة: هل علاقةُ الرغبةِ بين اثنين تبادلٌ متكافئٌ أم صراعُ إرادتين؟ أرغبُ في من يرغبُ في غيري — فهل الحبُّ اعترافٌ متبادلٌ أم سلسلةُ مقاصدَ متقاطعة؟ وهل الحوارُ ممكنٌ أصلاً بين مكوِّنَين مختلفَين — بلغتين، بتجربتين، بذاكرتين — أم أن الكلامَ مسرحُ قوى يُدارُ فيه الاختلافُ لا يُحلُّ؟ ثم السؤالُ الجذريُّ: هل أستطيعُ أن أجعلَ الآخرَ غايةً في ذاتهِ لا وسيلةً لرغبتي — وهذا عصبُ كلِّ أخلاقٍ وكلِّ اجتماعٍ معاً.`,
+`ومن الثنائيِ إلى الجمعي: فـ«هي وهو» أولُ نطاقٍ لسؤالِ الوحدةِ (من يحكمُ الرغبة؟) في صيغتِهِ الاجتماعية (من يحكمُ من؟)؛ والمجتمعُ ليس إلا توسيعَ دائرةِ الحوارِ حتى تصيرَ «نحن». وكلُّ أسئلةِ المحاورِ الآتية — الأسسُ والفردُ والسلطة — موجودةٌ نواةً في الغرفةِ التي يجلسُ فيها اثنان: طبيعيةٌ أم عقدٌ؟ ذاتٌ أم دورٌ؟ قوةٌ أم حقٌّ؟`],
+
+'society-ax1':[
+`يسألُ المحور: على أيِّ أساسٍ يقومُ الاجتماعُ الإنساني؟ وهل هو أساسٌ طبيعيٌّ صادرٌ عن نقصٍ في التكوينِ الإنساني — فيكونُ المجتمعُ ضرورةً تفرضُها الطبيعة — أم أساسٌ اصطلاحيٌّ تواضعيٌّ صادرٌ عن قرارٍ وحسابٍ — فيكونُ المجتمعُ من صنعِ الإرادةِ والمصلحة؟ فمن الجوابِ يتفرعُ كلُّ شيء: مصدرُ السلطةِ ومشروعيتُها، وموقعُ الفرد، وحدودُ الطاعة.`,
+`في المعسكرِ الطبيعي يقفُ أرسطو: الإنسانُ حيوانٌ مدنيٌّ بالطبع، والبرهانُ من اللوغوس — فالكلامُ يفصحُ عن النافعِ والضارِّ والعادلِ والظالم، وهي ماهيةٌ لا يحملُها إلا كائنٌ مبنيٌّ للحياةِ المشتركة؛ ويقفُ ابنُ خلدون ببرهانِ الضعف: فالتعاونُ ضروري، والفردُ لا يطحنُ حبَّه ولا يحدُّ سلاحَه ولا يصمدُ وحده، والعصبيةُ رصيدُ الاجتماعِ ودورةُ الدولِ سننٌ تُدرَس. وفي المعسكرِ الاصطلاحي يقفُ هوبز: فحالةُ الطبيعةِ حربُ الكلِّ ضدَّ الكل، والعقدُ بيعُ حريةٍ لا تُطاقُ بأمنٍ لا يكونُ إلا بسيف؛ ويقفُ روسو: فالطبيعةُ براءةٌ وعزلة، والعقدُ خدعةٌ أولى ثم وعدٌ ثانٍ — تعبيرُ الحريةِ عن نفسها في قوانينِ تشرعُها لنفسها.`,
+`والتركيبُ أن المجتمعَ ليس طبيعةً صرفة (فالمؤسسةُ والقانونُ والعقدُ صنعةٌ لا تنتجهُا الغريزة)، ولا صنعاً صرفاً (فلا عقدَ فوقَ عصبيةٍ ولا فوقَ لغةٍ وذاكرةٍ لم يوقِّعها أحد). إنه طبيعةٌ مؤسَّسة: ينبعُ الضروريُّ من الضعفِ والكلام، ويتشكلُ الشكلُ بالإرادةِ والاتفاق — وبهذا المفهومِ المزدوجِ يصيرُ سؤالُ الأساسِ مقدمةً مباشرةً لسؤالَي المحورينِ التاليين: من نحنُ داخلَ هذا الاجتماع؟ وبأيِّ حقٍّ يُلزمنا؟`],
+
+'society-ax2':[
+`الفردُ مفهومٌ حديث: كيانٌ يوصفُ بالأنا والحريةِ والمصالحِ الخاصة. فحين يوجدُ المجتمع، ماذا يصيبُ هذه الفردية؟ يطرحُ المحورُ السؤالَ من جهتين: من جهةِ تكوينِ الفرد (كيف يصنعُه المجتمع: التنشئةُ واللغةُ والمعايير؟)، ومن جهةِ مصيرِه (ماذا يخسرُ ويكسب: الاغترابُ أم التمدين، الذوبانُ أم التكامل؟).`,
+`وتتزاحمُ الأجوبة: فدوركهايم يرى الفردَ مقاماً اجتماعياً مطبوعاً: فالواقعةُ الاجتماعيةُ خارجيةٌ قاهرة، والتنشئةُ تجعلُ من الطفلِ إنساناً اجتماعياً، والأنومي — تحللُ المعايير — يفككُ الرغبةَ من حدودِها فيشقى بها (جسرٌ مباشرٌ إلى وحدةِ الرغبة)؛ وتارد يرى الفردَ نقطةَ اختراعٍ ومحاكاة: فالمجتمعُ تيارُ تقليدٍ يجري من المخترعِ إلى الجمهور؛ وماركس يرى الفردَ حاملاً لموقعٍ طبقي، والاغترابُ ميلُه المعكوس: ينتجُ عالماً يقفُ غريباً في وجهه؛ وفيبر يرى الفردَ ملفاً في قفصٍ من روتينٍ وبيروقراطية؛ ونيتشه يقلبُ الآية: فالفردُ الاستثناءُ مغامرةُ القطيعِ على نفسِه — ينتفعُ بها ولا يكافؤُها.`,
+`والتركيبُ أن السؤالَ ليس «الفردُ أم المجتمع» — فلا فردَ إلا في مجتمعٍ ولا مجتمعَ إلا بأفراد — بل: أيُّ شكلٍ من العلاقة؟ علاقةُ تنشئةٍ محررةٍ (التربية) أم تنميطٍ (الإعلامُ والاستهلاك)؛ علاقةُ تكاملٍ (حقوقٌ وحريات) أم اغترابٍ (قهرٌ وسلعنة). وحدودُ الحريةِ داخلَ الاجتماعي هي بالضبط موضوعُ المحورِ الثالث: سلطةُ المجتمع.`],
+
+'society-ax3':[
+`السلطةُ قدرةُ التأثيرِ والإلزام: قدرةُ جعلِ الآخرِ يفعلُ ما لولاه لما فعله. وهي من الضروريِّ أن تكون في كلِّ اجتماع: فالتعاونُ بلا قاعدةٍ فوضى. غير أن الإلزامَ نوعان: إلزامٌ بالقوةِ (العقابُ والخوف)، وإلزامٌ بالحقِّ (الشرعيةُ والاقتناع)؛ وعلى هذا الفرقِ يدورُ المحور: ما الذي يجعلُ سلطةَ المجتمعِ والدولةِ مشروعاً — لا مجردَ أمرٍ واقعٍ نذعنُ له اضطراراً؟`,
+`يجيبُ مكيافيلي من أسفل: فالحقيقةُ الفعليةُ لا خيالُها؛ السلطةُ تُبنى بالخوفِ والدهاء، والناسُ ناسُ واقعٍ لا مواطنو جمهورِ أفلاطون. ويجيبُ روسو من فوق: فلا شرعيةَ إلا بإرادةِ الشعبِ العامةِ إرادةَ الجسدِ الواحد، ومن يأبى الطاعةَ يُجبرُ على أن يكونَ حراً. ويجيبُ فيبر تحليلياً: فالدولةُ احتكارُ العنفِ المشروع، والشرعيةُ عقيدةُ الرعايا — تقليديةٌ أو كاريزمية أو عقلانيةٌ قانونية؛ ويمحصُ ألتوسر عمقَ «العقيدة»: فأجهزةُ الدولةِ الإيديولوجية (مدرسةٌ وكنيسةٌ وإعلامٌ وعائلة) تستدعي الفردَ فيصيرُ موضوعاً طائعاً من الداخل — فلا حاجةَ بعدَ ذلك إلى إكراهٍ ظاهر. ويرسمُ ملٌّ الحدَّ الذي لا تُجاوزهُ السلطةُ المشروعة: منعُ الضررِ بالآخرين — وما عداهُ فحريةٌ لا تُمس.`,
+`والتركيبُ أن الشرعيةَ ليست معطىً بل بناءٌ هشٌّ متجدد: تُصنعُ بالقناعة (التربيةُ والثقافةُ والرمز) وتُفكُّ بالشكِّ والفضيحةِ والأزمة. فالمجتمعُ الصالحُ هو الذي تبقى سلطتُه تحتَ سؤالِ المحكومين: من أين لك هذا الحق؟ — وهو السؤالُ الذي يجعلُ من كلِّ مواطنٍ فيلسوفاً صغيراً.`],
+
+'roots-concept':[
+`يُختمُ دفترُ المنهاج بأرضيتِه الدنيا: جذورُ الفلسفةِ وحداثتُها وأزمتُها. فليست هذه مداخلَ ملحقةً بالمفاهيمِ السابقة، بل الأساسُ الذي تقومُ عليه: فالرغبةُ التي لا تُشبَعُ والمجتمعُ الذي لا يُفلتُ منه كلاهما عارضتانِ لحدثٍ واحدٍ اسمُهُ الحداثة: العالمُ صارَ صورةً، والطبيعةُ صارت ورشةً، والعقلُ الذي وعدَ بالسيطرةِ اكتشفَ أن أزمتَه شكلُهُ الناضج.`,
+`وتُقرأُ المداخلُ الثلاثةُ كحجةٍ واحدة: فهايدغر يسمي البنيةَ الميتافيزيقيةَ للحدث (العالمُ صورة، الإنسانُ ذات، الكائناتُ رصيد)، وموسكوفيتشي يسمي نمطَهُ الإنساني (المهندسُ وريثُ الحكيم، العالمُ ورشةٌ ومشروع)، وأزمةُ العقلِ تسمي الفاتورة (السيطرةُ التي كانت ستُحررُ تنقلبُ على سادتِها). فالسؤالُ الجامع: ما العالمُ الحديث؟ وماذا بقي للعقلِ أن يفعلَه بعد أن فعلَ كلَّ شيء؟`,
+`والدرسُ الأخير: أزمةُ العقلِ ليست موتَه بل أرفعُ واجباتِه — نقدُه لنفسِه. وبقدرِ ما يستعيدُ العقلُ هذا النقدَ الذاتي، يستعيدُ الإنسانُ المعاصرُ سؤالَ الوحدتينِ السابقتينِ على ضوءٍ جديد: من نحنُ، نحنُ الراغبونَ المتجمعون، داخلَ صورةِ العالم؟`],
+
+'roots-0':[
+`الحداثةُ عند هايدغر ليست حقبةً زمنيةً بل حدثٌ ميتافيزيقي: فالمفصلُ ليس في اكتشافاتٍ أو ثوراتٍ، بل في تحولِ علاقةِ الإنسانِ بالكائناتِ في جملتها: لقد صارَ العالمُ صورة. ففي البدءِ اليونانيِّ كان الكائنُ يستجمعُ نفسَهُ حولَ الإنسانِ منفتحاً مكشوفاً، وفي الوسيطِ كان مخلوقاً مرتباً في نظامِ الخلاص؛ أما في العصرِ الحديثِ فيقفُ الإنسانُ ذاتاً موضوعيةً أمامَ الكائناتِ مجموعةً مصوَّرةً أمامه — والعالمُ بما هو كذلك صار منظوراً يُتقنُ وضعُه وترتيبُه أمامَ النظر.`,
+`وعلاماتُ هذا الحدثِ خمس: العلمُ كبحثٍ منهجيٍّ مؤسساتي، والتقنيةُ الآلية، وارتدادُ الفنِّ إلى ثقافةٍ وذوقٍ معيش، وتصييرُ النشاطِ الإنسانيِّ عملاً ثقافياً بالقيم، ونزعُ القداسةِ عن العالم. ثم يضيفُ هايدغر التحليلَ الأعمق: فجوهرُ التقنيةِ ليس تقنياً؛ إنه «الإنجاز» (Gestell) — نمطُ الكشفِ الذي يتحدى الطبيعةَ أن تسلمَ رصيداً قائماً: فنهرُ الراين علقَ في شبكةِ محطةِ الكهرباءِ ماءً، والغابةُ خشبٌ في المخزون، والإنسانُ نفسُه — صانعُ الإطار — علقَ في رصيده بوصفه مورداً بشرياً.`,
+`وموقعُ هذا الدرسِ من الدفتر: أن وحدتي الرغبةِ والمجتمعِ ليستا شأناً نفسياً وسياسياً فحسب، بل تظهرانِ من واجهةٍ ميتافيزيقية: فالإنسانُ الذي يرغبُ بلا حدودٍ هو ذاتُ الصورةِ التي لم يعدِ الكائنُ يحدُّها؛ والمجتمعُ الذي يُدارُ بالكشوفِ والخططِ هو ورشةُ المهندسِ التي يتكلمُ عنها الدرسُ التالي. والخطرُ الذي يسميه هايدغر — احتكارُ الإطارِ لكلِّ نمطِ ظهور — هو بعينِه مصدرُ «أزمة العقل» في الدرسِ الثالث.`],
+
+'roots-1':[
+`يسمي موسكوفيتشي النمطَ الإنسانيَّ الذي تنتجه الحداثةُ وتتطلبه: المهندس. فالعلاقةُ الكلاسيكيةُ بالطبيعةِ كانت تأملية: فالحكيمُ يشاهدُ كوسموسَ الغاياتِ ويحفظُ الأمانةَ للمُعطى؛ والعلاقةُ الحديثة تشغيلية: أن تعرفَ لكي تحول — فورثَ المهندسُ عرشَ الحكيم، وصارتِ الطبيعةُ من كونٍ منظمٍ إلى ورشةٍ من موادَّ وقوى وطاقات، بانتظارِ المشروعِ لا التأمل. ولادةُ المهندسِ إذن ولادةُ العالمِ بوصفه مهمة.`,
+`وعقلانيةُ المهندس تشغيليةٌ من أقصاها إلى أقصاها: فالخطةُ تحلُّ محلَ المُعطى، والنموذجُ محلَّ النوع، والنجاعةُ محلَّ الخير. وميثاقُ بيكون — «المعرفةُ قوة، والطبيعةُ لا تُقهرُ إلا بالطاعةِ لها» — يصيرُ ممارسةً يومية: فالمختبرُ والمصنعُ يندمجان في معملٍ واحدٍ يصيرُ فيه العرفُ والصنعُ فعلاً واحداً. ولا شيءَ في هذا العالمِ يُستقبلُ بعدَ ذلك، لأن كلَّ شيءٍ «سيُصنع» — ومن جملةِ ما سيُصنع: الإنسانُ نفسُه؛ فمجتمعُ الوحدةِ الثانيةِ يصيرُ تحتَ يدِ المهندسِ مادةً قابلةً للترتيب.`,
+`وموقعُ الدرسِ في بنيةِ الدفتر: فحيثُ يصفُ هايدغر البنيةَ الميتافيزيقيةَ للعالمِ الذي صارَ صورةً، يمدُّ موسكوفيتشي أنثروبولوجيتَها — النمطُ البشريُّ الذي ينتجهُ عصرُ الصورةِ ويحتاجه: أخصائيَّ التحولِ الذي يرى المُعطى مجردَ ما لم يُعدَّلْ بعد. وبذلك تتقدمُ أزمةُ العقلِ خطوةً نحوَ فاتورتِها: عقلٌ صارَ وسيلةً خالصةً لم يبقَ لديه من معيارٍ يمنعُه من صناعةِ أيِّ شيء.`],
+
+'roots-2':[
+`بدأتِ الأزمةُ وعداً: فالوضعيةُ (كونت) تعلنُ نضوجَ الروحِ الإيجابيِّ وتجاوزَ الأطوارِ اللاهوتيةِ والميتافيزيقية، وميثاقُها الشهير: اعرفْ لكي تتوقعْ لكي تقدرْ — أي سلطانٌ على الطبيعةِ وتنظيمٌ عقلانيٌّ للمجتمع. فقرنُ المهندسِ هو الوضعيةُ وقد أُنجزت.`,
+`ثم انقلبَ الإنجاز: فالعالمُ المرقلنُ قدمَ فاتورتَه — حروبٌ تُدارُ بدقةِ الجداول، وصناعاتُ إبادةٍ تديرها أجهزةُ أرقى الدولِ حضارةً وأكثرِها تعليماً؛ ومدرسةُ فرانكفورت (هوركهايمر وأدورنو) تحررُ الفاتورة: فالأنوارُ ترتدُّ أسطورة، والعقلُ الذي لم يبقَ له معيارٌ سوى النجاعةِ صارَ عضواً خالصاً للهيمنة، وصناعةُ الثقافةِ تصنعُ الرغباتِ التي تُشبِعُها — وهي الخديعةُ الجماعيةُ التي كانت وحدةُ الرغبةِ، من حيث لا تدري، تصفُها من أولِ سطر.`,
+`والردودُ ترسمُ مهامَّ العقلِ القادمة: فهوسرل يعودُ إلى العالمِ المعاش — التربةُ المعطاةُ التي نسجتْ فوقها رياضياتُ غاليليو ثوبَ الأفكارِ ونستهُ؛ والنظريةُ النقديةُ تتكفلُ بنقدِ العقلِ للعقل — فتلك العقلانيةُ الوحيدةُ التي لا تخونُ العقل؛ وليوتار يختمُ بشهادةِ «اللايقينِ إزاءَ السردياتِ الكبرى». فأزمةُ العقلِ في نهايةِ الدفترِ ليست موتَه بل رفعةُ وظيفِه الأخيرة: النقدَ ممدوداً إلى أداتِه نفسِها.`]
+};
+/* ================= الملفات الفلسفية — القسم الأول: الرغبة ================= */
+const PARTS=[
+{id:'desire',no:'القسم الأول',ar:'الرغبة',sub:'من الجرة المثقوبة إلى سخط الحضارة — المفهوم كاملاً، ثم أصواتُ الفلاسفة',
+ problem:{tag:'محاورة · الوضعية المشكلة',ar:'لعبة الرغبة',concept:'desire-concept',lect:'desire-game',
+  quotes:[
+   {who:'أفلاطون',ar:'النفسُ الشرهةُ كجرةٍ مثقوبةٍ لا تمتلئ أبداً',src:'غورغياس، ٤٩٣ب'},
+   {who:'شوبنهاور',ar:'الحياةُ تتأرجحُ كالبندولِ بين الألمِ والملل',src:'العالم كإرادة وتمثيل'},
+   {who:'فرويد',ar:'الحلمُ تحقيقٌ مموَّهٌ لأمنيةٍ مكبوتة',src:'تفسير الأحلام، ١٩٠٠م'}
+  ]},
+ axes:[
+ {no:'المحور الأول',cat:'الرغبة والحاجة',q:'هل الرغبةُ وعيٌ بالحاجة — أم هي بالضبطِ ما يتجاوزُها؟',lect:'desire-ax1',
+  featured:[
+   {name:'أفلاطون',sub:'الجرة المثقوبة',life:'٤٢٨ — ٣٤٨ ق.م',place:'أثينا',work:'غورغياس ٤٩٣أ–هـ · الجمهورية، الكتاب التاسع',
+    ess:'الشهوةُ المنفلتةُ من مقياسِ الطبيعةِ لا تُشبَعُ بنيوياً: جرةٌ لا يمتلئُ قعرُها مهما أُفرغَ فيها الماء.',
+    quote:{ar:'النفسُ الشرهةُ كجرةٍ مثقوبةٍ لا تمتلئ أبداً',src:'غورغياس، ٤٩٣ب'},
+    terms:['الجرة المثقوبة','الشهوة','الحد والقياس'],
+    paras:[
+     `في محاورة «غورغياس» ينقل سقراطُ مثلاً صقلياً عن غير المُسارِّين في الأسرار: حمقى يُؤمرون بحملِ الماءِ في جرار، فيحملونه في جرارٍ مثقوبة، يسكبون بلا نهايةٍ في وعاءٍ هو نفسه مشروبُ الثقوب؛ وخلفهم يسيرُ رجلٌ ثانٍ يحملُ القارَ يسدُّ به الشقوق. هذا المثلُ هو أنثروبولوجيا أفلاطون مكثفةً في صورة: فالنفسُ التي لا تضبطُ شهوتَها هي الوعاءُ المثقوب، والاعتدالُ هو السدُّ. وما يثبته المثلُ إلى الأبد أن مشكلةَ النفسِ الشرهةِ ليست ندرةَ ما تطلبه، بل بنيةَ ما يطلب: وعاءٌ لا يحفظُ لا يُشفيه كثرةُ الماء.`,
+     `وتسحبُ المحاورةُ النتيجةَ على سؤالِ المحورِ كله: يفصلُ سقراطُ بين شهواتٍ طبيعيةٍ ضروريةٍ يكفي إشباعُها لإزالةِ الألم، وشهواتٍ أشعلتها الآراءُ ومجالسُ المُدامحين؛ ورجلُ الشهوةِ بلا مقياسٍ، كتانتالوس في الأسطورةِ التي يعيدُ سقراطُ سردَها، يعيشُ معوزاً في عينِ لحظةِ التمتع. ثم يعمقُ «الجمهوريةُ» — الكتابُ التاسع — التشخيصَ بصورةِ الوحشِ متعددِ الرؤوس: فالقسمُ الشهويُّ من النفسِ كائنٌ كثيرُ الرؤوس، بعضُها أليفٌ وبعضُها مفترس، والحياةُ غيرُ المفحوصةِ هي إطعامُ الرؤوسِ كلِّها بلا ترتيب؛ والطاغيةُ ليس إلا رجلاً التهمَ وحشُهُ بقيةَ أقسامِ نفسِه.`,
+     `وهكذا يتلقى المحورُ جوابَهُ التأسيسي: الرغبةُ تتجاوزُ الحاجةَ بالضبطِ حين تنفصلُ عن مقياسِ الطبيعة. فالحاجاتُ منتهيةٌ لأنها تجيبُ عن عجزاتٍ حقيقيةٍ للجسد؛ أما الشهوةُ المثقوبةُ فلا نهائيةٌ لأنها لا تجيبُ عن شيءٍ إلا اتساعِها هي. وسعادةُ المرتَّبِ وشقاوةُ صاحبِ الجرةِ — كما تجادلُ «غورغياس» في ذلك مطولاً — هما مادةُ المحورِ الثالث. وما يتركه هذا الملفُ للتقليدِ كلِّه هو الريبةُ الدائمة: المرضيُّ هو اللامحدود، والطبيعيُّ هو المحدود.`]},
+   {name:'سبينوزا',sub:'الرغبة ماهية',life:'١٦٣٢ — ١٦٧٧م',place:'أمستردام',work:'الأخلاق، الجزء الثالث، تعريف الانفعالات ١',
+    ess:'الرغبةُ ليست نقصاً في الكيان بل الضغطُ الإيجابيُّ للكيانِ نفسِه: جوهرُنا لا عارضُنا.',
+    quote:{ar:'الرغبةُ هي ماهيةُ الإنسان نفسها',src:'الأخلاق، الثالث، تعريف الانفعالات ١'},
+    terms:['الكوناتوس','الرغبة','الإنسان الحر'],
+    paras:[
+     `في الجزء الثالث من «الأخلاق» تُعرَّفُ الرغبةُ — كوبيديتاس — بأنها الشهوةُ مقترنةً بالوعيِ بها، والشهوةُ بأنها الكوناتوس: السعيُ الذي يجتهدُ به كلُّ شيءٍ أن يثبتَ في وجودِه، من حيث هو متعلقٌ بالعقلِ والجسدِ معاً. ثم يختمُ التعريفُ بفصلِه الحاسم: ينتجُ من ذلك كله أن الرغبةَ هي ماهيةُ كلِّ شيءٍ بعينِه. فالتعريفُ يُحدثُ ثلاثَ ثوراتٍ في جملة: الرغبةُ تُفصلُ عن النقص — فهي ليست ثقباً في الكيان بل ضغطُ الكيانِ ذاتِه؛ وتُمدُّ إلى كلِّ ما يحيا إذ كلُّ الأشياءِ تسعى؛ وتُوحَّدُ مع الشخص: أنا رغبتي، لا صاحبُها.`,
+     `وتلدُ اللواحقُ من هذا الجذرِ تصنيفَ الانفعالاتِ كلَّه. فالفرحُ انتقالٌ إلى كمالٍ أكبر، والحزنُ انتقالٌ إلى كمالٍ أنقص؛ نرغبُ في ما يزيدُ قدرتَنا على الفعل وننبوا عن ما ينقصُها. والطموحُ رغبةٌ مفرطةٌ في الاحترام، والترفُ سعيٌ مفرطٌ وراءَ العيشِ الناعم، والسُّكرُ حبٌّ مفرطٌ للشرب — كلُّها صيغٌ لسعيٍ واحدٍ عقَّدته صورُ الفرحِ المختلفة. وتنقلبُ السلَّمةُ الأخلاقيةُ للتقليدِ في جملةٍ واحدة: لا نرغبُ في الشيءِ لأننا نحكمُ عليه بالخير، بل نحكمُ عليه بالخيرِ لأننا نرغبُ فيه.`,
+     `وعلى سؤالِ المحورِ يكونُ فصلُ الرغبةِ عن الحاجةِ نفسُه هو الالتباسَ الذي تصنعُه الأفكارُ الناقصة. فما نسميه حاجاتٍ هو مساعي الكائنِ الحيِّ المحددة؛ وما نسميه رغباتٍ هو المساعيُ نفسُها بعد أن لفَّها الخيالُ بصورِ الموضوعاتِ الفرحةِ والمحزنة. والحياةُ العقليةُ إذن ليست إخمادَ الرغبة — فذلك محالٌ لأنها ماهيتُنا — بل تحويلُها من شهوةٍ منفعلةٍ تُحدَّدُ من الخارج إلى فهمٍ نشط: رغباتٍ نملكُها، إلى رغباتٍ نكونُها.`]}
+  ],
+  cards:[
+   {name:'هوبز',sub:'قلقُ الحياة',life:'١٥٨٨ — ١٦٧٩م',place:'لندن',work:'الليفياثان، الفصلان ٦ و١١',
+    ess:'الحياةُ حركة، والسعادةُ ليست سكوناً بل تقدمُ الرغبةِ المتواصلُ من موضوعٍ إلى موضوع.',
+    quote:{ar:'السعادةُ تقدُّمٌ متواصلٌ للرغبةِ من موضوعٍ إلى موضوع',src:'الليفياثان، الفصل الحادي عشر'},
+    terms:['الاندفاعة','القوة فوق القوة','حرب الكل ضد الكل'],
+    paras:[
+     `يستبدل الفصلُ السادسُ من «الليفياثان» بجردِ المدرسيين للقوى قوةً واحدة: ميكانيكا. فالاندفاعةُ — البداياتُ الصغيرةُ غيرُ المرئيةِ للحركةِ داخلَ الجسدِ الحيِّ — تظهرُ للوعي شهوةً إذا كانت نحوَ الشيء، ونفوراً إذا كانت عنه. ولا وجودَ لقوةٍ سياديةٍ للإرادةِ تعلو هذه الحركات: فالإرادةُ هي ببساطةٍ آخرُ شهوةٍ في المداولة، التي تختمُ السلسلةَ وتنتهي إلى الفعل. وبهذا تُهدمُ السلَّمةُ الكلاسيكيةُ من الأسفل: الإرادةُ ليست حاكمَ الرغبة بل بقيتُها.`,
+     `والنتائجُ جذريةٌ على مفهومِ الحاجةِ كذلك: فالسعادةُ تُعرَّفُ ضدَّ المثالِ الكلاسيكيِّ للسكون: ليست محطةً مرضيةً بل تقدمٌ متواصلٌ للرغبةِ من موضوعٍ إلى موضوع، لأن الحياةَ — إذ هي حركة — قلقٌ لا يصنعُه الإشباعُ إلا تحويلَ وجهته ولا يهدِّئُه. ويلي ذلك الإسقاطُ الشهير: الناسُ يرغبونَ قوةً فوقَ قوةٍ لا تنتهي إلا بالموت — لا من جشعٍ لا يشبع، بل لأن قوةً حاضرةً لا تضمنُ القوةَ على إشباعِ رغباتٍ مقبلة. فتذوبُ الحاجةُ والرغبةُ في متصلٍ واحدٍ من الاندفاعات: شهواتٌ قليلةٌ تولدُ معنا، وأكثرُها مكتسبة، ومذاهبُ الناسِ في اللذاتِ متباينةٌ كتباينِ وجوهِهم.`,
+     `وهذه الأنثروبولوجيا هي المفصلُ إلى القسمِ الثاني من الدفتر: فتعددُ رغباتٍ متحركةٍ بلا نهاية، متساويةٍ في القدرة، مطلقةِ الهدف، يتصادمُ في حالةِ الطبيعةِ في حربِ كلِّ إنسانٍ ضدَّ كلِّ إنسان؛ والمجتمعُ — الليفياثانُ الاصطناعي — هو الجدارُ الذي لا بد أن يُبنى حولَ لعبةِ الرغبة. وهكذا يُجابُ سؤالُ المحورِ بأقسى اقتصاد: الإنسانُ يحتاجُ كلَّ ما يتخيله، ولا شيءَ يعلِّمُه الفرقَ بين أن يحتاجَ وأن يملكَ إلا قوةٌ مشتركة.`]},
+   {name:'شوبنهاور',sub:'الإرادةُ من الداخل',life:'١٧٨٨ — ١٨٦٠م',place:'فرانكفورت',work:'العالم كإرادة وتمثيل، الثاني',
+    ess:'الرغبةُ باطنُ العالم: إرادةٌ عمياء تنضغطُ فينا قبل أن ينقصَ أيُّ شيء.',
+    quote:{ar:'الحياةُ تتأرجحُ كالبندولِ بين الألمِ والملل',src:'العالم كإرادة وتمثيل، §٥٧'},
+    terms:['الإرادة عند شوبنهاور','البندول'],
+    paras:[
+     `ينقل شوبنهاور المسألةَ من علمِ النفس إلى الميتافيزيقا. فالجسدُ يُعرفُ مرتين: تمثيلاً، موضوعاً بين الموضوعات في العالمِ المرتبِ بالمكانِ والسببية؛ ومن الداخل إرادةً: في كلِّ فعلِ إرادةٍ يُعطى العارفُ باطنَ الشيءِ في ذاته. وما يوجدُ في الداخل ليس نفساً عاقلةً بل سعيٌ: ضغطٌ أعمى لا يعرفُ عللَه، يتجسدُ عبرَ درجاتِ الطبيعةِ كلِّها — الجاذبيةُ، ونموُّ النبات، واندفاعةُ الحيوان — ويُركِّزُ إيجابَهُ كله في بؤرتين: تغذيةَ الفردِ وحياةَ النوع، وهي العقدةُ التي تشدُّ بها الإرادةُ كلَّ شخصٍ بعينه.`,
+     `وبهذا يُفكَّكُ فصلُ المحورِ بين الحاجةِ والرغبةِ بدل أن يُحسم: فما نسميه حاجةً هو ضغطُ الإرادةِ على المستوى العضوي؛ وما نسميه رغبةً هو الضغطُ نفسُه بعد أن عرضَ عليه العقلُ موضوعاتِه وصورَه — المحفزات. فالرغبةُ ليست عرضاً نفسياً يطرأُ على ذاتٍ متفرجة، بل باطنُ العالمِ الميتافيزيقيُّ مُفرداً عبرَ صورِ الدماغ. والعقلُ — وهو نفسُه عضوُ الإرادة — يخدمها بصناعةِ الأسباب: يعرضُ الوعيُ السعيَ كأنه نفعيٌّ، وكأن اللذةَ هي الغاية.`,
+     `فتكونُ لعبةُ الرغبةِ لعبةَ الإرادة، والبندولُ قانونُها. فالرغبةُ نفسُها معاناةٌ إيجابية — ضغطُ الإرادةِ المحسوسُ قبل أن ينقصَ شيء؛ والإشباعُ يطفئُ الطلبَ ويورِّثُ فوراً فراغَ الملل؛ وتتأرجحُ الحياةُ بين الاثنين، والثروةُ كماءِ البحر: ازددتَ شرباً ازددتَ عطشاً. ولا إصلاحٌ استراتيجيٌّ للرغبة — كسدِّ الجرةِ الأفلاطونيةِ بالتربية — يمسُّ هذه الماهية؛ فالمخارجُ هي التعليقُ الجماليُّ للإرادة، وعند الحدِّ إنكارُ الإرادةِ لنفسِها — وكلاهما ميراثٌ يستلمه المحورُ الثالث بالكامل.`]},
+   {name:'فرويد',sub:'الأمنيةُ والدافع',life:'١٨٥٦ — ١٩٣٩م',place:'فيينا · لندن',work:'تفسير الأحلام، الفصل السابع · مقالات الثلاث',
+    ess:'الأمنيةُ تولدُ من الحاجةِ وتتجاوزُها فوراً: الرغبةُ مصيرُ الحاجةِ اللاواعي.',
+    quote:{ar:'الحلمُ تحقيقٌ مموَّهٌ لأمنيةٍ مكبوتة',src:'تفسير الأحلام، ١٩٠٠م'},
+    terms:['الأمنية','الدافع','اللاوعي'],
+    paras:[
+     `ثنائيةُ فرويد الأولى هي الأمنيةُ والدافع. ففي الفصلِ السابع من «تفسير الأحلام» تكونُ المؤسسةُ النفسيةُ الأولى هي تجربةَ الإشباع: أولُ غذاءٍ للرضيعِ يضعُ أثراً في الذاكرةِ عن الحالةِ التي انطفأ فيها الهيجان. فإذا عادت الحاجةُ، سعى الجهازُ النفسيُّ — مطيعاً مبدأَ اللذة — إلى إعادةِ استثمارِ ذلك الأثر، فهلوسَ الإشباع. وهذه الاستعادةُ المهلوسةُ هي شهادةُ ميلادِ الرغبة: فالأمنيةُ تولدُ من الحاجةِ وتتجاوزُها فوراً، إذ صار بوسعها أن تشتغلَ بلا أيِّ عجزٍ جسدي — في الأحلامِ والأعراضِ والنصفِ الليليِّ من العقل.`,
+     `والدافعُ — المعرَّفُ في «المقالات الثلاث» بلحظاته الأربع: المصدر، والضغط، والغاية، والموضوع — قوةٌ ثابتة، وهذا أدهى معيارٍ في المحور: فالحاجةُ تنشأُ مع العجزِ وتنطفئُ مع الإشباع، أما الدافعُ فيضغطُ دائماً. لا تفريغَ ينهيه، وغايتُه ليست إعادةَ إنتاجِ وظيفةٍ حيويةٍ بل بلوغُ اللذةِ عبرَ مسالكَ مرنةٍ — التأجيل، وتبديلُ الموضوعات، والتسامي — وبهذه المرونةِ يصيرُ الدافعُ مادةَ الثقافةِ الخام ومحركَ سخطِها الدائم.`,
+     `فحكمُ المحورِ إذن أشدُّ أحكامهِ دواراناً بالرؤوس: الرغبةُ ليست وعياً بالحاجةِ بل مصيرَها اللاواعي. فالأمنيةُ لا تُقهر — الأحلامُ تعودُ بعنادٍ إلى الطفولي، والأعراضُ تحققُها متنكرة، ولا إشباعٌ حقيقيٌّ يفرِّغُ الجهازَ من ضغطه. اللاعبُ لا يملكُ لعبةَ الرغبة؛ اللعبةُ تملكُ اللاعب. وبما أن العيشَ المشتركَ يقتضي أن تتخلى الدوافعُ عن جانبٍ من إشباعِها، فاقتصادُ الأمنيةِ يحملُ في حجرِهِ الأول مجتمعَ الجزءِ الثاني من الدفتر، المبنيَّ على التنازلِ منذ حجره الأول.`]}
+  ]},
+ {no:'المحور الثاني',cat:'الرغبة والإرادة',q:'من يقودُ من — الإرادةُ فوقَ الرغبةِ أم الرغبةُ فوقَ الإرادة؟',lect:'desire-ax2',
+  featured:[
+   {name:'ديكارت',sub:'الإرادةُ السيادية',life:'١٥٩٦ — ١٦٥٠م',place:'أمستردام · ستوكهولم',work:'انفعالات النفس، الثاني والثالث',
+    ess:'الإرادةُ لا نهائيةُ الحيز، ولا يضبطُها إلا المعرفةُ البينة — لا الشهوةُ أبداً.',
+    quote:{ar:'الرغبةُ هي الانفعالُ الوحيدُ الذي لا يدَعُ النفسَ تطمئن',src:'انفعالات النفس، الثالث، المقال ٩١'},
+    terms:['حرية الإرادة','الانفعالات','السخاء الكارتيزي'],
+    paras:[
+     `«انفعالاتُ النفس»، الذي كتبه ديكارت للأميرة إليزابيث في سنةِ موته، يعاملُ الرغبةَ بوصفها الانفعالَ الوحيدَ الذي يهيِّجُ النفسَ بلا راحة: فسائرُ الانفعالات — الدهشةُ والفرحُ والحزنُ والحبُّ والكراهية — قد تهدأ إلى موضوعاتِها متى حضرت؛ أما الرغبةُ، متجهةً إلى خيرٍ مقبلٍ غيرِ مضمون، فهي بطبيعتها انفعالُ المستقبل، وبها تدورُ آلةُ الرجاءِ والخوفِ كلُّها. وتُعرَّف بأنها اضطرابُ النفسِ سببُه رجاءُ خيرٍ مقبلٍ أو خوفُ شرٍّ مقبل — وجهانِ لانتظارٍ واحد.`,
+     `وضدَّ هذا القلقِ كانت «التأملاتُ» الرابعةُ قد نصبت مذهبَ الإرادةِ اللانهائية: فالخطأُ ينشأُ بالضبطِ حين تمتدُّ الإرادةُ — وهي غيرُ محدودةِ الحيز — بتصديقِها إلى ما وراءِ ما جعله الفهمُ المحدودُ بيناً. وحريةُ الإعراض — القدرةُ العاريةُ على إرادةِ خلافِ المُراد — أدنى درجاتِ الحرية؛ وأعلاها إرادةٌ تنجذبُ إلى الخيرِ البينِ بلا مقاومة، حريةٌ بوصفها تحديداً ذاتياً بمعرفةٍ واضحة. فالإرادةُ ليست عاجزةً أمامَ الرغبة؛ إنها غيرُ منضبطةٍ حيث تغيبُ المعرفة.`,
+     `ويتبعُ المذهبَ العمليُّ في «الانفعالات» نفسِها: لا تستطيعُ الإرادةُ أن تقتلعَ الانفعالات — فهي حركاتُ أرواحِ الجسدِ تنتقلُ إلى النفس — لكنها تستطيعُ أن تُعيدَ تربيتَها: العلاجُ العامُّ في المقالِ الخمسين، بتعليقِ النفسِ بحزمٍ على معرفةِ الخيرِ حتى تنحلَّ تقديراتُ الانفعالِ الزائفة؛ وفي رسائلَ إليزابيث، سياسةُ ردِّ آلةِ الانفعالاتِ بعضِها على بعض. والسخاءُ — العلمُ بأن المرءَ يريدُ حقاً أن يستعملَ حريتَه دائماً أحسنَ استعمال، مع الاعتزازِ بأنه هو من يريد — يتوَّجُ النظامَ سيدَ الفضائلِ التي ترتِّبُ سائرَها. وهكذا تكتملُ أطروحةُ المحورِ الكلاسيكية: الرغبةُ مادةُ الإرادة، لا سيدُها أبداً.`]},
+   {name:'سبينوزا',sub:'الحجرُ المتحرك',life:'١٦٣٢ — ١٦٧٧م',place:'أمستردام',work:'الأخلاق، الثاني، شرح القضية ٣٥',
+    ess:'الوعيُ بالرغبةِ بلا معرفةِ أسبابِها هو مصنعُ وهمِ الإرادةِ الحرة.',
+    quote:{ar:'الناسُ مخدوعون إذ يظنونَ أنفسهم أحراراً',src:'الأخلاق، الثاني، ٣٥ شرح'},
+    terms:['حرية الإرادة','الإنسان الحر'],
+    paras:[
+     `يحملُ شرحُ القضيةِ ٣٥ من الجزء الثاني أشهرَ جملةٍ في هذا المحور: الناسُ مخدوعون لأنهم يظنونَ أنفسهم أحراراً، وهذا الرأيُ لا يرجعُ إلا إلى أنهم واعونَ برغباتِهم جاهلونَ بالأسبابِ التي تُحدِّدُهم. والمثالُ حجر: حجرٌ يتحرك، لو كان واعياً بسعيِه، لظنَّ نفسه حراً تماماً في حركته — إذ لا وعيَ عنده إلا بجهده هو، لا بالصدمةِ الخارجيةِ التي أطلقته. فالوعيُ بالرغبة، مع الجهلِ بأسبابها، هو بعينِه مصنعُ وهمِ حريةِ الإرادة.`,
+     `ثم تُفكَّكُ الإرادةُ بوصفها قوةً عامة: فلا وجودَ لقدرةٍ كونيةٍ للإرادةِ تحومُ فوقَ الأفكار؛ فالإراداتُ نفسُها أفكار — إثباتاتٌ يجري بها العقل — والأفكارُ تتبعُ الأفكارَ في نظامِ الفكرِ الضروري كما تتبعُ الأجسامُ الأجسامَ في نظامِ الامتداد. وإرادةُ الكارتيزيين اللانهائية هي عند سبينوزا «كليٌّ عام» لا تتكونُ عنه أيُّ فكرةٍ محددة؛ وحريةُ الإعراضِ ليست قدرةً بل جهلاً — معرفةً لم تكتمل بعدُ بالأسبابِ التي تُحددُنا.`,
+     `ومع ذلك تنجو الحريةُ لكن مُترجمة: أن تكونَ حراً ليس أن تفلتَ من التحديد — فلا شيءَ يفلتُ منه — بل أن تُحدَّدَ بطبيعتِك أنت لا بأسبابٍ خارجية. فالإنسانُ الحر هو من يقودُه العقل: رغباتُه تعبيراتٌ نشطةٌ عن أفكارٍ تامة، هو نفسُه سببُها الكافي، لا ردودُ فعلٍ لصورٍ خارجية. وهكذا يُعادُ تسليحُ سؤالِ المحورِ لا حله وإغلاقه: الإرادةُ لا تحكمُ الرغبة؛ الفهمُ يُبدِّلها، والحريةُ الوحيدةُ المعروضةُ هي حريةُ الحياةِ المفهومة.`]}
+  ],
+  cards:[
+   {name:'شوبنهاور',sub:'الإرادةُ غيرُ الحرة',life:'١٧٨٨ — ١٨٦٠م',place:'فرانكفورت',work:'في حرية الإرادة، ١٨٣٩م',
+    ess:'تستطيعُ أن تفعلَ ما تشاء، لكنك لا تستطيعُ أن تشاءَ ما تشاء: الطبعُ خِلقةٌ والمحفزاتُ تحتم.',
+    quote:{ar:'تستطيعُ أن تفعلَ ما تشاء، لكنك لا تستطيعُ أن تشاءَ ما تشاء',src:'في حرية الإرادة'},
+    terms:['الطبع','حتمية المحفزات'],
+    paras:[
+     `يفتتحُ «بحثُ حريةِ الإرادة» — مسألةُ مسابقةِ الأكاديميةِ النرويجية — المحورَ بأنصعِ صياغة: تستطيعُ أن تفعلَ ما تشاء، لكنك في أيِّ لحظةٍ من حياتك لا تستطيعُ أن تشاءَ إلا شيئاً واحداً محدداً، ولا شيءَ غيره إطلاقاً. وتفصلُ الآلةُ اللاتينيةُ الفعلَ عن الكينونة: فالفعلُ حرٌّ من جهةِ الإمكانِ الجسدي؛ أما الوجودُ والإرادةُ فلا: كائنٌ مكوَّنٌ سلفاً لا يمكن أن يكونَ مصدرَ تكوينِ نفسِه دون تسلسلٍ إلى ما لا نهاية.`,
+     `والبرهانُ حتميٌّ في مستوييه: فالمحفزاتُ تُحدِّدُ الإراداتِ عبرَ الطبعِ الفردي — فطريٌّ، لا يتبدل، فرديٌّ كقانونٍ طبيعي — كما تُحدِّدُ الأوزانُ حركةَ الميزان: يمكنك أن تبدلَ المحفزَ الموضوعَ في الكفة، لا أوزانَ الميزانِ نفسِه. والتجاربُ المذكورةُ فسيولوجية: اختيارُ الكلبِ بين السوطِ واللحمِ ليس حراً أكثرَ من «اختيار» الحجرِ للأرض. والعقلُ — وهو عضوُ الإرادة — يصلُ متأخراً ويخدم: يخترعُ الأسباب، لكن الإرادةَ كانت قد حُسمت بما هو الكائنُ نفسه.`,
+     `فينكشفُ غلطُ الأخلاقيين: فالمسؤوليةُ لا تتعلقُ بوجوهِ الفعلِ بل بكينونةِ الطبع — ولهذا كان الإحساسُ بالذنب بديهياً رغم حتميةِ الإرادة؛ فالضميرُ يشهدُ على ماهيةِ الإرادةِ لا على حريتها. والحريةُ الوحيدةُ الممكنةُ تقعُ خارجَ الزمن، في الطبعِ المُدرَكِ للإرادة — الشيءِ في ذاته — ولا تظهرُ اختياراً بين محفزاتٍ بل فعلاً واحداً يُتصورُ خارجَ النظامِ السببي: إنكارُ الإرادةِ لنفسها، وهو البابُ الذي يدخلُ منه إشكالُ المحورِ الثالث.`]},
+   {name:'نيتشه',sub:'إرادةُ القوة',life:'١٨٤٤ — ١٩٠٠م',place:'بازل · سلْس ماريا',work:'ما وراء الخير والشر §١٩ · جينيالوجيا الأخلاق',
+    ess:'لا إرادةَ وراءَ الدوافع — الإرادةُ اسمُ تراتبِها؛ والحريةُ مقامٌ يُكتسبُ لا ملكةٌ تُوهَب.',
+    quote:{ar:'طاعةُ المرءِ لنفسِهِ أقسى الطاعات',src:'هكذا تكلم زرادشت، في تجاوز الذات'},
+    terms:['إرادة القوة','التسامي','الاستثناء'],
+    paras:[
+     `ضربةُ نيتشه الأولى على الذاتِ نفسِها: فلا «أنا» يقفُ وراءَ الفكرِ والإرادة — الفاعلُ اختلاقٌ نحويٌّ اخترعناه للفعل. والذي يوجدُ وراءَ الفكرِ دوافعُ: أنانٍ ثانويةٌ تفسرُ وتضغطُ وتُقيِّم، لكلٍّ منها منظورُه. والإرادةُ نفسُها، كما يحللها «ما وراء الخير والشر»، بنيةٌ مركبةٌ من إحساسِ الآمرِ والمأمور: فالإرادةُ هي شعورُ التراتبِ الآمِرِ للدوافع، وحريةُ الإرادة هي اللذةُ الخاصةُ لمن يعرفُ نفسه مطاعاً في جيشه.`,
+     `وتصيرُ أنطولوجيا الرغبةِ إرادةً للقوة: لا حفظاً للذات — الذي يهزأُ به نيتشه حسابَ البقالين وفلسفةَ الجوعِ الحسابية — بل توسعاً: سعيٌ إلى النموِّ وتجاوزِ المقاومةِ وفرضِ الصورة. فالرغبةُ تستهدفُ تشديدَها هي؛ وموضوعاتُها مناسباتٌ لا محطات. وبهذا ينتقلُ سؤالُ المحورِ القديمُ إلى نغمةٍ جديدةٍ كلية: فالإرادةُ ليست قوةً تعلو الرغبة، الإرادةُ اسمُ تنظيمِ الرغبة — التراتبُ نفسُه، سواءُ حكمه دوافعُ فوضويةٌ أم اكتسبَ نظاماً ودرجات.`,
+     `فالحريةُ إذن تُكتسبُ ولا تُوهب: فالفردُ السيادي هو الاستثناءُ الذي أطاعَ نفسَه — أطولُ تجاوزٍ للذات، والانضباطُ الذي تكتسبُ به الدوافعُ تراتبَها ويصيرُ أعلاها خلاقاً: فالفنُ عند نيتشه هو المُمكِّنُ الأعظم، التسامي الذي تتحولُ به ضغوطُ الدوافعِ إلى صورة. والحرُّ ليس من لا رغباتِ له، ولا من انتصرت إرادتُه عليها، بل من اكتسبت رغباتُه أسلوباً — سيدنةُ الذاتِ جمالاً، ضد سيدنةِ ديكارت اللامتناهية وضد إنكارِ شوبنهاور معاً.`]},
+   {name:'برغسون',sub:'الذاتُ كلُّها',life:'١٨٥٩ — ١٩٤١م',place:'باريس',work:'مقالة في المعطيات المباشرة للوعي، ١٨٨٩م',
+    ess:'الفعلُ الحرُّ ليس إرادةً تهزمُ الرغبة، بل شخصيةُ الذاتِ كلُّها تنبثقُ دفعةً واحدة.',
+    quote:{ar:'نحن أحرارٌ حين تنبثقُ أفعالُنا عن شخصيتِنا كلِّها',src:'المعطيات المباشرة للوعي، الفصل الثالث'},
+    terms:['الديمومة','حرية الإرادة'],
+    paras:[
+     `يهجم برغسون في «المعطيات المباشرة» على البرهانِ الحتمي من جذره: خلطِ الزمنِ بالمكان. فعلمُ النفس الآلي يعاملُ الذاتَ سلسلةَ حالاتٍ متجاورة — رغباتٍ ودوافعَ وقراراً — مصفوفةً كخرزاتٍ في سلك، تجري بينها العليةُ من الخارج كما بين الأشياء الفيزيائية. أما الذاتُ الحقيقيةُ فديمومةٌ: حالاتُها تتداخلُ وتنضجُ بعضُها في بعضٍ بلا حواف، ولا تُفصلُ ولا تُعدُّ إلا بعدَ الفعل، حين يُقرأ الماضي قراءةً خلفيةً كأنه كان دائماً سينتهي إلى ما انتهى إليه.`,
+     `والنتيجةُ تضربُ الطرفين معاً: فالحتميةُ والإيمانُ العاديُّ بالاختيارِ الحر يشتركان في علمِ النفسِ المكانيةِ نفسِه. فالفعلُ المجرَّدُ من فاعله، منظورٌ إليه من الخارج، قابلٌ دائماً للتفسيرِ بمقدماتِه — لكن التفسيرَ يصفُ الفعلَ الميت، الفعلَ المترسبَ في العالمِ الخارجي، لا الاختيارَ الحي. فالفعلُ الحرُّ ليس بلا سبب؛ بل سببُه من نوعٍ آخر: الذاتُ المتطورةُ كلُّها، التي هو تعبيرُها الفريد: نحن أحرارٌ حين تعبر أفعالُنا عن شخصيتِنا كلِّها، بذلك الشبه الذي لا يُحدَّد بين العملِ وتوقيعِ صاحبه.`,
+     `وعلى المحورِ يُذيبُ برغسون التقابلَ الكلاسيكيَّ بين الإرادةِ والرغبة بوصفه أثراً من آثارِ الأنموذجِ المكاني. فما نسميه عادةً إرادةً تقهرُ رغبةً هو، في الأغلب، الذاتُ السطحية — العادةُ والتقليدُ ودوافعُ المجتمعِ المتبلورةُ فينا — تسحقُ ديمومةَ الذاتِ العميقة: إرادةُ المجتمعِ فينا تهزمُ إرادتنا نحن. فالفعلُ الحرُّ ليس إرادةً ضد الرغبة؛ بل توليفُ الرغبةِ في الذاتِ كلِّها — قرارُ ديمومةٍ، لا ساحةُ معركةِ قوى.`]}
+  ]},
+ {no:'المحور الثالث',cat:'الرغبة والسعادة',q:'هل السعادةُ ممكنةٌ لكائنٍ راغبٍ — وبأيِّ ثمن؟',lect:'desire-ax3',
+  featured:[
+   {name:'أبيقور',sub:'تدبيرُ الرغبة',life:'٣٤١ — ٢٧٠ ق.م',place:'ساموس · الحديقة، أثينا',work:'رسالة إلى مينوكيوس · المذاهب الرئيسية',
+    ess:'السعادةُ تدريبُ الرغبةِ على حدودِها الطبيعيةِ الضرورية — واللاشباعُ شقيٌّ بالتعريف.',
+    quote:{ar:'حدُّ اللذةِ هو زوالُ كلِّ ألم',src:'رسالة إلى مينوكيوس'},
+    terms:['تصنيف الرغبات','الطمأنينة','الحس الراشد'],
+    paras:[
+     `تُجري «الرسالة إلى مينوكيوس» التصنيفَ القانونيَّ الذي تبناه التقليدُ كله: فمن الرغباتِ ما هو طبيعيٌّ وضروري، ومنها ما هو طبيعيٌّ غيرُ ضروري، ومنها ما ليس طبيعياً ولا ضرورياً بل وليدُ رأيٍ فارغ. فالطبيعيُّ الضروري — الشرابُ ضدَّ العطش، والخبزُ ضدَّ الجوع، والسكنُ ضدَّ البرد — يزيلُ الألمَ ويؤلفُ الأرضيةَ الجسديةَ لكلِّ لذة؛ والطبيعيُّ غيرُ الضروري، من أصنافِ الطعامِ الفاخر، يُنوِّعُ اللذةَ ولا يضيفُ إلى حدِّها مثقالاً؛ والفارغُ — الجاهُ والثراءُ والمجدُ والخلودُ كما يتخيله العوامُّ — آراءٌ غرسها المجتمعُ لا حدَّ طبيعياً لها، ولذلك فهي بالبناءِ لانهائية.`,
+     `والحسُّ الراشدُ هو السيدُ المطلقُ لهذا التصنيف، وهو — كما يقول أبيقور — أصلُ الفضائلِ كلِّها: الحسابُ الذي يقايضُ بالآلامِ الحاضرةِ لذاتٍ أعظم، وبالشدةِ اللحظيةِ طمأنينةً مستقرة، ويزنُ كلَّ موضوعٍ بحدِّ الطبيعةِ الثابت. فالقليلُ يكفي من اقتنعَ بالقليل؛ وليس لمن يملكُ الكثير — قلبُ المأثورِ الذي يجعلُ حدَّ الغنى دالةً في انضباطِ الرغبةِ لا في حجمِ الحظ.`,
+     `وجوابُ المحورِ إذن تدبيرٌ لا مذهب: فالسعادة — اللذةُ المستقرةُ للطمأنينةِ، والخلاصُ من مخاوفِ الآلهةِ والموت، مقروناً بزوالِ ألمِ الجسد — هي بالضبطِ اقتطاعُ الرغبةِ إلى قسمِها الضروريِّ القابلِ للإشباع. فلذةُ «الحديقة»، التي شوهها الافتراءُ بالولائم، اقتصادٌ في الرغبة: تدقيقٌ حسابيٌّ تُشطبُ فيه الرغباتُ الباطلةُ بوصفها أوهاماً، وتُحفظُ الضروريةُ لأنها وحدها تدفع. فاللاشباعُ شقيٌّ بالتعريف؛ والحكيمُ سعيدٌ لأنه نظمَ الطلبَ نفسَه على مقاسِ ما يمنحه العالمُ فعلاً.`]},
+   {name:'باسكال',sub:'التسلية',life:'١٦٢٣ — ١٦٦٢م',place:'كليرمون · باريس',work:'أفكار، المقطع ١٣٩',
+    ess:'مشاغلُ البشرِ كلُّها إنما تُرادُ لصرفِهم عن التفكيرِ في حالِهم — الصيدُ يخفي الصيادَ عن نفسه.',
+    quote:{ar:'كلُّ مشاغلِ البشرِ إنما تُرادُ لصرفهم عن التفكير في حالهم',src:'أفكار، ١٣٩'},
+    terms:['التسلية','السآمة','الرهان'],
+    paras:[
+     `يفتتحُ مقطعُ التسلية على بينةٍ تجريبية: فكلُّ مشاغلِ البشريةِ إنما تُرادُ لغايةٍ واحدة — أن تصرفَ الإنسانَ عن التفكيرِ في حالِه. فالملكُ المحاطُ بخمسةِ آلافٍ من الصيادين وأصنافِ الملاهي يبقى أشقى الناسِ إن تُركَ إلى نفسه أسبوعاً واحداً بلا تسلية؛ والنبيبُ يطاردُ الأرنبَ عبرَ الحقولِ ولا يخطرُ له أن يشتريه، لأن ما يطلبه ليس الفريسةَ بل المطاردةُ التي تحجبُه عن نفسه. فالصيدُ مطلوبٌ هرباً: الرغبةُ رحلةُ فرارٍ لا رحلةَ وصول.`,
+     `ويعكسُ التحليلُ أبيقورَ في القاعِ الأعمق: فمشكلةُ السعادةِ ليست وفرةَ الموضوعاتِ ولا ندرتَها، بل الذاتُ التي لا يخدرها موضوع. فإذا زالتِ الموانعُ صارَ الراحةُ لا يُطاقُ بما يجلبُ من سآمة؛ ونطلبُ النشاطَ ضدَّ عوائقَ بعينها لنفلتَ من الراحةِ التي كانت ستكشفُنا — بؤسُ حالٍ لا عزاءَ لها، ويقينُ موتٍ، وجهلٌ وُضعنا فيه. وحتى خيرُ الملوك — أن يُبقوه معتقداً سعادتَه بتلقينه أخبارَ المعركة — تدبيرُ رجلٍ لا يجوزُ أن يُتركَ مع نفسه.`,
+     `ومن هنا الاستحالةُ المزدوجةُ التي ينصبها المقطعُ مذهباً: فسعادةٌ في هذا العالمِ لا تكون، لأن الراحةَ تكشفُ البؤسَ والنشاطَ يخفيه ولا يصنعُه؛ والمخرجُ الذي يقترحه الرهانُ — الهاويةُ اللانهائيةُ التي لا يملؤها إلا موضوعٌ لا نهائيٌ ثابت، أي الله. فعلى المحور يُصدِرُ باسكال أقتمَ حكمٍ صدرَ قط على معادلةِ الرغبةِ والسعادة: الرغبةُ عارضُ الفرارِ من الحقيقة، وإشباعُها هو الآليةُ نفسُها التي يمدُّ بها الفرارُ عمرَه. وكلُّ نظريةٍ حديثةٍ في الاستهلاكِ التعويضي حاشيةٌ على هذا المقطع.`]}
+  ],
+  cards:[
+   {name:'كانط',sub:'مثالُ الخيال',life:'١٧٢٤ — ١٨٠٤م',place:'كُونِغسبرغ',work:'تأسيس ميتافيزيقا الأخلاق · نقد العقل العملي',
+    ess:'السعادةُ مثالٌ من نسجِ الخيال؛ والأخلاقُ قانونٌ لا يستشيرُ الميل.',
+    quote:{ar:'السعادةُ مثالٌ من نسجِ الخيالِ لا العقل',src:'تأسيس ميتافيزيقا الأخلاق، الثالث'},
+    terms:['الخير الأسمى','مثال الخيال'],
+    paras:[
+     `يُدارُ الهدمُ في «التأسيس» بجملةٍ واحدة: فالسعادةُ مثالٌ لا للعقلِ بل للخيال. لا مفهومَ محدداً لما يُشبعُ فعلاً، لأن مكوناتِ السعادةِ تتبدلُ بمزاجِ الذات — سعادةُ هذا خسارةُ ذاك — بل وتتبدلُ بأحوالِ الذاتِ نفسِها: فالفقرُ يجعلُ الغنى كلَّ السعادةِ والمرضُ يجعلُ الصحةَ كذلك. فأخلاقٌ مبنيةٌ على السعادةِ كانت ستكون تجريبيةً عرضية، أخلاقَ حسٍّ راشدٍ تليقُ بكلِّ مزاج؛ والأخلاقُ تقتضي قانوناً صالحاً لكلِّ الكائناتِ العاقلةِ من حيث هي كذلك، والميلُ لا يشرِّعُ ذلك أبداً.`,
+     `ثم ترفعُ «النقدُ الثاني» رهانَ المحورِ إلى تعارضٍ قاطع: فنحنُ بوصفنا كائناتٍ طبيعيةً نرغبُ في السعادة؛ وبوصفنا كائناتٍ عاقلةً ملتزمونَ بالقانونِ الأخلاقي، ولا شيءَ في هذا العالمِ يضمنُ التقاءَ الاثنين. وحلُّ الجدلِ هو الخيرُ الأسمى — التناسبُ بين الاستحقاقِ والسعادة — الذي لا يوفرهُ نظامٌ طبيعي، فيطالبُ به العقلُ العملي: تسليمانِ باللهِ والخلود، لا برهانينِ نظريين بل مطلباً أخلاقياً في قابليةِ العالمِ للفهم. فالسعادةُ لم تُرفض؛ إنها أُجِّلت إلى نظامٍ أخلاقيٍّ لا يستطيعُ التخمينُ التحققَ منه ولا العملُ التخلي عنه.`,
+     `والحكمُ على الرغبةِ إذن مزدوج: فالميولُ عمياءٌ وعبيدٌ — يُدبَّرون ولا يُكرَّمون، والإرادةُ الخيرةُ، الخيرةُ بلا قيد، هي وحدها ما يمكن أن يكونَ غايةً في ذاته. ومع ذلك يمنحُ «نقدُ ملكة الحكم» التنازلَ الوحيدَ الذي يصالحُ المحورَ مع نفسه: فحكمُ الذوق، الرضا غيرُ المصلحيِّ بالجميل، هو النظيرُ الحسيُّ للأخلاقي — اللذةُ الوحيدةُ التي لا تُسقطُ من قدرِ من يتلذذُ بها. فالرغبةُ نفسُها لا تُلام؛ السيادةُ هي التي تُلام.`]},
+   {name:'شوبنهاور',sub:'السعادةُ السالبة',life:'١٧٨٨ — ١٨٦٠م',place:'فرانكفورت',work:'العالم كإرادة وتمثيل · مقالات وتفاريس',
+    ess:'السعادةُ سالبةٌ في جوهرها: أقصى ما يُنالُ كفُّ الإرادةِ عن الإلحاح.',
+    quote:{ar:'الثروةُ كماءِ البحر: كلما ازددتَ شرباً ازددتَ عطشاً',src:'مقالات وتفاريس'},
+    terms:['البندول','السعادة السلبية'],
+    paras:[
+     `بعد أن كانت السعادةُ عند أبيقور تدبيراً للرغبة، تصيرُ عند شوبنهاور سالبةً في جوهرها: فالرغبةُ معاناةٌ إيجابية — ضغطُ الإرادةِ قبل أن ينقصَ أيُّ شيء — والإشباعُ لا يزيلُ هذا الضغطَ بل يمررُه: يطفئُ رغبةً واحدةً ويسلِّمُ الجهازَ النفسيَّ إلى فراغٍ جديدٍ هو الملل. فالحياةُ تتأرجحُ بين ألمِ الطلبِ ومللِ الحصول، والسعادةُ الإيجابيةُ — حالةٌ تستقرُّ فيها اللذةُ — غيرُ واردةٍ في بنيةِ عالمٍ باطنُه إرادةٌ عمياء تضغط.`,
+     `ويترتبُ على ذلك اقتصادٌ كاملٌ للسعادة: فالثروةُ كماءِ البحر، واللذةُ ليست إلا توقفاً مؤقتاً للضغط، والسعادةُ الحقيقيةُ هي غيابُ الشقاء — اليومُ الذي لا ألمَ فيه هو أقصى ما يُرجى. وخيراتِ الإنسانِ ثلاثة: ما هو عليه، وما يملكه، وما يظهرُ به أمامَ الناس؛ وخيرُها الأولُ وحده لا يُسلَّب: فالشخصيةُ هي مقياسُ السعادةِ الأصيل، وما عداها أدوات. فحكمةُ السعيدِ عنده ليست في جمعِ اللذاتِ بل في تخفيفِ الوزنِ الذي يحمله الوجود.`,
+     `والمخارجُ من البندولِ ثلاثةٌ تتدرج: فنُّ التأملِ الجمالي — أن يصيرَ المرءُ ذاتاً نقيةً للمعرفةِ بلا إرادة، لحظاتٍ ينعزلُ فيها العارفُ عن الضغط؛ ثم الشفقةُ التي تكسرُ أنانيةَ الإرادةِ الفردية بإدراكِ ألمِ الآخر؛ ثم في القمة الزهدُ — إنكارُ الإرادةِ لنفسها، الذي يظهرُ في قداسةِ المتحررين. وبهذا يسلمُ شوبنهاورُ ميراثَ المحورِ مقلوباً: لا تدبيرَ للرغبةِ يبلغَ السعادة، بل تحررٌ من قيدِ الطلبِ ذاته — وهي الخاتمةُ التي يتسلمها القرنُ العشرونَ ميراثاً ثقيلاً.`]},
+   {name:'فرويد',sub:'سخطُ الحضارة',life:'١٨٥٦ — ١٩٣٩م',place:'فيينا · لندن',work:'سخط الحضارة، ١٩٣٠م',
+    ess:'الحضارةُ مبنيةٌ على التنازل: أمنُ النوعِ مشترى بسلاحِ الفردِ الغريزي.',
+    quote:{ar:'النيةُ أن يكونَ الإنسانُ سعيداً ليست مدرجةً في مخططِ الخليقة',src:'سخط الحضارة، ١٩٣٠م'},
+    terms:['مبدأ اللذة والواقع','التنازل','إيروس وتاناتوس'],
+    paras:[
+     `يعيدُ «سخطُ الحضارة» فتحَ المحورِ على مستوى النوع: فبرنامجُ مبدأِ اللذة — السعادةُ إشباعٌ عرضيٌّ لضغطِ الدوافع — يصطدمُ بثلاثةِ مصادرَ عظيمةٍ للشقاء: الجسدُ الذي ينحلُّ بالموت، والعالمُ الخارجيُ الذي يطغى، والناسُ الآخرون. وتلي ذلك الجملةُ الحاكمةُ للكتابِ كله: ليُشعِرْنا النظامُ كأنما لم تُدرَج في مخططِ الخلقِ نيةُ أن يكونَ الإنسانُ سعيداً. ووسائلُ الدفاعِ تخفيفيةٌ كلُّها: السُّكرُ كيمياءُ الفرار؛ والعزلةُ استقالةُ الناسك؛ والتسامي إشباعاتُ الفنِّ والعلمِ المزاحة؛ والحبُّ خلاصةُ السعادةِ وأكبرُ مخاطرها.`,
+     `ولسخطُ العنوانِ أصلاً دقيقاً: فالحضارةُ مبنيةٌ على التنازل. فإمكاناتُ الإشباعِ الممنوعةُ — الجنسُ المقيَّدُ بأشكالٍ منظمة، والعدوانُ المضحَّى به لصالحِ الجماعة — تؤلفُ الأنا الأعلى الثقافي، وأمنُ الجماعةِ مشترى بسلاحِ الفردِ الغريزي. فالسعادةُ عرضيةٌ ونسبيةٌ بنيوياً: لذةُ حاجةٍ مُشبعة، وراحةُ توترٍ مُفرَّغ، تُلمَحُ على خلفيةِ مصادرةٍ قائمة — ولهذا لا يزيدُ الرفاهُ الاقتصاديُ شعورَ السعادةِ مثقالاً، كما يلاحظ فرويد.`,
+     `والجدلُ الأخيرُ يعارضُ إيروس — الدافعَ الذي يربطُ وحداتٍ أكبرَ فأكبر — بدافعِ التدميرِ الذي يفكُّها: حربٌ أهليةٌ للنوعِ ساحتُها معركةُ نفسِ الفرد، ومعاركُها الجاريةُ يقرؤها فرويد مباشرةً في سياسةِ لحظته. فحكمُ المحورِ على هذه الورقةِ حسمٌ نهائي: إشباعُ الرغبةِ محدودٌ بنيوياً بالتعايش، إذ لم تُستشر رغبةُ الآخرَ قط — ولذلك كانت لعبةُ الرغبةِ دائماً، من أولِ يوم، مشكلةَ المجتمع. ومن هنا بالضبط يفتتحُ الجزءُ الثاني من الدفتر.`]}
+  ]}
+]},
+/* ================= القسم الثاني: المجتمع ================= */
+{id:'society',no:'القسم الثاني',ar:'المجتمع',sub:'من حوار «هي وهو» إلى الأجهزة التي تُصنعُ فيها طاعتُنا',
+ problem:{tag:'محاورة · الوضعية المشكلة',ar:'هي وهو — حوار بين امرأة ورجل',concept:'society-concept',lect:'society-game',
+  quotes:[],cards:[
+   {name:'أفلاطون',sub:'أسطورةُ النصف',life:'٤٢٨ — ٣٤٨ ق.م',place:'أثينا',work:'المأدبة، ١٨٩د–١٩٣د',
+    ess:'الحبُّ طلبُ النصفِ المفقود: فالرغبةُ في الآخرِ أصلُها وحدةٌ قديمةٌ انشطرت.',
+    quote:{ar:'كانَ الكائنُ البشريُّ في الأصلِ كتلةً واحدةً ذاتَ وجهين، فشطرَهُ زيوس فصارَ كلُّ نصفٍ يطوفُ باحثاً عن نصفِه',src:'المأدبة، ١٩٣د (تصرف)'},
+    terms:['أسطورة النصف','الرغبة','الحب'],
+    paras:[
+     `في «المأدبة» يسردُ أرسطوفانُ أسطورةً تؤسسُ للحبِّ قبل أن تؤسسَ له كلُّ الطب: كانَ الإنسانُ في الأصلِ كائناً مدوَّراً ذا وجهينَ وأربعِ يدَينَ وأربعِ أرجل، قويَّ الكبرياءِ حتى همَّ بغزوِ السماء، فقطعَ زيوسٌ الكتلةَ نصفينَ ليعتدلَ الجنسُ البشريُّ ويستقيمَ له التعبُّد. ومن يومها كلُّ نصفٍ يطوفُ في العالمِ يلتمسُ نصفَهُ الآخر، فإذا التقيا اشتدَّ العناقُ حتى يذوبا معاً في الكتلةِ القديمة.`,
+     `وتفتحُ الأسطورةُ المحاورةَ على قاعها: فالرغبةُ في الآخرِ ليست حاجةً تُطفأ بل ندباً قديماً في الكيان — فما نطلبه منذ الأزلِ هو الوحدةُ — والحبُّ اسمُ إصلاحِ الإنسانِ القديم: فكلُّ منا نصفُ إنسانٍ مشطور، يطلبُ في كلِّ علاقةٍ استعادةَ كمالِه. فالآخرُ ليس وسيلةً ولا حتى رفيقاً فحسب: إنه النصفُ المفقودُ من تعريفِ الذات، ولهذا كان غيابُه جرحاً في الكيان لا نقصاً في الأشياء.`,
+     `ويمتدُّ أثرُ الأسطورةِ إلى سؤالِ الوحدة: فإذا كان الثنائيُّ نصفينِ لجسدٍ واحد، فإن الحوارَ بين «هي» و«هو» ليس حوارَ غريبين بل حوارَ شطرين — وهو أقصى تعبيرٍ عن أطروحةِ الدفتر: الإنسانُ لا يرغبُ وحده، لأنه أصلاً لم يكن وحده. وبين أسطورةِ النصفِ هذه وجدلِ الاعترافِ عند هيغل يمتدُّ خطٌّ واحد: فالحبُّ معرفةُ الذاتِ في مرآةِ الآخر.`]},
+   {name:'هيغل',sub:'جدلُ الاعتراف',life:'١٧٧٠ — ١٨٣١م',place:'ينا · برلين',work:'فينومينولوجيا الروح، الفصل الرابع',
+    ess:'الوعيُ الذاتيُّ لا يبلغُ حقيقتَه إلا باعترافِ وعيٍ ذاتيٍّ آخر: الرغبةُ تقتضي الاعتراف.',
+    quote:{ar:'الوعيُ الذاتيُّ لا يبلغُ إشباعَه إلا في وعيٍ ذاتيٍّ آخر',src:'فينومينولوجيا الروح، الفصل الرابع'},
+    terms:['الاعتراف','السيد والعبد','الرغبة'],
+    paras:[
+     `ينقل هيغلُ المحاورةَ من الحبِّ إلى البنية: فالوعيُ الذاتيُّ لا يوجدُ إلا بواسطةِ اعترافٍ — أن يراهُ وعيٌ آخرُ ويعرفَ فيه ذاتَه. والإنسانُ أولَ ما هو رغبةٌ في الرغبة: أن يرغبَ في أن يكونَ مرغوباً فيه، أن يُعترفَ به ذاتاً حرة. ولهذا كانت أولَ علاقةٍ بين وعيينَ صراعاً حتى الموت: فكلٌّ يعرضُ حياتَه للخطرِ ليثبتَ أنه أعلى من الحياةِ الحيوانية، وأن حريتَه أغلى عنده من مجردِ بقائِه.`,
+     `وينتهي الصراعُ إلى التمييزِ الشهير: سيدٌ خاطرَ بحياته فانتصر، وعبدٌ خافَ الموتَ فاستسلم؛ لكن حكايةَ السيدِ مفلسةٌ بالبنية: فاعترافُ العبدِ لا قيمةَ له لأنه اعترافُ من لا يُعدُّ ذاتاً حرة؛ فبقي السيدُ معتمداً على وعيٍ لا يقرُّ به. أما العبدُ فيتشكلُ بالعملِ والخوفِ حتى يبلغَ استقلالَه: فالعملُ تشكيلٌ للأشياءِ يمنحُ العبدَ يقيناً بذاتِه لا يمنحُهُ له أحد.`,
+     `وعلى «هي وهو» يهبُ هيغلُ المعادلةَ الصارمةَ للحوار: فعلاقةُ اثنينَ ليست تبادلاً بين جاهزين، بل نشأةٌ متبادلة — فكلُّ طرفٍ يصيرُ ذاتاً فقط في اعترافِ الآخر. فالحبُّ عند هيغل ليس ذوباناً كما عند أفلاطون، بل اعترافٌ متبادلٌ بين حريتين؛ والفشلُ في الاعترافِ يفتحُ سلسلةَ السيدِ والعبدِ التي ستنتقلُ بها من الغرفةِ الواحدةِ إلى سؤالِ المحورِ الثالث: سلطةُ المجتمع.`]},
+   {name:'سارتر',sub:'النظرة',life:'١٩٠٥ — ١٩٨٠م',place:'باريس',work:'الوجود والعدم، الجزء الثالث · على الحال، ١٩٤٤م',
+    ess:'النظرةُ تُشيِّئُني: فالآخرُ هو ذاك الذي يحيلُني إلى موضوعٍ في عالمِه.',
+    quote:{ar:'الجحيمُ هو الآخرون',src:'على الحال (مسرحية)، ١٩٤٤م'},
+    terms:['النظرة','الآخر','الصراع'],
+    paras:[
+     `يفتتحُ سارترُ علاقةَ «هي وهو» بظاهرةٍ أولى: النظرة. فما إن يرمقني الآخرُ حتى ينقلبُ العالمُ: فبعد أن كنتُ مركزَ عالمي وسيِّدَ إحداثياته، أصيرُ موضوعاً في عالمٍ مركزُه هو؛ أُرى، وأُوزن، وأُدرَج. فالخجلُ ليس عارضاً نفسياً بل تجربةُ انكشافي موضوعاً: أن أكونَ للآخرِ ما هي «المائدةُ» لي أنا.`,
+     `ومن النظرةِ يشتقُّ سارترُ بنيانَ العلاقات: فالحبُّ محاولةُ امتلاكِ حريةِ الآخرِ بوصفها حريةً — وهي استحالةٌ تركيبية: أن يختارَ الآخرُ أن يختارني، فلا يبقى حراً إلا بأن يكونَ عبداً طوعياً، ولا يبقى عبداً طوعياً إلا بأن يظل حراً. والغيرةُ والتجاهلُ صيغٌ لهذه الاستحالة. فالجحيمُ ليس الآخرون لأنهم أشرار، بل لأن وجودَهم يكشفُ حقيقتي موضوعاً ويسلبُني مركزيتي — والجحمةُ ألا أستطيعَ أن أستحوذَ على وعيٍ حر.`,
+     `وعلى المحاورةِ يقلبُ سارترُ هيغل: فلا مصالحةَ نهائيةَ في الاعتراف، بل توازنُ صراعٍ لا يُختم؛ وتبقى حريةُ كلِّ طرفٍ هي حجرَ عثرةِ الآخر. فالحوارُ بين «هي» و«هو» مسرحٌ لمعادلةٍ لا تُحلُّ إلا لحظياً: أن تكونَ مع الآخرِ هو أن تقبلَ أن تكونَ لديه، وأن تبقى لنفسك — وهذا التوترُ بعينِه سيدخلُ منه سؤالُ الوحدةِ الثانيةِ من بابه الواسع.`]}
+  ]},
+ axes:[
+ {no:'المحور الأول',cat:'أسس المجتمع',q:'هل المجتمعُ كمالُ طبيعتِنا — أم الصنعُ الذي يصححُها؟',lect:'society-ax1',
+  featured:[
+   {name:'أرسطو',sub:'الحيوانُ السياسي',life:'٣٨٤ — ٣٢٢ ق.م',place:'أثينا · الليسيوم',work:'السياسة، الكتاب الأول، ٢',
+    ess:'المدينةُ موجودةٌ بالطبيعةِ لغرضِ الحياةِ الحسنة — والجزءُ المبتورُ عن الكلِّ لا يبقى جزءاً.',
+    quote:{ar:'الإنسانُ مدنيٌّ بالطبع',src:'السياسة، ١٢٥٣أ'},
+    terms:['الحيوان السياسي','اللوغوس','الاكتفاء الذاتي'],
+    paras:[
+     `تجادلُ «السياسة» من برهانِ الكلام: فالطبيعةُ لا تفعلُ شيئاً عبثاً، والإنسانُ وحدهُ بين الحيوانِ مزوَّدٌ باللوغوس — البيانِ الذي يُفصحُ عن النافعِ والضار، ومن ثمَّ عن العادلِ والظالم، والخيرِ والشرِّ مشتركين؛ فصوتُ الحيوانِ لا يدلُّ إلا على اللذةِ والألم، أما الكلامُ — وهو مشتركٌ في المدينة — فموجودٌ بالضبطِ لبيانِ النافعِ والجائر. ومن هذه العُدة تتبعُ الأطروحة: الإنسانُ مدنيٌّ بالطبع، ومن كان بلا مدينةٍ بطبيعتهِ لا بسوءِ حظٍّ فهو إما دونَ الإنسانِ وإما فوقَه: إما وحشٌ وإما إله.`,
+     `ويُكملُ البرهانُ النَّسَبيُّ البيان: فاقترانُ الذكرِ والأنثى قائمٌ للتناسلِ كما في قطعانِ الحيوان، والبيتُ قائمٌ لحاجاتِ اليوم، والقريةُ — الناشئةُ من نموِّ البيتِ — لما هو أبعدُ من اليومية، والمدينةُ من ائتلافِ القرى هي تمامُ الاكتفاءِ الذاتي، وغايتُها لا مجردُ العيشِ بل العيشُ الحسن. فالمدينةُ بالطبيعةِ وإن كانت متأخرةً في الزمن؛ لأن الكلَّ سابقٌ بالطبيعةِ على الجزء، كاليدِ المبتورةِ لا تبقى يداً إلا بالتسمية — والمواطنُ المبتورُ عن مدينتِه شطرٌ مشوه.`,
+     `وتقومُ بذلك أطروحةُ المحورِ كاملة: فالمجتمعُ ليس صنعةً تُفرضُ على فردٍ مكتف، بل التمامُ الطبيعيُّ لكائنٍ غيرِ مكتف. الجزءُ من أجلِ الكل، وخارجَ الكلِّ يشوه. وضدَّ اتفاقيةِ السفسطائيين — أن العدلَ مجردُ تعاقدٍ يصنعُه الأقوى — يردُّ أرسطوُ الاجتماعَ إلى الفطرةِ العاقلة. وما يرثه المحورُ من هذه الورقةِ هو الطبيعيةُ التأسيسية: الاجتماعُ لا يُختار، لأن الذي يختارُ هو أصلاً من صنعتِه ونسيجِه.`]},
+   {name:'ابن خلدون',sub:'ضرورةُ العمران',life:'١٣٣٢ — ١٤٠٦م',place:'تونس · القاهرة',work:'المقدمة، الفصل الأول',
+    ess:'التعاونُ ليس سياسةً بل نمطُ وجودِ الإنسان: المجتمعُ يسبقُ الدولةَ ويفوقُها.',
+    quote:{ar:'العمرانُ البشريُّ ضروري',src:'المقدمة، الأول، §١'},
+    terms:['العمران','العصبية','دورة الدول'],
+    paras:[
+     `تُعلنُ الجملةُ الافتتاحيةُ من «المقدمة» علماً جديداً وقانونَه الأول معاً: فالاجتماعُ الإنساني — العمرانُ البشري — ضروري، أي أن الإنسانَ في طبعِهِ لا يستغني عنه. والبرهانُ أنثروبولوجيٌّ قبل أن يكون سياسياً: فالفردُ أعجزُ من أن يطعمَ نفسَه ويحميَها — فالواحدُ لا يطحنُ حبَّه ولا يحدُّ سلاحَه ولا يصمدُ وحدهُ أمامَ الوحوش؛ وطعامُ واحدٍ يحتاجُ عملاً كثيراً، وأمنُهُ يحتاجُ صفوفاً كثيرة. فالتعاونُ ليس سياسةً بل نمطُ الوجودِ الإنساني، وصيغةُ الحكماءِ «الإنسانُ مدنيٌّ بالطبع» تجدُ هنا جسدَها الاجتماعيَّ الكامل.`,
+     `ثم يؤسسُ ابنُ خلدونٍ العلمَ الذي موضوعُه قانونيةُ هذا العمران: فالحضاراتُ تنشأُ وتستحكمُ وتشيخ، والبداوةُ تُقسّي العصبيةَ التي تُرخيها الحضارةُ بالترف، والدولةُ مؤسسةُ القهرِ التي تنصبُها العصبيةُ ويبددها الجيلُ الرابعُ الذي نسيَ ما كلَّفَ البدوَ من ثمن. فدورةُ الفتحِ والاستحكامِ والهرم — أربعةُ أجيالٍ لكلِّ دولة — ليست عظةً أخلاقيةً بل انتظاماً يُدرَس: فالعلمُ بالمجتمعِ ممكنٌ لأن للاجتماعِ أسباباً تجري مجرى السنن.`,
+     `وعلى المحورِ جوابُ ابنِ خلدون أعمقُ طبيعياتِ هذا الملف: فالمجتمعُ يسبقُ الدولةَ ويفوقُها، والرابطةُ التي تمسكُه — العصبيةُ، شعورُ الدمِ والولاءِ والمصيرِ المشترك — تضامنٌ لا تصنعُه تجميعةُ أفراد، ولا يسبقُه عقد. فحيث سيبدأُ هوبزُ من خوفِ الفردِ المعزول، تبدأُ «المقدمة» من تماسكِ الجماعة؛ وحيث يؤسسُ التعاقديون المجتمعَ على اصطلاح، يجدُ ابنُ خلدون الاصطلاحَ جالساً أصلاً على ظهرِ كائنٍ من الدمِ والولاء. فالتصحيحُ دائمٌ ما دامَ السؤال: قبل العقدِ العشيرة، وقبل الدولةِ انضباطُ البادية.`]},
+   {name:'هوبز',sub:'العقدُ المسنودُ بالسيف',life:'١٥٨٨ — ١٦٧٩م',place:'لندن',work:'الليفياثان، الأول ١٣ والثاني ١٧',
+    ess:'من تساوي الضعفِ إلى الخوفِ المتبادلِ إلى العقدِ المسنودِ بالسيف: المجتمعُ أمنٌ مهندَس.',
+    quote:{ar:'حياةُ الإنسانِ في حالِ الطبيعةِ بائسةٌ وخسيسةٌ فظيعةٌ وقصيرة',src:'الليفياثان، الأول، ١٣'},
+    terms:['الحالة الطبيعية','حرب الكل ضد الكل','الإله الفاني'],
+    paras:[
+     `يبني «الليفياثان» حالةَ الطبيعةِ من تساويٍ في القوى يجعلُ الجميعَ عرضةً للجميع: فمن تساويِ الرجاءِ يأتي سوءُ الظن، ومع التنافسِ على الربحِ والتنافسِ على الجاه تصيرُ حالُ الطبيعةِ حربَ كلِّ إنسانٍ ضدَّ كلِّ إنسان — لا قتالاً دائماً بل استعداداً دائماً له، كما يُحكمُ على الطقسِ بمنحنى الفصلِ لا بمطرِ ساعة. وفي هذه الحربِ لا صناعةَ ولا عمارةَ ولا مجتمع، ولا شيءَ فيها ظلمٌ؛ لأن العدلَ والظلمَ لا موضعَ لهما حيثُ لا قوةٍ مشتركةٍ تنصِّلُ الحقوق.`,
+     `والخلاصُ هو العقدُ: تنازلٌ متبادلٌ عن الحق، يتنازلُ فيه كلُّ واحدٍ عن حريتِه في فعلِ ما يشاء مقابلَ التنازلِ نفسِه من الآخرين؛ فالقانونُ الطبيعيُّ الأول يأمرُ بالسعيِ إلى السلمِ حيثُ أمِر به، والثاني ينزلُ عن الحقِّ الطبيعيِّ في كلِّ شيء. لكن العقدَ وحدهُ ورق: «فالعقودُ بلا سيفٍ كلامٌ لا قوةَ فيه» — ولهذا فوَّضَ الجمهورُ السيدَ الذي ليس طرفاً في العقدِ فلا يستطيعُ نقضَه، ويحملُ الرهبةَ التي تجعلُ الوفاءَ بالعهودِ عقلانيةً خالصة.`,
+     `وأطروحةُ المحورِ بمفتاحِ التعاقد: فالمجتمعُ صنعة — الليفياثانُ العظيم، الإلهُ الفاني، المصنوعُ صناعةً كما يُصنعُ الإنسانُ الآليُّ المرسومُ في واجهةِ الكتاب: نفسُه السيادة، ومفاصلُه الثوابُ والعقاب. فأساسُ الاجتماعي لا الطبيعة — ضد أرسطو — ولا الحقُّ الإلهي — ضد المنابر — بل الخوفُ المهندَسُ المتبادل: مبادلةٌ عاقلةٌ لحريةٍ كانت لا تُطاقُ بأمنٍ لا يضمنُه إلا السيف. فالفردُ كاملٌ سابقٌ، يوافقُ على المجتمعِ كما يُوقِّعُ وثيقةَ تأمينٍ على حياته.`]}
+  ],
+  cards:[
+   {name:'روسو',sub:'السلاسل',life:'١٧١٢ — ١٧٧٨م',place:'جنيف · باريس',work:'خطاب في اللامساواة · العقد الاجتماعي',
+    ess:'أن تهبَ نفسَك للجميعِ هو ألا تهبهَا لأحد: طاعةُ القانونِ الذي تشرِّعُه لنفسِك حرية.',
+    quote:{ar:'يولدُ الإنسانُ حراً، وفي كلِّ مكانٍ هو مقيَّدٌ بالسلاسل',src:'العقد الاجتماعي، الأول، ١'},
+    terms:['القابلية للإكمال','الإرادة العامة','الإجبار على الحرية'],
+    paras:[
+     `يبدأُ «خطابُ اللامساواة» بتصحيحِ هوبز من الجذر: فالإنسانُ الطبيعيُّ ليس ذئبَ الأطروحةِ بل حيوانٌ يحفظُ نفسَه ويحنُّ لغيرِه، قابلٌ للإكمال: فحبُّ الذاتِ البريءُ — محبةُ الوجودِ من غيرِ مقارنة — يكفي مع الشفقةِ الفطريةِ — النفورِ الغريزيِّ من ألمِ الكائنِ الحسِّي — ليبقى حالُ العزلةِ وديعاً. فهوبزٌ أسقطَ على الغابةِ كبرياءَ الإنسانِ المدني — المحبةَ الذاتيةَ المقارِنَة المولودةَ في المجتمع. فالطبيعيُّ ليس حربَ الكلِّ بل تقاطعُ سُبُلٍ من غيرِ فتحٍ ولا غزو.`,
+     `وحوادثُ هذا التاريخِ مظلمة: فأولُ من سيَّجَ أرضاً ووجدَ بسطاءَ يصدقونَه هو المؤسسُ الحقيقيُّ للمجتمعِ المدني؛ فالملكيةُ ثم التمايزُ ثم تصاعدُ المحبةِ الذاتيةِ ثم خديعةُ الأغنياءِ بعقدٍ يشرعنُ الغزوَ ويجمِّدُه. ثم يضعُ «العقدُ الاجتماعي» حلَّ المسألة: أن يوجدَ شكلُ ارتباطٍ يدافعُ عن شخصِ كلٍّ ومالِهِ بقوةِ الجمعِ كلِّه، ويبقى فيه كلٌّ — وهو يندمجُ مع غيره — طائعاً لنفسِه فقط، حراً كما كان.`,
+     `والحلُّ تنازلٌ كليٌّ: هبةُ كلِّ مشتركٍ بجميعِ حقوقِه للجماعةِ كلِّها — لأن أن تهبهَا للجميعِ هو ألا تهبهَا لأحد — فيصيرُ الشعبُ السيادي، وإرادتُه العامةُ لا تصيبُ إلا المنفعةَ المشتركة. فتأسيسُ المحورِ إذن مزدوج: الطبيعةُ تمدُّ المادة — حبَّ الذات والشفقةَ والقابليةَ للإكمال — والاصطلاحُ يمدُّ الشكل: الارتباطَ الذي يجعلُ التبعيةَ متبادلةً ومن ثمَّ حرة. فسلاسلُ الجملةِ الأولى لا تُنكر؛ تُصاغُ من جديد: طاعةُ قانونٍ شرَّعهُ المرءُ لنفسه — أولَ مرة — حريةٌ أخلاقية.`]},
+   {name:'لوك',sub:'الحكومةُ بالموافقة',life:'١٦٣٢ — ١٧٠٤م',place:'لندن',work:'رسالة في الحكم الثاني، ١٦٨٩م',
+    ess:'لا أحدَ يخضعُ لسلطةٍ سياسيةٍ دونَ موافقتِه: الحريةُ الطبيعيةُ أصلُ كلِّ شرعية.',
+    quote:{ar:'الناسُ أحرارٌ بالطبيعةِ ومتساوون، ولا يستقيمُ خضوعُ أحدٍ لسلطةٍ إلا بموافقته',src:'رسالة في الحكم الثاني'},
+    terms:['الحالة الطبيعية','العقد الاجتماعي','الملكية'],
+    paras:[
+     `يمضي لوك في الممرِّ الذي فتحه هوبز لكن بفرضيةِ طبيعةٍ أخرى: فحالةُ الطبيعةِ عنده ليست حرباً بل حالةُ حريةٍ ومساواةٍ يحكمُها قانونٌ طبيعيٌّ يأمرُ بأن لا يضرَّ أحدٌ الآخرَ في حياتهِ وحريتِهِ ومالِه. فالحريةُ الطبيعيةُ أن لا يكونَ الإنسانُ تحتَ سلطةِ إنسان، والوحشيُّ في نظريةِ لوك ليس القتالَ بل غيابُ القاضي: فحالةُ الطبيعةِ تنقصُها قاضٍ مشترك، لا ضابطُ سلوك.`,
+     `ومن هنا يُشتقُّ العقدُ اللوكي: فالأفرادُ لا يسلمونَ حقوقَهم كلَّها — كما عند هوبز — بل جزءاً منها: حقَّ كلِّ واحدٍ في قضاءِ خاصتهِ ومعاقبةِ المعتدي، إلى جماعةٍ سياسيةٍ يصنعونها بالموافقة، لغايةٍ واحدة: حفظُ ما هو أصلاً لهم، وفي مقدمتِه الملكيةُ التي تنشأُ من مزجِ العملِ بالطبيعة. فالحكومةُ وكالةُ أمانة، والشعبُ يبقى صاحبَ السيادةِ الأصلي؛ وإذا انحرفتِ الوكالةُ إلى الاعتداءِ على الغاياتِ التي أُنشئت لأجلها عادَ الحقُّ إلى الجماعةِ في تغييرها.`,
+     `وموقعُ الورقةِ في المحور: يمنحُ لوك الفريقَ الاصطلاحيَ صيغتَه الليبراليةَ الهادئة — عقدٌ يوزعُ الحقوقَ بدل أن يصادرها، وأغلبيةٌ تحكمُ بشرطِ احترامِ الحدِّ الذي جُعلت لأجله. وبين سيفِ هوبز الذي لا يُساوَل، وإرادةِ روسو العامةِ التي لا تُقيَّد، يقفُ لوك موضعَ الحارس: فالشرعيةُ موافقةٌ متجددة، والخروجُ من الطبيعةِ ليس بيعاً بل إيداعاً — ومن أودعَ استطاعَ أن يسترد.`]}
+  ]},
+ {no:'المحور الثاني',cat:'الفرد والمجتمع',q:'ماذا يصيبُ الفردَ داخلَ الكلِّ الاجتماعي — تنشئةٌ أم اغتراب؟',lect:'society-ax2',
+  featured:[
+   {name:'دوركهايم',sub:'الواقعةُ الاجتماعية',life:'١٨٥٨ — ١٩١٧م',place:'بوردو · باريس',work:'قواعد المنهج Sociologique · الانتحار',
+    ess:'الفردُ مجتمعٌ مُستبطَن: حتى الفردانيةُ الحديثةُ نفسُها منتجٌ جماعي.',
+    quote:{ar:'حين تتحلَّلُ المعاييرُ يشقى الإنسانُ برغباتِهِ اللانهائية',src:'الانتحار، الكتاب الثالث (تصرف)'},
+    terms:['الواقعة الاجتماعية','الوعي الجماعي','الأنومي'],
+    paras:[
+     `تُعرِّفُ «قواعدُ المنهج» موضوعَ العلم: فالواقعةُ الاجتماعيةُ كلُّ طريقةِ فعلٍ، ثابتةٍ أو غيرِ ثابتة، قادرةٍ على أن تُمارسَ على الفردِ قهراً خارجياً — مؤسساتٌ ولغةٌ وعملةٌ وقانونٌ وتربية: طرائقُ تفكيرٍ وشعورٍ تسبقُ الفردَ وتعيشُ بعده وتضغطُ عليه من الخارج. وعنها يتبعُ أولُ قواعدِ المنهج: عالِجِ الوقائعَ الاجتماعيةَ كأشياء — وفسرِ الاجتماعيَّ بالاجتماعي، لا بعلمِ نفسِ الأفراد؛ فتركيبُ عناصرَ فرديةٍ ينتجُ في الكلِّ ما لا يحملهُ أيُّ عنصر: فالمجتمعُ واقعٌ من طبيعةٍ خاصةٍ به.`,
+     `و«الانتحار» (١٨٩٧م) هو البرهانُ المنفذُ بالموتِ نفسِه: فمعدلُ الانتحارِ ثابتٌ لكلِّ مجتمع، ويتغيرُ شبهَ قانونياً مع التكامل — طرفا الإفراطِ الأنانيِّ والإيثري — ومع التنظيم: فالأنومي هي حالةُ انحلالِ المعاييرِ التي تفقدُ فيها القواعدُ الجماعيةُ قبضتَها على الرغبة. وتعليمُ الكتابِ الثالث هو الجسرُ الكاملُ إلى الوحدةِ الأولى: فشهوةُ الإنسانِ غيرُ المحدودة، إذا أُطلقت من مقياسها الاجتماعي، حُكمَ عليها بالسخطِ الدائم — ف وظيفةُ المجتمع، وراء المنفعة، أن يمنحَ كلَّ رغبةٍ الحدَّ الذي تركتِه الطبيعةُ بلا تحديد.`,
+     `والتربيةُ عند دوركهايم تنشئةٌ اجتماعيةٌ منهجيةٌ لكلِّ جيلٍ جديد: فالإنسانُ مزدوجُ الطبيعة — كائنٌ اجتماعيٌّ متراكبٌ فوقَ كائنٍ فردي، وما يسميه «ذاتَه» هو في معظمه وديعةُ المجتمع: الوعيُ الجماعيُّ وقد صارَ شخصياً. فجوابُ المحورِ هنا بأقصى قوة: الفردُ مجتمعٌ مُستبطَن؛ وديانةُ الحداثةِ نفسِها — عبادةُ الفرد، الفردانيةُ الأخلاقية، قدسيةُ الشخصِ البشري — هي نفسُها وعيُ مجتمعاتنا الجماعي: البرهانُ الأخيرُ أن حتى الفردانيةِ واقعةٌ اجتماعية.`]},
+   {name:'ماركس',sub:'الاغتراب',life:'١٨١٨ — ١٨٨٣م',place:'ترير · لندن',work:'مخطوطات ١٨٤٤ · رأس المال، الأول',
+    ess:'ماهيةُ الإنسانِ مجموعُ العلاقاتِ الاجتماعية — والمسألةُ هي الشكلُ الذي تتخذهُ هذه العلاقات.',
+    quote:{ar:'أفكارُ الطبقةِ الحاكمةِ هي الأفكارُ السائدة',src:'الأيديولوجيا الألمانية'},
+    terms:['الاغتراب','الوجود النوعي','فتيشية السلعة'],
+    paras:[
+     `ترسمُ «مخطوطاتُ ١٨٤٤» جدلَ المحورِ في صيغتِه الأولى: فالعملُ تفعيلٌ للوجودِ النوعي — إذ الإنسانُ يصنعُ نفسَه بصنعِ عالمَه، والمنتجُ ماهيةُ العاملِ مُخارجَةً إلى العالم. وتحتَ رأس المال ينقلبُ هذا الفعلُ الجوهريُّ اغتراباً ذا وجوهٍ أربعة: اغترابٌ عن المنتجِ الذي يواجهُ صانعَه قوةً غريبة؛ وعن الفعلِ نفسِه الذي يفقدُ أن يكونَ إشباعاً ليصيرَ وسيلة؛ وعن الوجودِ النوعيِّ الذي يُختزلُ إلى وسيلةِ عيشٍ جسدي؛ وعن الناسِ الآخرينَ الذين تصيرُ العلاقةُ بهم علاقةَ ملكٍ ومبادلة.`,
+     `ويترجمُ التحليلُ الناضجُ الانقلابَ نفسَه إلى لغةِ السلعة: ففتيشيةُ السلع — الفصلُ الشهيرُ من «رأس المال» — تصفُ علاقةَ المنتجينَ الاجتماعيةَ الخاصةَ وهي تظهرُ لهم كعلاقةٍ بين أشياء: حركةُ السوقِ تواجههم كقدرٍ طبيعيٍّ مستقل، ويصيرُ الفردُ تجسيداً لفئاتٍ اقتصادية — قناعاً بشرياً حاملاً لرأس المال أو قوةِ العمل، فرديةً حقيقيةً لكن وجودَه الاجتماعيَّ يحدده موقعُه في علاقاتِ الإنتاج. والطبقةُ هي هذا الموقعُ وقد صارَ مصيراً جماعياً.`,
+     `وضدَّ وديعةِ دوركهايم وتيارِ تارد معاً، يجيبُ ماركسُ المحورَ بأطروحةٍ عملية: فماهيةُ الإنسانِ مجموعُ العلاقاتِ الاجتماعية — لا فردَ وراءَها يُملأ أو يُنوَّم — والمسألةُ إذن ليست استقلالَ الفردِ عن المجتمع، بل شكلُ علاقاتِ المجتمع. فالاغترابُ هو الانقلابُ الخاصُّ بشكلِ السلعة؛ والحريةُ هي العلاقاتُ نفسُها وقد مُلكت جماعياً: التطورُ الحرُّ لكلِّ واحدٍ شرطُ التطورِ الحرِّ للجميع.`]}
+  ],
+  cards:[
+   {name:'تارد',sub:'تيارُ الاقتداء',life:'١٨٤٣ — ١٩٠٤م',place:'باريس',work:'قوانين الاقتداء، ١٨٩٠م',
+    ess:'المجتمعُ اقتداءٌ: تيارٌ نومناضجيٌّ من الرغباتِ والمعتقداتِ يجري من الاختراعِ إلى التكرار.',
+    quote:{ar:'المجتمعُ هو الاقتداء',src:'قوانين الاقتداء'},
+    terms:['الاقتداء','الابتكار','الجمهور'],
+    paras:[
+     `ضدَّ مجتمعِ دوركهايم «الشيء»، يقترحُ تاردٌ مجتمعاً ليس كائناً بل تياراً: الدورانُ الذهنيُّ بين الأذهان، وحركتُه الأوليةُ هي الاقتداء. فالمجتمعُ اقتداء، والاقتداءُ عند تارد ضربٌ من السَّيرِ النومناضي: الفردُ تحتَ تنويمِ الجماعةِ الإيحائي، يعيدُ الإيماءاتِ والعباراتِ والقبعاتِ والآراء — فالرابطةُ الاجتماعيةُ غفوةٌ خفيفةٌ بين اليقظةِ والنوم. والمحتويانِ الكبيرانِ الجاريانِ في التيار: الرغباتُ والمعتقدات — فالحياةُ الاجتماعيةُ كلُّها تبادلُ رغباتٍ ومعتقداتٍ قبل أن تكون شيئاً مؤسسياً.`,
+     `وتمنحُ القوانينُ التيارَ وجهاتِه: فالاقتداءُ يجري من الداخلِ إلى الخارج، وينحدرُ من الأعلى إلى الأسفل — من الأرستقراطيِّ إلى الشعبي، ومن العاصمةِ إلى الإقليم، ومن الموضةِ القائمةِ إلى العادة الراسية: فالعُرفُ اقتداءٌ قد هرم، والموضةُ اقتداءٌ فتي. والاختراعُ منبعُ التيار: انحرافٌ فردي، جِدَّةُ ذهنٍ واحد، ينسخُه التيارُ في الجسدِ الاجتماعي — فكلُّ تغيُّرٍ اجتماعيٍّ يبدأ هرطقةَ شخصٍ واحد.`,
+     `وقد رأى تارد، قبل عصرِ الإعلامِ بعقود، عالمَ الجمهور: الحشدَ المبددَ من قراءِ الصحف، الكتلةَ بلا جمعٍ الذي تنبأ به جموعُ لوبون وأتقنتهُ القرونُ العشرون. فجوابُه على المحورِ أخفُّ الأجوبةِ وأكثرُها نبؤة: الفردُ والمجتمعُ ليسا حدين بل جرياناً واحداً — الفردُ نقطةُ الاختراعِ ومَرحَلةُ التكرار، والمجتمعُ لا شيءَ إلا تراكمُ الصدى. فالإشهارُ ودوراتُ الموضةِ وانتشارُ «الفيروسي»: نومناضيةُ تارد وقد صارت صناعةً كاملة.`]},
+   {name:'فيبر',sub:'القفصُ الحديدي',life:'١٨٦٤ — ١٩٢٠م',place:'هايدلبرغ',work:'الأخلاق البروتستانتية · الاقتصاد والمجتمع',
+    ess:'القفصُ الحديديُّ ما بقي من روحِ الزهدِ بعد سقوطِ سقالاته — والعقلنةُ قدرُ الذاتِ الحديثة.',
+    quote:{ar:'العالمُ مخلَّعٌ من سحرِه',src:'العلم كحرفة (تصرف)'},
+    terms:['العقلنة','القفص الحديدي','نزع السحر عن العالم'],
+    paras:[
+     `يبدأ علمُ اجتماعِ فيبر من الفعلِ الاجتماعي ذي المعنى — فمنهجُه فرديٌّ — لكن ما يجده فيه عمليةٌ تاريخية: العقلنة، إعادةُ ترتيبِ مجالاتِ الحياةِ الغربيةِ بالإجراءِ المحسوبِ المنضبط، والبيروقراطيةُ أنقى أجسادِها والشكلُ الذي لا يُبارى تقنياً في السيطرةِ على كثيرٍ من الناس: الملف، والموظف، واختصاصُ المنصب، والسرُّ أداتُه الفنية — عالمُ الدوسيهات الذي يُحسم فيه كلُّ شيءٍ بقاعدةٍ وموعد. والمجتمعُ المعقلنُ هو الذي يمكن في المبدأ السيطرةُ على كلِّ شيءٍ فيه بالحساب — أي عالمٌ مخلَّعٌ من سحرِه.`,
+     `ويمنحُ «الأخلاقُ البروتستانتية» الرغبةَ وجهَها في هذا العالم — الجسرُ الكاملُ إلى الوحدةِ الأولى: فـ«الدعوة» المهنيةُ تحوِّلُ قلقَ الاصطفاءِ المسبقِ إلى زهدٍ داخلَ العالم: حياةٌ من العملِ المنهجيِ والادخار، وضبطٌ منتظمٌ لكلِّ شهوةٍ في إنتاجِ علاماتِ الاصطفاء. ومن هذه القناةِ الدينيةِ للرغبةِ ينمو «روحُ الرأسمالية» — ليس الجشعَ الذي هو قديمٌ كالبشر، بل السعيَ المنهجيَّ المحسوبَ للربحِ بوصفه واجباً: تسامي الرغبةِ في المنهج — لوعرفت الوحدةُ الأولى موضوعَها لرأته مروَّضاً في دفترِ الحسابات.`,
+     `والخاتمةُ الشهيرةُ حكمُ المحور: فسقطَ السقالاتُ الدينية، وبقي من روحِ الزهدِ القشرة: القفصُ الحديديُّ للنظامِ المعقلن، الذي لا تعني فيه الغلبةُ على أصنامِ الجسدِ القديمةِ إلا أن آخرَ البشرِ في هذا التطور — مختصينَ بلا روح، مستمتعينَ بلا قلب — يتوهمونَ أنهم بلغوا من الإنسانيةِ درجةً لم يبلغها أحد. فالفردُ داخلَ الكلِّ: طاقةٌ مدرَّبةٌ في ملف، ما لم يقطعِ الروتينَ استثناءٌ كاريزمي — والكاريزما نفسُها تروتينُ إلى منصب.`]},
+   {name:'نيتشه',sub:'القطيع',life:'١٨٤٤ — ١٩٠٠م',place:'بازل · سلْس ماريا',work:'الفجر §٩ · هكذا تكلم زرادشت',
+    ess:'الفردُ عضوُ المجتمعِ الخطرُ للتجاوزِ الذاتي: تحتاجه القطيعُ ولا تكافئه.',
+    quote:{ar:'الدولةُ أبردُ الوحوشِ جميعاً',src:'هكذا تكلم زرادشت، الصنم الجديد'},
+    terms:['القطيع','أخلاق الأعراف','الاستثناء'],
+    paras:[
+     `يعيدُ «الفجر» بناءَ الواقعةِ الأخلاقيةِ الأولى: فأخلاقُ قطيعِ البشرِ الأولى هي أخلاقُ العُرف — أخلاقيةُ الأعراف — الاستعمالُ الأزليُّ الذي يكونُ الفردُ فيه ملكيةً للجماعة، تجربةً للجمع، واجباً صغيراً للكل. والفعلُ الأخلاقيُّ للفردِ في هذا التدبيرِ الأقدم هو المطابقة: أن تتخلقَ هو أن تفعلَ كما فعلَ الجميعُ دائماً. والفردُ بما هو فرد — الواحدُ الذي ينحرف — شيءٌ متأخرٌ نادرٌ مصنوعٌ ضد التيار: ليس مقدمةَ المجتمعِ بل استثناءَه الخطير.`,
+     `ثم تُكملُ سيكولوجيا القطيعِ صورةَ السياسة: فالدولةُ أبردُ الوحوشِ الباردة، تكذبُ بكلِّ الألسنةِ، خيرِها وشرِّها، وعضُّها عضُّ الشرط: حيث تنتهي الدولةُ يبدأ الإنسانُ الذي ليس زائداً. فما يطلبه المجتمعُ لأمنه — المستوَون، الكثيرون، القابلونَ للتبديل — هو بالضبط ما تطلببه ثقافةُ الترتيبِ ضدَّها: فالرعاعُ ليسوا الفقراء بل روحَ الكثرةِ وضجيجَ السوقِ وقد ارتفع قانوناً نافذاً.`,
+     `فجوابُ نيتشه على المحورِ أحدُ انقلاباتِ دوركهايم رأساً على عقب: فسلطةُ المجتمعِ على الفردِ جهازُ أمنِ النوع، والفرديةُ لا وديعتُه بل مخاطرتُه — التجربةُ التي تحتاجها القطيعُ ولا تستطيعُ تكريمَها، والانحرافُ الذي يهلكُ غيرَ معترفٍ به أو يقدَّسُ بعد فواتِه بوصفه تقدماً. فالاستثناءُ عضوُ المجتمعِ في تجاوزهِ لنفسه — والفاتورةُ على الاستثناء: فالروحُ الحرةُ حمى الخلية، ضروريةٌ غيرُ معوَّضة.`]}
+  ]},
+ {no:'المحور الثالث',cat:'سلطة المجتمع',q:'ما الذي يُشرعِنُ الإلزامَ الذي يمارسُه المجتمعُ على أعضائه؟',lect:'society-ax3',
+  featured:[
+   {name:'روسو',sub:'الإرادةُ العامة',life:'١٧١٢ — ١٧٧٨م',place:'جنيف · باريس',work:'العقد الاجتماعي، الكتابان الثاني والثالث',
+    ess:'الإرادةُ العامةُ إرادةُ الشعبِ بوصفه شخصاً واحداً — منبعُ القانونِ المشروعِ وحده.',
+    quote:{ar:'الإرادةُ العامةُ إرادةُ الشعبِ كجسدٍ واحد، لا تصيبُ إلا المنفعةَ المشتركة',src:'العقد الاجتماعي، الثاني، ٣'},
+    terms:['الإرادة العامة','إرادة الجميع','الإجبار على الحرية'],
+    paras:[
+     `محركُ «العقدِ الاجتماعي» هو الفرقُ بين الإرادةِ العامةِ وإرادةِ الجميع. فإرادةُ الجميعِ هي مجموعُ الإراداتِ الخاصة، حاصلُ المصالحِ الخاصة، لا يدخلُه الخيرُ المشتركُ إلا كأصغرِ البواقي؛ أما الإرادةُ العامةُ فهي إرادةُ الشعبِ معتبراً شخصاً جماعياً — إرادةُ كلِّ فردٍ بوصفه مواطنا، متجهةً إلى المنفعةِ المشتركة، مصيبةٌ في وجهتها دائما، لا تُختزلُ إلى أي مجموع. والقانونُ ليكونَ قانوناً يجبُ أن يكونَ عامَّ المصدرِ والموضوعِ والشكل: مشرَّعاً من الشعبِ السيادي، حاملاً على الكل، آخذاً صورةَ العموم.`,
+     `ويطيعُ أعضاءُ الارتباطِ القانونَ ببندِ الميثاق: فمن يأبى طاعةَ الإرادةِ العامةِ أجبرهُ عليه الجسدُ كله — وهذا معناهُ لا أقلَّ ولا أكثر من أنه سيُجبَرُ على أن يكونَ حراً: فرفضُ المنفعةِ المشتركةِ رفضٌ لمواطنتِه نفسِها، والإجبارُ يردُّ المواطنَ إلى الإرادةِ التي كانت ستكونُ له لولا إغضابه. ومسألةُ المشرِّعِ تؤطر الآلةَ كلها: فالشعبُ يجبُ أن يُجعَل قادراً على إرادةِ ما هو فيه — والمشرِّعُ خارجَ السيادةِ التي يخدمها، كالمهندسِ الذي يرسمُ المعبدَ ولا يسكنه.`,
+     `والترجمةُ هي دراما المحورِ نفسِها: فقد فصلَ نقدُ بنجامان كونستان حريةَ القدماء — نصيبَ المواطنِ المباشرَ في التداولِ العام — عن حريةِ المحدثين — الاستقلالَ الخاصَ عن الجمع؛ وقرأت جدالاتُ القرنِ العشرين في بندِ «الإجبار على الحرية» بذرةَ كل استبدادٍ يُدَّعى باسمِ العام. فالجوابُ الروسي بأقصى قوته: السلطةُ مشروعةٌ حين تكونُ إرادةَ المجتمعِ نفسِه — حكمَ الذاتِ على الذات؛ والخطرُ الدائم، المكتوبُ في عبقريةِ المذهب، أن يُدَّعى العامُّ باسمِ طائفة.`]},
+   {name:'فيبر',sub:'الهيمنةُ المشروعة',life:'١٨٦٤ — ١٩٢٠م',place:'هايدلبرغ',work:'السياسة كحرفة · الاقتصاد والمجتمع',
+    ess:'الدولةُ تحتكرُ العنفَ المشروع — والشرعيةُ بنيةُ اعتقادٍ لا صفةٌ ميتافيزيقية.',
+    quote:{ar:'الدولةُ تحتكرُ العنفَ المشروعَ داخلَ ترابها',src:'السياسة كحرفة'},
+    terms:['احتكار العنف المشروع','الهيمنة الشرعية','الكاريزما'],
+    paras:[
+     `يعرفُ «السياسةُ كحرفة» الدولةَ بأشهرِ جملةٍ في المحور: فالدولةُ هي الجماعةُ التي تحتكرُ بنجاحٍ العنفَ الماديَ المشروعَ داخلَ ترابٍ معين — فالعنفُ وسيلةُ الدولةِ لا ماهيتها، والشرعيةُ هي المتغيرُ الذي يُبنى حوله الطاعة. ومن هنا الأنواعُ الثلاثةُ الصافيةُ للهيمنةِ المشروعة: التقليديةُ القائمةُ على قداسةِ العُرفِ الأزلي — «أمسِ الأبديِّ» للأب والرب؛ والكاريزميةُ القائمةُ على الموهبةِ الشخصيةِ الاستثنائية — النبي وقائدِ الحربِ والزعيمِ الملقَّى دعوتُه؛ والعقلانيةُ القانونيةُ القائمةُ على قواعدٍ موضوعةٍ ومنصبٍّ — الملف والموظف والاختصاص.`,
+     `والأنواعُ مثاليةٌ صافية، ومصيرها التحول: فالكاريزما استثناءٌ شخصيٌّ ثوري، ولا تنجو من نجاحها — تروتينُ فتتحجرُ منصباً أو إقطاعاً، وأنصارُ زعيمِ الحربِ يصيرون موظفي ديوان. والحداثةُ هي هذا التحجرُ المكتمل: بيروقراطيةٌ عقلانية-قانونية، الجهازُ الذي لا يُبارى تقنياً للملفِ والسر، يصيرُ جسدَ الدولة — أبردُ البنى وأكثرها حساباً، ينجو فيه سياسيُّ الحرفةِ بشغفٍ وشعورٍ بالمسؤوليةِ وحسٍّ بالتناسب.`,
+     `وأخلاقُ الحرفةِ تُغلق سؤالَ المحورِ الأخلاقي: فأخلاقُ الاقتناع — الغاياتُ المطلقةُ بغضِّ النظرِ عن الوسائل، أخلاقُ القديسِ أو المتعصب — مقابل أخلاقِ المسؤوليةِ التي تجيبُ عن النتائجِ المتوقعة، ومنها الفسادُ المتوقعُ للوسائل. فالسياسة، يختم فيبر، ثقبٌ قويٌّ بطيءٌ لألواحٍ صلبة، ومن طلبَ خلاصَ نفسِه فليطلبه في غيرها. فثورةُ فيبر على المحور: السلطةُ ليست خاصيةً في ذاتها للحكام بل احتمالُ طاعة — فالشرعيةُ اعتقادٌ منظم، يُدرس كما يُدرس كلُّ اعتقاد.`]}
+  ],
+  cards:[
+   {name:'مكيافيلي',sub:'الحقيقةُ الفعلية',life:'١٤٦٩ — ١٥٢٧م',place:'فلورنسا',work:'الأمير، الفصلان ١٥ و١٧',
+    ess:'الحقيقةُ الفعليةُ للشيءِ لا تخيلُها — السلطةُ موجودةٌ قبل أن يُسأل عن شرعيتها.',
+    quote:{ar:'الحقيقةُ الفعليةُ للشيءِ لا تخيُّلِها',src:'الأمير، الفصل ١٥'},
+    terms:['الحقيقة الفعلية','الفضيلة والحظ','الأسد والثعلب'],
+    paras:[
+     `يُعلنُ «الأمير» في فصلِه الخامس عشر جملةَ تأسيسِ علمِ السياسة: فالحقيقةُ الفعليةُ للشيءِ لا تخيُّلُه؛ وبما أن هناك من الناسِ من هم كذلك كما تُخُيِّل — جمهورياتٍ وإماراتٍ لم تُرَ قط — فإن من تركَ ما يُفعَل لما ينبغي أن يُفعَل يتعلمُ هلاكَه لا حفظَه. وتُثبَّتُ الأنثروبولوجيا في الجملةِ نفسِها: فالناسُ جاحدون متقلبون مراؤون طماعون، والأميرُ الذي يثقُ بالمواطنِ المتخيَّل هو منظِّرُ خرابِه بيده.`,
+     `وتتبعُ التقنيةُ الأنثروبولوجيا: فليتعلمِ الأميرُ استعمالَ الوحشِ والإنسان معاً: مكرُ الثعلبِ لمعرفةِ الفخاخ، وقوةُ الأسدِ لترهيبِ الذئاب — ولا يكفي أحدُهما وحده. والأولى أن يُخشى من أن يُحَب: فالحبُ يقطعُه كلُّ منفعةٍ طارئة، والخوفُ يصونه خوفُ العقابِ الذي لا يسقط. لكن الحدَّ دقيق: إياكَ والبغض — فلا تمسَّ أموالَ الرعايا ونساءهم: إذ الناسُ ينسونَ موتَ الأبِ أسرعَ من ضياعِ ميراثه.`,
+     `وبهذا تقومُ السلطةُ فعاليةً بلا استئناف: فالفضيلةُ (الفيرتو) هي القدرةُ على حفظِ الدولةِ ضدَّ الحظ — الطوفانُ الذي يستطيعُ الأميرُ المهندسُ أن يحتَجزَه بالبناءِ في الصحو. وظلمُ التلقي — مكيافيلُ المسرحِ القاتل — يخفي قراءةَ روسو له: كتابُ جمهوريينَ يعلِّمُ الشعبَ ما يعرفُه الأمراء. وعلى المحورِ يمنحُ مكيافيلي الصفرَ المطلقَ الذي يبدأ منه السؤال: السلطةُ موجودةٌ قبل السؤالِ عن شرعيتها — وسؤالُ المحورِ هو بالضبطِ ما يجعلُ واقعُه لا مفرَّ منه.`]},
+   {name:'ألتوسر',sub:'الأجهزة',life:'١٩١٨ — ١٩٩٠م',place:'باريس',work:'الأيديولوجيا وأجهزة الدولة الإيديولوجية، ١٩٧٠م',
+    ess:'الأيديولوجيا تنادي، والمنادى يلتفت: لا موضوعاتَ إلا بوصفِهم موضوعاتٍ وبالنسبةِ لخضوعهم.',
+    quote:{ar:'لا وجودَ لأفرادٍ إلا بوصفِهم موضوعات',src:'الأيديولوجيا وأجهزة الدولة الإيديولوجية'},
+    terms:['أجهزة الدولة الإيديولوجية','الاستدعاء','الأيديولوجيا'],
+    paras:[
+     `يبدأُ «الأيديولوجيا وأجهزةُ الدولةِ الإيديولوجية» بشطرِ جسدِ الدولةِ شطرين: فجهازُ الدولةِ القمعي — الجيشُ والشرطةُ والمحاكم — يعملُ بالعنف، في المجالِ العام، كلاً منظماً واحداً؛ أما أجهزةُ الدولةِ الإيديولوجية — المدرسةُ والكنيسةُ والعائلةُ والإعلامُ والأحزاب — فتعملُ بالإيديولوجيا، في المجالِ الخاص، متعددةً متنافسةً، والمدرسةُ هي الجهازُ المهيمنُ في الرأسماليةِ الحديثة. فقوةُ الدولةِ يمسكها هذا الزوج: قوةٌ في جهة، وصناعةُ الاعتقادِ في جهة؛ ولم تحكم دولةٌ قط بالأولى وحده.`,
+     `وتصفُ نظريةُ الاستدعاء صناعةَ الاعتقادِ على مستوى الفرد: فالأيديولوجيا تنادي — «يا أنت!» — فيلتفتُ المنادى، ويعرفُ أنه هو المقصود، وبهذا المسرحِ الأدنى يصيرُ موضوعاً: الموضوعُ الحرُّ الذي يفعل، في اللحظةِ نفسِها، موضوعاً خاضعاً. والفردُ دائماً-سلفاً موضوع: يولدُ في الجهازِ الذي ينتظرُه، مسمىً له اسمٌ وقرابةٌ وجنسيةٌ قبل أن يوافقَ على شيءٍ منها. وللأيديولوجيا وجودٌ مادي: فالنِّداءُ ليس فكرةً بل طقسٌ داخلَ جهاز — صلواتٌ ودروسٌ وتسجيلات؛ الأفكارُ موجودةٌ في الأفعال، والأفعالُ في الأجهزة.`,
+     `وخاتمةُ المحورِ عند ألتوسر جملةٌ قاطعة: لا موضوعاتَ إلا بوصفِهم موضوعاتٍ وبالنسبةِ لخضوعهم — فالسلطةُ لا تُؤمر من فوقِ فقط بل تُصنع من الداخل، والذاتُ التي تجيبُها من صنعِها. وخطُّ النسبِ يجري في الدفترِ نفسه: تنشئةُ دوركهايم تنتقل إلى أفكارِ الطبقةِ الحاكمةِ عند ماركس، ثم إلى هيمنةِ غرامشي — صناعةُ الرضا في المجتمعِ المدني: ثلاثُ محطاتٍ لاكتشافٍ واحد، أن ألينَ جدرانِ المجتمعِ هو الجدارُ الذي يبنيه فينا.`]},
+   {name:'مل',sub:'الحدُّ الفاصل',life:'١٨٠٦ — ١٨٧٣م',place:'لندن',work:'في الحرية، ١٨٥٩م',
+    ess:'السلطةُ على أيٍّ كان، ضدَّ إرادته، لا تكونُ مشروعةً إلا لمنعِ الضررِ بالآخرين — هذا حدُّ الحرية.',
+    quote:{ar:'الغايةُ الوحيدةُ المشروعةُ لممارسةِ السلطةِ هي منعُ الضررِ بالآخرين',src:'في الحرية، الفصل الأول'},
+    terms:['مبدأ الضرر','استبداد الأغلبية','الفردية'],
+    paras:[
+     `يقررُ «في الحرية» الحدَّ في صيغتِه القانونية: فالغايةُ الوحيدةُ التي يمكنُ بها ممارسةُ سلطةٍ على أيِّ عضوٍ في جماعةٍ متحضرة، ضدَّ إرادته، هي منعُ الضررِ بالآخرين؛ وخيرُهُ هو — جسدياً كان أم أخلاقياً — ليس مبرراً كافياً. وتتبعُ الحرياتُ الثلاثُ بوصفها إقليمَ المبدأ: حريةُ الضميرِ والفكر، وحريةُ الأذواقِ والمساعي، وحريةُ التجمع — والمبدأُ مسلحٌ تحديداً ضد استبدادِ الأغلبية، العبارةُ المأخوذةُ عن توكفيل: فالمجتمعُ نفسُه، من غيرِ محاكمةٍ قانونية، ينفذُ عقوبةً في الرأيِ ونمطِ العيشِ كما ينفذها أيُّ قاضٍ بجلبابه.`,
+     `وتشخيصُ الخطرِ الاجتماعي هو تشخيصُ المحورِ ذاته: نيرُ الرأيِ وصفةُ الذوبان — فالعُرفُ قد صار قانوناً، ومتوسطةُ الأغلبيةِ قد تحصنت لياقةً، والمختلفُ يُسحقُ باسمِ لا شيءٍ إلا راحةِ الجمع. وضده يجادلُ الفصلُ الثالث أن الفرديةَ عنصرٌ من عناصرِ السعادة: فمن كانت رغباتُه واندفاعاتُه له هو، لا للتقليدِ ولا للجمهور، قيل له شخصية؛ ونسبةُ الشذوذِ في مجتمعٍ هي عموماً بنسبةِ عبقريته؛ ومن يدعُ العالمَ يختارُ له خطتهُ في الحياةِ لا يحتاجُ إلى ملكةٍ أخرى غيرَ ملكةِ القردةِ في الاقتداء.`,
+     `فجوابُ المحورِ الحدّيُّ هو صورةُ ألتوسر المعكوسة: فحيث وجدتِ الأجهزةُ السلطةَ داخلَ الموضوع، يرسمُ ملٌّ للموضوعِ حداً لا تجوزهُ أجهزة — خطَّ الضرر — ويبني عليه كلَّ قواعدِ الليبراليةِ الحديثة: حقوقاً وخصوصيةً واختلافاً. وبين «الإجبارِ على الحرية» عند روسو و«دائماً-سلفاً-موضوع» عند ألتوسر، يكتبُ «في الحرية» بندَ الفردِ في العقد: فسلطةُ المجتمعِ تنتهي حيث يبدأ نماءُ الشخص.`]}
+  ]}
+]},
+/* ================= القسم الثالث: جذور الحداثة ================= */
+{id:'roots',no:'القسم الثالث',ar:'جذورُ الحداثة',sub:'الأرضيةُ التي تقومُ عليها الوحدتان: العالمُ صورة، والمهندسُ وريثُ الحكيم، والعقلُ يحاسبُ نفسَه',
+ problem:null,
+ axes:[
+ {no:'المدخل الختامي',cat:'الحداثةُ وأزمتها',q:'ما العالمُ الحديث — وماذا بقي للعقلِ أن يفعلَه بعد أن فعلَ كلَّ شيء؟',lect:'roots-concept',
+  featured:[
+   {name:'هايدغر',sub:'العالمُ صورة',life:'١٨٨٩ — ١٩٧٦م',place:'فرايبورغ · تودناوبيرغ',work:'عصر صورة العالم، ١٩٣٨م',lect:'roots-0',
+    ess:'صارَ العالمُ صورة: فالكائناتُ مجموعةٌ مصوَّرةٌ أمامَ ذاتٍ ممثِّلة، على الذكرِ بوصفها رصيداً قائماً.',
+    quote:{ar:'العالمُ صارَ صورة',src:'دروب الغابة'},
+    terms:['صورة العالم','التأطير','المخزون القائم'],
+    paras:[
+     `يقررُ مقالُ «عصرِ صورةِ العالم» الحدثَ بدقة: فالمفصليُّ ميتافيزيقياً ليس أن يُتأملَ العالمُ اليومُ هذه النظرةَ أو تلك، بل أن العالمَ بوصفه كذلك صارَ صورةً أصلاً. ففي البدءِ اليونانيِّ كان الكائنُ يستجمعُ نفسَهُ حولَ الإنسانِ منفتحاً، والإنسانُ هو المستجمَعُ فيه، المدعوُّ بأن يُتركَ للأفتحِ يأخذَه؛ وفي الترتيبِ الوسيطِ كان الكائنُ مخلوقاً مرتباً في تاريخِ الخلاص؛ وفي العصرِ الحديث — وهو الحدثُ الجوهري — يدخلُ الإنسانُ المسرحَ بوصفه ذاتاً: الأرضَ التي تُوضعُ عليها الكائناتُ أمامه صورةً: الذاتُ الممثِّلةُ أمامَ عالمٍ من الموضوعاتِ الممثَّلة، والعالمُ الذي سُيطرَ عليه سلفاً بأن رُتِّبَ أمامَ النظر.`,
+     `وظواهرُ الحداثةِ الخمسةُ في المقالِ سطحُ الحدثِ لا جوهرُه: العلمُ كبحثٍ — التشابكُ الدائمُ للمنهجِ والمؤسسةِ في «الخطة»؛ والتقنيةُ الآلية؛ وارتدادُ الفنِّ إلى ثقافةٍ وتجربةٍ معيشة؛ وممارسةُ النشاطِ الإنسانيِّ أعمالاً ثقافيةً بقيمِها؛ ونزعُ الألوهية — رحيلُ الآلهةِ وإدارةُ أماكنهم. وتحتَها كلِّها طابعٌ واحد: الموضوعيةُ ذاتُها — الطابعُ «الموضوع-أمام» لكلِّ شيء، ورهابُ البحثِ من كلِّ ما ليس منهاجياً.`,
+     `ويُكملُ تحليلُ التقنيةِ اللاحقُ معنى المدخل: فجوهرُ التقنيةِ ليس تقنياً؛ إنه التأطيرُ (Gestell) — نمطُ الكشفِ الذي يتحدى الطبيعةَ أن تسلمَ رصيداً قائماً: فنهرُ الراين، المُجري في مشهدِه، عُلِّقَ في شبكةِ محطةِ الكهرباءِ موردَ ماء؛ والغابةُ رصيدُ خشب، والأرضُ جسمُ خام، والإنسانُ نفسُه — صانعُ الإطار — عالقٌ في رصيده بوصفه الموردَ البشري. والخطرُ: احتكارُ الإطارِ لكلِّ نمطِ ظهور؛ والقوةُ المنقذةُ المخبأةُ في الخطر: أن يُرى جوهرُ التقنيةِ أخيراً، فلا يبقى العالمُ صورةً فقط.`]}
+  ],
+  cards:[
+   {name:'موسكوفيتشي',sub:'ولادةُ المهندس',life:'١٩٢٥ — ٢٠١٤م',place:'بوخارست · باريس',work:'مقالة في التاريخ الإنساني للطبيعة',lect:'roots-1',
+    ess:'خلفَ الحكيمِ المهندسُ: أن تعرفَ لكي تحوِّل، والطبيعةُ ورشة.',
+    quote:{ar:'المهندسُ وريثُ الحكيمِ في عالمٍ صارَ ورشة',src:'التاريخ الإنساني للطبيعة (تصرف)'},
+    terms:['المهندس','المخزون القائم'],
+    paras:[
+     `يسمي مدخلُ موسكوفيتشي النمطَ البشريَّ الذي تنتجه الحداثةُ وتتطلبه: فالعلاقةُ الكلاسيكيةُ بالطبيعةِ كانت تأملية: فالنظريةُ معرفةٌ تُكرِّمُ ما هو كائن — والحكيمُ يشاهدُ كوسموسَ الغاياتِ والحكمةُ أمانةٌ للمُعطى. أما العلاقةُ الحديثة فتشغيلية: أن تعرفَ لكي تحوِّل — فخلفَ الحكيمِ المهندس، وتكفُّ الطبيعةُ عن أن تكونَ كوسموساً لتصيرَ ورشة: رصيداً من موادَّ وقوى وطاقات، تنتظرُ المشروعَ لا التأمل. ولادةُ المهندسِ هي ولادةُ العالمِ بوصفه مهمة.`,
+     `وعقلانيةُ المهندسِ تشغيليةٌ من أقصاها إلى أقصاها: فالخطةُ تحلُّ محلَّ المُعطى، والنموذجُ محلَّ النوع، والتغذيةُ الراجعةُ محلَّ الكائنِ الحي، والنجاعةُ محلَّ الخير — وميثاقُ بيكون «المعرفةُ قوة» و«لا تُقهرُ الطبيعةُ إلا بالطاعةِ لها» يصيرُ ممارسةَ الورشةِ اليومية: فالمختبرُ والمصنعُ منصهرانِ في معملٍ واحدٍ يصيرُ فيه العرفُ والصنعُ فعلاً واحداً. ولا شيءَ في هذا العالمِ يُستقبلُ بعد ذلك لأن كلَّ شيءٍ «سيُصنع» — ومن جملةِ ما سيُصنع، عند الحدِّ الأقصى: الإنسانُ نفسُه؛ فمجتمعُ الوحدةِ الثانيةِ يصيرُ في يدِ المهندسِ مادةً قابلةً للترتيب.`,
+     `وموقعُ المدخلِ في الطابقِ الأخيرِ من الدفترِ دقيق: فحيثُ يصفُ هايدغر البنيةَ الميتافيزيقيةَ للعالمِ الذي صارَ صورةً، يمدُّ موسكوفيتشي أنثروبولوجيتَها — النمطَ البشريَّ الذي ينتجهُ عصرُ الصورةِ ويحتاجه: أخصائيَّ التحولِ الذي المُعطى عنده مجردُ «ما لم يُعدَّلْ بعد». وبذلك تتقدمُ أزمةُ العقلِ خطوةً نحوَ فاتورتِها: عقلٌ صارَ وسيلةً خالصةً لم يبقَ عنده من معيارٍ يمنعُه من صناعةِ أيِّ شيء.`]},
+   {name:'أزمةُ العقل',sub:'تدقيقُ الحداثة',life:'١٧٨٩م — الآن',place:'أوروبا · العالم',work:'كونت · هوسرل · مدرسة فرانكفورت · ليوتار',lect:'roots-2',
+    ess:'وعدُ السيطرةِ يلتقي فاتورتَه: ونقدُ العقلِ للعقلِ آخرُ عقلانيةٍ لا تخونُ العقل.',
+    quote:{ar:'اعرفْ لكي تتوقعْ لكي تقدر',src:'صيغة الوضعية عند كونت'},
+    terms:['الوضعية','العقل الأداتي','العالم المعاش'],
+    paras:[
+     `تبدأُ الأزمةُ وعداً: فالوضعيةُ — نظامُ كونت — تعلنُ نضوجَ الروحِ الإيجابي: تجاوزَ العمرِ اللاهوتيِّ ثم الميتافيزيقيِّ إلى العلمي، وقانونَ الأطوارِ الثلاثةِ تاريخاً ذا غاية، وصيغةُ البرنامجِ التي تحملُ الميثاقَ الحديثَ كله: اعرفْ لكي تتوقعْ لكي تقدر — السيطرةُ على الطبيعةِ والتنظيمُ العقلانيُّ للمجتمع. فقرنُ المهندسِ هو الوضعيةُ وقد أُنجزت فعلاً.`,
+     `ثم ينقلبُ الإنجاز: فالعالمُ المعقلنُ يقدمُ فاتورتَه: حروبٌ تُدارُ بدقةِ جداولِ المواعيد، وصناعاتُ إبادةٍ تديرها أجهزةُ أكثرِ الدولِ حضارةً وأكثرِها تعليماً. ويحررُ «جدلُ الأنوار» — هوركهايمر وأدورنو — الفاتورةَ بنداً بنداً: فالأنوارُ ترتدُّ أسطورة، والعقلُ الذي لم يبقَ له معيارٌ سوى النجاعةِ صارَ عضواً خالصاً للهيمنة — فالعقلُ الموضوعيُّ للغاياتِ استُبدلَ بعقلٍ ذاتيٍّ للوسائل — وصناعةُ الثقافةِ تصنعُ الرغباتِ التي تُشبعها بعد ذلك: وهي الخديعةُ الجماعيةُ التي كانت وحدةُ الرغبةِ، من حيث لا تدري، تصفُها من أولِ سطر. وبذلك يكتملُ قفصُ فيبر الحديدي «عالماً مُداراً كليةً».`,
+     `والردودُ ترسمُ مهامَّ العقلِ القادمة: فأزمةُ العلومِ الأوروبية عند هوسرل تعودُ إلى العالمِ المعاش — التربةُ المعطاةُ للمعنى التي ألبستها رياضياتُ غاليليو ثوبَ أفكارٍ ونسته؛ والنظريةُ النقديةُ تتكفلُ بنقدِ العقلِ للعقل — فتلك العقلانيةُ الوحيدةُ التي لا تخونُ العقل؛ وهابرماس يدافعُ عن مشروعِ الحداثةِ بوصفه غيرَ منجزٍ لا فاشلاً؛ وليوتار يختمُ بشهادةِ اللايقينِ إزاءَ السردياتِ الكبرى. فأزمةُ العقلِ ليست موتَه بل أرفعُ واجباتِه: النقدَ ممدوداً إلى أدواتِه نفسِها.`]}
+  ]}
+]}
+];
+/* ================= هِرمِس — قاموس الأرشيف ================= */
+const LEX=[
+{ar:'الرغبة',lat:'Cupiditas · Desire',c:'desire',d:`في تقليد الوحدة، الرغبةُ عند سبينوزا شهوةٌ مقترنةٌ بالوعيِ بها — وهي ماهيةُ الإنسانِ نفسِه. وتفترقُ عن الحاجةِ في أنها لا تنطفئُ بالإشباع: فهي تعيشُ أطولَ من موضوعاتها، وهاجر، وتتخيل. فجرةُ أفلاطونِ المثقوبةُ تسمي لانهائيتَها البنيوية، وأمنيةُ فرويد التي لا تُقهر تسمي دوامَها اللاواعي.`},
+{ar:'الحاجة',lat:'Need',c:'desire',d:`عجزٌ في الكائن الحيِّ ينشأُ مع نقصٍ حقيقيٍّ وينطفئُ مع إشباعِه الحقيقي — جوعاً كان أو عطشاً أو سكناً. ويجعلُها أبيقورُ معيارَ الرغباتِ الطبيعيةِ الضرورية؛ ويسألُ محورُ الرغبةِ والحاجة: هل الرغبةُ شيءٌ آخرُ غير الوعيِ بمثل هذه العجزات؟ يجيبُ الدافعُ الفرويدي: لا — إنه ضغطٌ لا ينطفئ.`},
+{ar:'الشهوة',lat:'Appetitus · Epithumia',c:'desire',d:`سعيُ الكائنِ الحيِّ قبلَ التأمل: فالشهوةُ عند سبينوزا هي الكوناتوس من حيث تعلُّقه بالجسد وحده؛ وهي عند أفلاطون الوحشُ كثيرُ الرؤوس في الكتاب التاسع من «الجمهورية». تصيرُ رغبةً حين يقترنُ بها الوعي، وتصيرُ طاغيةً حين لا ترتيبَ يحكمُ رؤوسَها.`},
+{ar:'الإرادة',lat:'Will',c:'desire',d:`عند ديكارت قوةُ التصديقِ والاختيار، لا نهائيةُ الحيز، يجبُ أن تضبطَ نفسَها ببيناتِ الفهم؛ وعند هوبز مجردُ آخرِ شهوةٍ في المداولة؛ وعند سبينوزا اختلاقٌ — فلا وجودَ إلا للأفكار، والإراداتُ أفكار. على هذه الكلمةِ الواحدةِ يدورُ محورُ الرغبةِ والإرادةِ بأكمله.`},
+{ar:'حرية الإرادة',lat:'Free Will',c:'desire',d:`عند ديكارت: حريةُ الإعراضِ أدنى درجاتِها، والحريةُ الحقةُ تحديدُ الذاتِ بمعرفةٍ بينة. وعند شوبنهاور: تستطيعُ أن تفعلَ ما تشاء، لكنك لا تستطيعُ أن تشاءَ ما تشاء — فالفعلُ حرٌّ والإرادةُ محتومةٌ بالطبعِ الفطريِّ عبرَ المحفزات.`},
+{ar:'الإرادة عند شوبنهاور',lat:'The Will',c:'desire',d:`الشيءُ في ذاته، لا يُعرفُ إلا في موضعٍ واحد: من الداخل، في إرادةِ الجسدِ الواحد. سعيٌ أعمى بلا غايةٍ ولا نهايةٍ يتجسدُ عبرَ درجاتِ الطبيعةِ كلِّها — الجاذبيةُ والنموُّ والاندفاعةُ الغريزية — ويُركِّزُ إيجابَهُ في الجوعِ والجنس. ليست ملكةً من ملكاتِ النفس: إنها باطنُ العالم.`},
+{ar:'إرادة القوة',lat:'Will to Power',c:'desire',d:`اسمُ نيتشه للسعي الأساسيِّ في الحيِّ: ليس حفظَ الذاتِ بل التوسعَ والنموَّ وتجاوزَ المقاومةِ وفرضَ الصورة. ليست قوةً تعلو الرغبة، بل اسمُ تنظيمِ الرغبةِ ذاتِه — تراتبُ الدوافع، فوضوياً كان أم مرتباً بدرجات.`},
+{ar:'الكوناتوس',lat:'Conatus',c:'desire',d:`مصطلحُ سبينوزا للسعي الذي يجتهدُ به كلُّ شيءٍ أن يثبتَ في وجودِه («الأخلاق»، الثالث، القضية ٦). فالرغبةُ هي الكوناتوس من حيث تعلقهُ بالعقلِ والجسدِ معاً؛ والشهوةُ هي الكوناتوس من حيث تعلقهُ بالجسدِ وحده. وهو أساسُ علمِ النفسِ السبينوزيِّ للانفعالاتِ كلِّه.`},
+{ar:'اللذة',lat:'Pleasure',c:'desire',d:`عند أبيقور بدايةُ الحياةِ السعيدةِ وغايتُها — لكنها المستقرةُ (زوالُ الألمِ والخوف) لا المتحركةُ (هياجُ الشدائد). وعند فرويد عملةُ مبدأِ اللذة: تفريغُ الهيجان، وهو برنامجٌ يعطِّلُه الواقعُ على الدوام.`},
+{ar:'الألم',lat:'Pain',c:'desire',d:`عند شوبنهاور ليس مجردَ غيابِ الإشباع: فالرغبةُ نفسُها معاناةٌ إيجابية — ضغطُ الإرادةِ المحسوسُ قبل أن ينقصَ أيُّ شيء. فالألمُ هو النسيجُ الأولُ للحياةِ الراغبة، والمللُ نسيجُها الثاني.`},
+{ar:'السعادة',lat:'Happiness · Eudaimonia',c:'desire',d:`عند أرسطو: نشاطُ النفسِ وفقَ الفضيلة. وعند كانط: مثالٌ من نسجِ الخيالِ لا من العقل — فلا مفهومَ محدداً لما يُشبع. ويعرضُ المحورُ الثالثُ من وحدةِ الرغبةِ علاقاتِها الخمسَ بها: تدبيراً وفراراً واستحالةً وسلبيةً وتنازلاً.`},
+{ar:'الطمأنينة',lat:'Ataraxia',c:'desire',d:`سكينةُ أبيقور: خلاصٌ من مخاوفِ الآلهةِ والموتِ مقرونٌ بزوالِ ألمِ الجسد. فهي اللذةُ المستقرةُ التي تجعلُ خلفيةَ الحكيمِ هادئة؛ ليست النشوةَ بل الأرضيةَ التي تُبنى عليها الحياة.`},
+{ar:'تصنيف الرغبات',lat:'Classification of Desires',c:'desire',d:`تصنيفُ أبيقور في «الرسالة إلى مينوكيوس»: طبيعيةٌ ضروريةٌ (تزيلُ الألم)، وطبيعيةٌ غيرُ ضروريةٍ (تُنوِّعُ اللذة)، وباطلةٌ فارغةٌ (وليدةُ الرأي: الجاهُ والثراءُ والمجدُ والخلود). والحسُّ الراشدُ هو الحاسبُ الأعظمُ الذي يطبِّقُ هذا التصنيف.`},
+{ar:'التسلية',lat:'Divertissement',c:'desire',d:`مفهومُ باسكال: فكلُّ مشاغلِ البشريةِ إنما تُرادُ لغايةٍ واحدة — صرفُ الإنسانِ عن التفكيرِ في حالِه. فالنبيبُ يطاردُ الأرنبَ لا من أجلِ الأرنبِ بل ليُحجبَ عن نفسه؛ والملكُ يجبُ أن يُبقى معتقداً سعادتَه. فالرغبةُ أداةُ الفرارِ من الذات.`},
+{ar:'البندول',lat:'The Pendulum',c:'desire',d:`قانونُ شوبنهاور للحياةِ الراغبة: تتأرجحُ بين الألمِ (ضغطُ الطلبِ الإيجابي) والمللِ (فراغُ الحصول). فالإشباعُ يطفئُ رغبةً ويورِّثُ نقيضَها. ومن هنا استحالةُ السعادةِ الإيجابية؛ ولا يُنالُ إلا سالبُها — غيابُ الشقاء.`},
+{ar:'السعادة السلبية',lat:'Negative Happiness',c:'desire',d:`التقاءُ شوبنهاور بأبيقور: السعادةُ لا تُفهمُ حيازةً إيجابيةً بل غياباً للشقاء — إسكاتُ ضغطِ الإرادة. وفي قاعِها الأعمق: هدأةُ الإرادةِ نفسِها، وهي عند الوعيِ العاديِّ لا شيء.`},
+{ar:'الجرة المثقوبة',lat:'The Leaky Jar',c:'desire',d:`مثلُ أفلاطون في «غورغياس» (٤٩٣): النفسُ الشرِهةُ وعاءٌ مثقوب — والغيرُ المُسارِّين يسكبونَ إلى الأبدِ في جرارٍ مشحوذةٍ بالثقوب. فالشهوةُ المنفلتةُ من مقياسِ الطبيعةِ لا تُشبعُ بنيوياً: ليس نُدرةُ الماءِ بل بنيةُ الوعاءِ هي سببُ الشقاء.`},
+{ar:'الأمنية',lat:'Wunsch · Wish',c:'desire',d:`الرغبةُ النفسيةُ عند فرويد، تولدُ من تجربةِ الإشباع: فأولُ غذاءٍ يضعُ أثراً في الذاكرة، فإذا عادت الحاجةُ هلوسَ مبدأُ اللذةِ الإشباعَ. والأمنيةُ لا تُقهر — فالأحلامُ والأعراضُ تعودُ إلى الطفولي — وتشتغلُ بلا أيِّ عجزٍ جسدي.`},
+{ar:'الدافع',lat:'Trieb · Drive',c:'desire',d:`الثابتُ الجسديُّ عند فرويد: مصدرٌ وضغطٌ وغايةٌ وموضوع. فهو خلافًا للحاجةِ لا ينشأُ مع عجزٍ ولا ينطفئُ مع إشباع — بل يضغطُ دائماً؛ ومرونتُه (التأجيلُ وتبديلُ الموضوعاتِ والتسامي) تجعلُه مادةَ الثقافةِ الخامَّ ومحركَ سخطِها الدائم.`},
+{ar:'اللاوعي',lat:'The Unconscious',c:'desire',d:`النطاقُ النفسيُّ الذي أخرجت الكبتُ محتوياتِه من الوعيِ وهي تعمل — في الأحلامِ والزلاتِ والأعراض. قانونُه الاقتصادي: الأمنيةُ لا تُقهر، ولا إشباعَ يفرِّغُ الجهازَ من ضغطِه. وهو أرضُ الأطروحةِ القائلةِ إن الرغبةَ مصيرُ الحاجةِ اللاواعي.`},
+{ar:'مبدأ اللذة والواقع',lat:'Pleasure & Reality Principles',c:'desire',d:`نظاما الجهازِ النفسي: فمبدأُ اللذةِ لا يطلبُ إلا التفريغ؛ ومبدأُ الواقع — وهو نفسُه في الأمدِ البعيد مطلبُ اللذة — يؤجلُ الإشباعَ حتى تسمحَ الشروطُ الحقيقية. والحضارةُ مبنيةٌ على هذا التأجيلِ وقد عُمِّمَ تنازلاً.`},
+{ar:'التسامي',lat:'Sublimation',c:'desire',d:`تحويلُ طاقةِ الدافعِ من غايتِه الجنسيةِ إلى غايةٍ يقدِّرُها المجتمعُ — فناً وعلماً وثقافةً عليا. وهو عند فرويد الدفاعُ الوحيدُ المُرضي كلياً؛ وعند نيتشه المُمكِّنُ الأعظمُ الذي تتحولُ به ضغوطُ الدوافعِ إلى صورةٍ جمالية.`},
+{ar:'الكبت',lat:'Repression',c:'desire',d:`العمليةُ التي تُبقي أمنيةً خارجَ الوعيِ وطاقتُها باقيةٌ تعود — في الأعراضِ والأحلام. وهو الثمنُ الفرديُّ للتنشئةِ الاجتماعية؛ والمفهومُ الذي يفسرُ لماذا كانت حياةُ الرغبةِ معتمةً على من يعيشُها.`},
+{ar:'الانفعالات',lat:'The Passions',c:'desire',d:`الستةُ الأوليةُ عند ديكارت: دهشةٌ وفرحٌ وحزنٌ وحبٌّ وكراهيةٌ ورغبة — مدركاتُ نفسٍ تسببُها حركةُ أرواحِ الجسد. والرغبةُ وحدها لا تهدأ لأنها متجهةٌ إلى المستقبل. والانفعالاتُ تُعادُ تربيتُها بمعرفةِ الخير، ولا تُقتلع.`},
+{ar:'السخاء الكارتيزي',lat:'Generosité',c:'desire',d:`سيدةُ فضائلِ ديكارت في «انفعالات النفس»: العلمُ بأن المرءَ يريدُ حقاً أن يستعملَ حريتَه دائماً أحسنَ استعمال، مقروناً بالاعتزازِ بأنه هو صاحبُ إرادتِه. الانفعالُ الذي يتوَّجُ سائرَ الانفعالاتِ ويرتِّبُها.`},
+{ar:'الطبع',lat:'Character',c:'desire',d:`زوجُ شوبنهاور: الطبعُ المُدرَكُ والطبعُ التجريبي — فالطينةُ الفطريةُ التي لا تتبدل، تمرُّ عبرَها المحفزاتُ حتمياً إلى الإرادة. فالحريةُ تتعلقُ بكينونتِه لا بعملياتِه — وهذا فصلُ البحثِ كله.`},
+{ar:'الديمومة',lat:'Durée · Duration',c:'desire',d:`التتابعُ الحقيقيُّ عند برغسون، تتداخلُ فيه الحالاتُ وتنضجُ بعضُها في بعض — مقابلُ الزمنِ المُمسَح، خرزاتِ الساعةِ المصفوفة. فالذاتُ ديمومة؛ والفعلُ الحرُّ يعبِّرُ عنها كلِّها دفعةً واحدة.`},
+{ar:'الإنسان الحر',lat:'The Free Man',c:'desire',d:`نموذجُ سبينوزا: من يقودُه العقل، ورغباتُه تعبيراتٌ نشطةٌ عن أفكارٍ تامة — تُحدِّدُه طبيعتُه هو لا أسبابٌ خارجية. صورةُ «الأخلاق» المعيارية: لا يفكرُ في شيءٍ أقلَّ من الموت.`},
+{ar:'الحد والقياس',lat:'Measure',c:'desire',d:`معيارُ أفلاطون للطبيعي: فالحاجاتُ منتهيةٌ لأنها تجيبُ عن عجزاتِ الجسدِ الحقيقية؛ والشهوةُ المنفلتةُ من القياسِ لانهائيةٌ بنيوياً. وتقرنُ «غورغياس» بينه وبين سدِّ الجرة: فالاعتدالُ فنُّ الحد.`},
+{ar:'الاندفاعة',lat:'Endeavor',c:'desire',d:`مصطلحُ هوبز: البداياتُ الصغيرةُ غيرُ المرئيةِ للحركةِ داخلَ الجسدِ الحيِّ — تظهرُ للوعي شهوةً (نحوَ) أو نفوراً (عن). فالإرادةُ آخرُ شهوةٍ في المداولة؛ وعلمُ النفسِ الهوبزيُّ كلهُ مبنيٌّ من هذه الحركةِ الصغرى.`},
+{ar:'القوة فوق القوة',lat:'Power after Power',c:'desire',d:`من «الليفياثان» (١١): الناسُ يرغبونَ قوةً فوقَ قوةٍ لا تنتهي إلا بالموت — لا من جشعٍ لا يشبع، بل لأن القوةَ الحاضرةَ لا تضمنُ إشباعَ الرغباتِ المقبلة. فالقلقُ الذي لا يغلقُه حيازةٌ مهما عظمت.`},
+{ar:'الملل',lat:'Ennui',c:'desire',d:`اكتشافُ باسكال في قاعِ التسلية: فالراحةُ نفسُها تصيرُ لا تُطاق — الفراغُ الذي وُجدَ النشاطُ ليخفيَه. والدليلُ أن لا موضوعَ منتهياً يوازي الرغبةَ التي تلتمسُ فيه الراحة.`},
+{ar:'الرهان',lat:'The Wager',c:'desire',d:`حجةُ باسكال على اللامتناهي: راهِنْ على الله، فإناخةٌ منتهيةٌ تُراهنُ مقابلَ ربحٍ لا نهائي، ولا يستطيعُ العقلُ أن يضبطَ الاحتمالَ حيث اللامتناهيُّ معني. فمنطقُ القلب — لا برهانُ اللهِ، بل خريطةُ المخاطر.`},
+{ar:'الخير الأسمى',lat:'The Highest Good',c:'desire',d:`التناسبُ المُفترَضُ عند كانط بين الاستحقاقِ والسعادة: لا يوفرهُ نظامٌ طبيعي، فيطالبُ به العقلُ العملي مُسلِّمينِ باللهِ والخلود — لا برهانين، بل مطلبين أخلاقيينِ في قابليةِ العالمِ للفهم.`},
+{ar:'إيروس وتاناتوس',lat:'Eros & Thanatos',c:'desire',d:`ثنائيةُ فرويد الأخيرة: دافعُ الربطِ الذي يبني وحداتٍ أكبرَ فأكبر — حباً وجماعةً وحضارة — مقابلَ دافعِ التدميرِ الذي يفكُّها. حربٌ أهليةٌ للنوعِ ساحتُها نفسُ الفرد.`},
+{ar:'القابلية للإكمال',lat:'Perfectibilité',c:'society',d:`مصطلحُ روسو للملكةِ التي تميزُ الإنسانَ من كلِّ حيوان: القدرةُ على أن يُغيَّر بالظروفِ وبنفسِه — منبعُ كلِّ تقدمٍ وكلِّ شقاء، والعرضُ الذي أخرجَ التاريخَ من حالةِ الطبيعة.`},
+{ar:'المجتمع',lat:'Society',c:'society',d:`صورةُ الارتباطِ التي تفحصُها الوحدةُ الثانيةُ كاملة: فعند أرسطو تمامُ طبيعتنا؛ وعند ابن خلدون العمرانُ الضروري؛ وعند هوبز الصنعةُ التي يجيبُ بها الخوف؛ وعند دوركهايم واقعٌ من طبيعةٍ خاصةٍ خارجيٌّ قاهر. ومحاوره الثلاثة: الأسس، والفرد، والسلطة.`},
+{ar:'الحيوان السياسي',lat:'Zoon Politikon',c:'society',d:`أطروحةُ أرسطو: الإنسانُ مدنيٌّ بالطبع. يسري البرهانُ من الكلامِ (اللوغوسِ الذي يفصحُ عن العادلِ والظالم) ويكتملُ بالاكتفاء: فالمدينةُ موجودةٌ بالطبيعةِ لغرضِ العيشِ الحسن، والجزءُ المبتورُ عن الكلِّ يهلكُ أو يُمسخ.`},
+{ar:'اللوغوس',lat:'Logos',c:'society',d:`برهانُ أرسطو على الحيوانِ السياسي: فالكلامُ — خلافاً للصوتِ الذي لا يدلُّ إلا على اللذةِ والألم — يفصحُ عن النافعِ والضار، ومن ثمَّ عن العادلِ والظالم. وهو العُدةُ التي تجعلُ المدينةَ طبيعية: فالطبيعةُ لا تفعلُ شيئاً عبثاً.`},
+{ar:'الاكتفاء الذاتي',lat:'Autarkeia',c:'society',d:`غايةُ المدينةِ عند أرسطو: فالقريةُ تكفي لحاجاتِ اليوم، والمدينةُ للحياةِ الحسنة. وهو المقياسُ الذي يكتملُ به الإنسانُ بالاجتماع.`},
+{ar:'الحالة الطبيعية',lat:'State of Nature',c:'society',d:`فرضيةُ التعاقديين: حالُ ما قبل القوةِ المشتركة. فعند هوبز حربُ كلِّ إنسانٍ ضدَّ كلِّ إنسان؛ وعند روسو عزلةٌ وديعةٌ يحكمُها حبُّ الذاتِ والشفقة؛ وعند لوك حريةٌ ومساواةٌ ينقصُهما قاضٍ. وشرعيةُ المجتمعِ تُقاسُ بأيِّ صورةٍ من هذه الصورِ افترضتَ.`},
+{ar:'حرب الكل ضد الكل',lat:'War of All Against All',c:'society',d:`تحليلُ هوبز لحالةِ الطبيعة: فمن تساوي القوى تنشأُ أسبابٌ ثلاثة — التنافسُ وسوءُ الظنِّ والجاهُ — تجعلُ الحالَ حرباً دائمة، لا ظلمَ فيها لأن لا قوةَ مشتركة. والجملةُ المؤسسة: حياةُ الإنسانِ هناك بائسةٌ وخسيسةٌ فظيعةٌ قصيرة.`},
+{ar:'الليفياثان',lat:'Leviathan',c:'society',d:`الكينونةُ المشتركةُ الاصطناعيةُ عند هوبز: الإلهُ الفاني، المصنوعُ بالعقد، نفسُه السيادة. فالسيدُ ليس طرفاً في العقدِ فلا ينقضُه؛ والعقودُ بلا سيفٍ كلام. وهو الإنسانُ الآليُّ المرسومُ في واجهةِ الكتاب.`},
+{ar:'العقد الاجتماعي',lat:'Social Contract',c:'society',d:`الاصطلاحُ الذي يؤسَّسُ به المجتمعُ على الموافقة: فعند هوبز تنازلٌ متبادلٌ عن الحقِّ الطبيعي؛ وعند روسو تنازلٌ كليٌّ لكلِّ مشتركٍ بجميعِ حقوقِه للجماعةِ كلِّها حتى لا يطيعَ إلا نفسَه؛ وعند لوك إيداعٌ جزئيٌّ لغايةِ حفظِ الحقوق. وعلى حقيقةِ هذا الافتراضِ يدورُ محورُ الأسس.`},
+{ar:'الإرادة العامة',lat:'General Will',c:'society',d:`الإرادةُ السياديةُ عند روسو: إرادةُ الشعبِ بوصفه شخصاً جماعياً، مصيبةٌ في وجهتها، لا تصيبُ إلا المنفعةَ المشتركة. وتُميَّزُ من إرادةِ الجميع — مجموعِ المصالحِ الخاصة. فالقانونُ يجبُ أن يكونَ عامَّ المصدرِ والموضوعِ والشكل.`},
+{ar:'إرادة الجميع',lat:'Will of All',c:'society',d:`حاصلُ الإراداتِ الخاصة — ما يعدُّه الاستفتاء، خلافاً لما تريده الإرادةُ العامة. وهو أدقُّ أدواتِ روسو وأكثرُها إثارةً للجدل: البابُ الذي تدخلُ منه الجمهوريةُ الصادقةُ وانتحالاتُها معاً.`},
+{ar:'الإجبار على الحرية',lat:'Forced to Be Free',c:'society',d:`بندُ «العقد الاجتماعي»: من يأبى طاعةَ الإرادةِ العامةِ يُجبِره الجسدُ كله — ومعناه أنه سيُجبَرُ على أن يكونَ حراً. أكثرُ جُملِ الفلسفةِ السياسيةِ إثارةً للجدل؛ ويردُّ عليه نقدُ كونستان لحريةِ القدماء.`},
+{ar:'العصبية',lat:'Asabiyyah',c:'society',d:`شعورُ الجماعةِ عند ابن خلدون: تضامنُ الدمِ والولاءِ والمصيرِ المشتركِ الذي يجعلُ من الجماعةِ وحدةَ بناءٍ وقتال. وهو الإسمنتُ الذي لا تصنعُه تجميعةُ أفراد؛ ومحركُ نهوضِ الدولةِ — وانحلالِها بالترف في دورةِ الأجيال.`},
+{ar:'العمران',lat:'Umran',c:'society',d:`موضوعُ ابن خلدون: الاجتماعُ الإنسانيُّ بوصفه كذلك، ومعلنٌ ضرورتُه — فالإنسانُ لا يستغني عن التعاونِ في الغذاءِ والدفاع. وصورتاه: البداوةُ (المُقسّية) والحضارةُ (المُرخية بالترف). وقانونيتُه هي ما يجعلُ علمَ المجتمعِ ممكناً.`},
+{ar:'دورة الدول',lat:'The Cycle of States',c:'society',d:`انتظامُ ابن خلدون: فتحٌ بعصبيةٍ قاسية، ثم استحكام، ثم ترف، ثم انحلال — في نحوِ أربعةِ أجيالٍ للدولةِ الواحدة، إذ ينسى الرابعُ ما كلَّفَ البدوَ من ثمن. وهو القانونُ الأولُ للعلمِ الجديدِ بالمجتمع.`},
+{ar:'الواقعة الاجتماعية',lat:'Social Fact',c:'society',d:`تعريفُ دوركهايم: كلُّ طريقةِ فعلٍ قادرةٍ على ممارسةِ قهرٍ خارجيٍّ على الفرد — مؤسساتٍ ولغةً وعملاً وقانوناً وتربية. وأولُ قاعدةٍ للمنهج: عالِجها كأشياء، وفسرِ الاجتماعيَّ بالاجتماعي.`},
+{ar:'الوعي الجماعي',lat:'Collective Consciousness',c:'society',d:`مصطلحُ دوركهايم لمشتركِ الاعتقاداتِ والمشاعرِ عند متوسطِ أعضاءِ المجتمع — الاجتماعيُّ فينا، الذي يعيشُ بعدَ كلِّ واحدٍ منا. فالإنسانُ مزدوج: كائنٌ اجتماعيٌّ فوقَ كائنٍ فردي؛ وحتى الفردانيةُ الحديثةُ من إنتاجِه.`},
+{ar:'الأنومي',lat:'Anomie',c:'society',d:`تحللُ المعاييرِ عند دوركهايم: الحالُ التي تفقدُ فيها القواعدُ الجماعيةُ قبضتَها على الرغبة، فيبقى الشهيةُ اللانهائيةُ محكوماً عليها بالسخطِ الدائم — الجسرُ بين الجزءِ الأولِ من الدفترِ (الرغبةُ اللانهائية) والثاني (المجتمعُ المريض).`},
+{ar:'الاقتداء',lat:'Imitation',c:'society',d:`الحركةُ الاجتماعيةُ الأوليةُ عند تارد: تكرارُ الإيماءاتِ والعباراتِ والآراءِ والرغباتِ عبرَ الأذهان — ضربٌ من السَّيرِ النومناضي. فالمجتمعُ اقتداء؛ والاختراعُ منبعُه النادر. وينحدرُ التيارُ من الأعلى إلى الأسفل، ومن العاصمةِ إلى الإقليم.`},
+{ar:'الابتكار',lat:'Invention',c:'society',d:`منبعُ التيارِ الاجتماعيِّ عند تارد: الجِدَّةُ الفرديةُ لذهنٍ واحد، تُنسَخُ بعدَ ذلك بالاقتداءِ في الجسدِ الاجتماعي. فكلُّ تغيُّرٍ اجتماعيٍّ يبدأ هرطقةَ شخصٍ واحد.`},
+{ar:'الجمهور',lat:'The Public',c:'society',d:`حشدُ تارد المبددُ من قراءِ الصحف — الكتلةُ بلا جمعٍ التي يُتقنها القرنُ العشرون. فهو رابطةُ عصرِ التداولِ لا عصرِ التجمع.`},
+{ar:'التنشئة الاجتماعية',lat:'Socialization',c:'society',d:`التربيةُ كلُّها عند دوركهايم: الصناعةُ المنهجيةُ للكائنِ الاجتماعيِّ في كلِّ جيل. بها يستبطنُ الفردُ الجماعيَّ — ولهذا لا خارجَ لمحورِ الفردِ والمجتمع: فالسائلُ عن الحريةِ كان أصلاً من إنتاجِ المُسؤولِ عنه.`},
+{ar:'الاغتراب',lat:'Alienation',c:'society',d:`تحليلُ ماركس في مخطوطاتِ ١٨٤٤: اغترابُ العاملِ رباعي — عن المنتجِ (قوةٍ غريبة)، وعن النشاطِ (وسيلةً لا إشباعاً)، وعن الوجودِ النوعي، وعن الناسِ (ملكاً ومبادلة). وهو الانقلابُ الخاصُ بالعملِ تحتَ رأس المال — الصورةُ السلبيةُ للتنشئة.`},
+{ar:'الوجود النوعي',lat:'Species-Being',c:'society',d:`مفهومُ ماركس: الماهيةُ الإنسانيةُ نشاطاً حراً كلياً مُفعِّلاً — فالإنسانُ يصنعُ نفسَه بصنعِ عالمِه. وتحتَ رأس المال تُغتربُ هذه الماهية: فيصيرُ الطابعُ الكليُّ للحياةِ وسيلةً للعيشِ الجسدي.`},
+{ar:'الصراع الطبقي',lat:'Class Struggle',c:'society',d:`أطروحةُ «البيان الشيوعي»: تاريخُ كلِّ مجتمعٍ وجدَ إلى الآن هو تاريخُ صراعاتِ طبقات. فالوجودُ الاجتماعيُّ للفردِ موقعُه في علاقاتِ الإنتاج؛ والفردُ حاملُ دورٍ طبقي. وهو الجوابُ الديناميُّ عن سؤالِ الفردِ والمجتمع.`},
+{ar:'فتيشية السلعة',lat:'Commodity Fetishism',c:'society',d:`الفصلُ الشهيرُ من «رأس المال»: علاقةُ المنتجينَ الاجتماعيةُ الخاصةُ تظهرُ لهم كعلاقةٍ بين أشياء — حركةُ السوقِ تواجههم كقدرٍ طبيعي. انقلابٌ يسميه ماركس بالطاولةِ الراقصة: شبحُ المجتمعِ في جسدِ الشيء.`},
+{ar:'القفص الحديدي',lat:'Iron Cage',c:'society',d:`مصطلحُ فيبر: ما بقي من روحِّ الزهدِ بعد سقوطِ السقالاتِ الدينية — النظامُ المعقلنُ الذي يطلبُ فيه مختصونَ بلا روحٍ ومستمتعونَ بلا قلبٍ الصوابَ بالإجراء. وهو مصيرُ الفردِ في المجتمعِ المعقلنِ كلياً.`},
+{ar:'العقلنة',lat:'Rationalization',c:'society',d:`عمليةُ فيبر الكبرى في الغرب: إعادةُ ترتيبِ مجالاتِ الحياةِ بالإجراءِ المحسوبِ المنضبط — والبيروقراطيةُ أنقى أجسادِها، والملفُ والموظفُ أعضاؤها، ونزعُ السحرِ جوُّها الروحي. وهي الشقيقُ المفاهيميُّ للقفصِ الحديدي.`},
+{ar:'نزع السحر عن العالم',lat:'Disenchantment',c:'society',d:`مفهومُ فيبر: عالمٌ أُفرغَ من الوسائلِ السحريةِ للخلاص — يمكن في المبدأ السيطرةُ على كلِّ شيءٍ بالحساب، أي لم تبقَ قوى غامضةٌ لا تُحسب. فارتفعَ السقفُ الدينيُّ عن الحياةِ المعقلنة، فبقي القفصُ تحته.`},
+{ar:'القطيع',lat:'The Herd',c:'society',d:`صورةُ نيتشه للحيوانِ الاجتماعيِّ بوصفه قوةً أخلاقية: أخلاقُ الأعرافِ التي يكونُ الفردُ فيها ملكيةً للجماعة؛ وضجيجُ الكثرةِ المستوي وقد ارتفعَ قانوناً. فالاستثناءُ عضوُ القطيعِ الخطيرُ للتجاوزِ الذاتي — محتاجٌ إليه، غيرُ مكافَأ.`},
+{ar:'الاستثناء',lat:'The Exception',c:'society',d:`فردُ نيتشه المتأخرُ النادر — ليس مقدمةَ المجتمعِ بل عضوَه الخطيرَ في تجاوزِ نفسِه: تحتاجه القطيعُ ولا تكافئه. الانحرافُ الذي يهلكُ غيرَ معترفٍ به، أو يقدَّسُ بعد فواتِه بوصفه تقدماً.`},
+{ar:'الحقيقة الفعلية',lat:'Verità Effettuale',c:'society',d:`منهجُ مكيافيلي التأسيسي: الحقيقةُ الفعليةُ للشيء، لا الجمهورياتُ المتخيلةُ التي لم توجد. فالسياسةُ توصفُ كما هم الناسُ — جاحدين متقلبين مرائين — لا كما تريدهم مرايا الأمراء. وهو الصفرُ الذي يبدأ منه محورُ السلطة.`},
+{ar:'الفضيلة والحظ',lat:'Virtù & Fortuna',c:'society',d:`زوجُ مكيافيلي: الفضيلةُ (الفيرتو) قدرةُ حفظِ الدولة — بناءُ الأميرِ للسدودِ في الصحو — مقابلَ الحظ: الطوفانِ الذي لا يُلغيه فضيلةٌ لكن يمكن أن يُحتَجزَ بالهندسة. فالسلطةُ تقنيةٌ لا حق.`},
+{ar:'الهيمنة الشرعية',lat:'Legitimate Domination',c:'society',d:`الأنواعُ الثلاثةُ الصافيةُ عند فيبر: التقليدي (أمسُ الأبِ الأزلي)، والكاريزمي (الدعوةُ الشخصيةُ الاستثنائية)، والعقلاني-القانوني (القاعدةُ الموضوعةُ والمنصب). فالسلطةُ تُحلَّلُ احتمالَ طاعة: فالشرعيةُ بنيةُ اعتقادٍ لا صفةٌ في ذاتها.`},
+{ar:'احتكار العنف المشروع',lat:'Monopoly of Violence',c:'society',d:`تعريفُ فيبر للدولة: الجماعةُ التي تحتكرُ بنجاحٍ العنفَ الماديَّ المشروعَ داخلَ ترابٍ معين. فالعنفُ وسيلتُها المميزة؛ والمتغيرُ الذي يجعلُها سياسيةً لا مجردَ قوةٍ هو الشرعية.`},
+{ar:'الكاريزما',lat:'Charisma',c:'society',d:`الموهبةُ الشخصيةُ الاستثنائيةُ عند فيبر — النبيُّ وقائدُ الحرب — يحملُها الأتباعُ على أنها مقدسة. الاستثناءُ الثوريُّ لكلِّ قاعدة؛ ومصيرُها التروتينُ إلى منصبٍ أو إقطاعٍ متى طالبَ نجاحُها بالإدارة. عضوُ السياسةِ القابلُ للذبول.`},
+{ar:'استبداد الأغلبية',lat:'Tyranny of the Majority',c:'society',d:`خطرُ مل (والعبارةُ من توكفيل): المجتمعُ نفسُه، من غيرِ محاكمةٍ قانونية، ينفذُ عقوبةً في الرأيِ ونمطِ العيش — العُرفُ وقد تحصنَ لياقة، ومتوسطةُ الأغلبيةِ قلعة. وضده: مبدأُ الضررِ والدفاعُ عن الشذوذِ سماداً للعبقرية.`},
+{ar:'مبدأ الضرر',lat:'Harm Principle',c:'society',d:`حدُّ مل: لا تُمارَسُ السلطةُ على أيِّ عضوٍ في جماعةٍ متحضرة، ضدَّ إرادته، إلا لمنعِ الضررِ بالآخرين — وخيرُهُ هو ليس مبرراً كافياً. وهو الجوابُ الحدّيُّ لمحورِ السلطة: تنتهي حيث يبدأ نماءُ الفردية.`},
+{ar:'الفردية',lat:'Individuality',c:'society',d:`فصلُ مل الثالث: من كانت رغباتُه واندفاعاتُه له هو فله شخصية؛ والشذوذُ بنسبةِ العبقرية؛ ومن يدعُ العالمَ يختارُ له خطتهُ في الحياةِ لا يحتاجُ ملكةً غيرَ ملكةِ القردة. وهو الخيرُ الإيجابيُّ الذي يحميه مبدأُ الضرر.`},
+{ar:'الأيديولوجيا',lat:'Ideology',c:'society',d:`في «الأيديولوجيا الألمانية»: أفكارُ الطبقةِ الحاكمةِ هي الأفكارُ السائدة — الغرفةُ المعتمةُ التي يعرضُ بها النظامُ الاجتماعيُّ نفسَه مقلوباً. ويمدُّها ألتوسر إلى نظريةِ الأجهزة، وغرامشي إلى الهيمنة: ألينُ جدرانِ المجتمع.`},
+{ar:'أجهزة الدولة الإيديولوجية',lat:'ISAs',c:'society',d:`مفهومُ ألتوسر: مدرسةٌ وكنيسةٌ وعائلةٌ وإعلامٌ — متعددةٌ وخاصةٌ تعملُ بالإيديولوجيا — مقابلَ جهازِ الدولةِ القمعيِّ الواحدِ (جيشٌ وشرطةٌ ومحاكم) الذي يعملُ بالعنف. وفي الرأسماليةِ الحديثةِ المدرسةُ هي الجهازُ المهيمن.`},
+{ar:'الاستدعاء',lat:'Interpellation',c:'society',d:`نظريةُ ألتوسر للنداء: «يا أنت!» — فيلتفتُ المنادى، ويعرف، ويصيرُ الفردُ موضوعاً، دائماً-سلفاً. وللأيديولوجيا وجودٌ ماديٌّ في الطقوسِ والأجهزة: فلا موضوعاتَ إلا بوصفِهم موضوعاتٍ وبالنسبةِ لخضوعهم.`},
+{ar:'الهيمنة',lat:'Hegemony',c:'society',d:`مفهومُ غرامشي لصناعةِ الرضا: قيادةٌ تُمارَسُ في المجتمعِ المدنيِّ بالثقافةِ والتعليمِ والحسِّ المشترك، لا بالقوةِ وحدها. وهي قريبةُ تنشئةِ دوركهايم وأجهزةِ ألتوسر — ألينُ صورِ السلطةِ وأقواها.`},
+{ar:'الاعتراف',lat:'Recognition',c:'society',d:`مفهومُ هيغل من «فينومينولوجيا الروح»: فالوعيُ الذاتيُّ لا يبلغُ حقيقتَه إلا باعترافِ وعيٍ ذاتيٍّ آخر. ومن صراعِ الاعترافِ تنشأُ ثنائيةُ السيدِ والعبد — وهي البنيةُ العميقةُ لعلاقةِ «هي وهو»، وللحبِّ بوصفه اعترافاً متبادلاً بين حريتين.`},
+{ar:'السيد والعبد',lat:'Master & Slave',c:'society',d:`جدلُ هيغل الشهير: صراعُ وعيينِ حتى الموتِ ينتهي إلى سيدٍ وعبد؛ لكن اعترافَ العبدِ لا قيمةَ له، فيبقى السيدُ معتمداً على وعيٍ لا يقرُّ به، بينما يكسبُ العبدُ ذاتَه بالعملِ والخوف. وهو التحويلُ الذي سيدخلُ منه سؤالُ السلطةِ إلى مدخلِ الاعتراف.`},
+{ar:'النظرة',lat:'The Look · Le Regard',c:'society',d:`ظاهرةُ سارتر الأولى في علاقةِ الأنا بالغير: فبنظرةِ الآخرِ إليّ أصيرُ موضوعاً في عالمِه — أُرى وأُوزن. ومنها مشتقٌّ بنيانُ العلاقات: فالحبُّ محاولةُ امتلاكِ حريةِ الآخرِ بوصفها حرية، وهي استحالةٌ تركيبية. ومنها عبارةُ «الجحيمُ هو الآخرون».`},
+{ar:'الحداثة',lat:'Modernity',c:'roots',d:`ليست تاريخاً بل حدثٌ (هايدغر): فالعالمُ يصيرُ صورة، والإنسانُ يصيرُ ذاتاً، والكائناتُ مجموعةً مصورةً أمامَ النظر. وعلاماتُها الخمس: العلمُ كبحث، والتقنيةُ الآلية، والفنُّ ثقافة، والنشاطُ قيَماً، ونزعُ الألوهية. وهي الأرضيةُ التي يقفُ عليها المستهلِكُ الراغبُ والكتلةُ المُدارةُ معاً.`},
+{ar:'صورة العالم',lat:'World Picture',c:'roots',d:`مفهومُ هايدغر: الحدثُ الجوهريُّ للعصرِ الحديث — العالَمُ مُتناوَلاً ومُرتَّباً بوصفه ما يُوضَعُ أمامَ الذاتِ الممثِّلة. وهو مفهومٌ يفترقُ عن كلِّ علاقةٍ سابقةٍ بالكائنات: عن انفتاحِ اليونان، وعن نظامِ الخلقِ الوسيط.`},
+{ar:'التأطير',lat:'Gestell · Enframing',c:'roots',d:`جوهرُ التقنيةِ عند هايدغر — وهو نفسُه ليس تقنياً: نمطُ الكشفِ الذي يتحدى الطبيعةَ أن تسلمَ رصيداً قائماً — فنهرُ الراين معلَّقٌ في شبكةِ المحطة، والغابةُ رصيدُ خشب، والإنسانُ موردٌ بشري. والخطرُ: احتكارُ الإطارِ لكلِّ نمطِ ظهور.`},
+{ar:'المخزون القائم',lat:'Standing-Reserve',c:'roots',d:`مفهومُ هايدغر لنمطِ وجودِ كلِّ ما يُؤطَّر: على الذكر، في المخزون، قابلٌ للتبديل. وهو نقيضُ الشيءِ القائمِ في ذاته؛ فالنهرُ الذي جرى في المشهدِ صارَ مورِّداً، ولا شيءَ حاضرٌ بعدُ لأن كلَّ شيءٍ متاح.`},
+{ar:'المهندس',lat:'The Engineer',c:'roots',d:`نمطُ موسكوفيتشي الحديث، وريثُ الحكيم: إنسانٌ معرفتُه صنعٌ، وطبيعتُه ورشةُ مشاريع، وخطتُه تحلُّ محلَّ المُعطى. عقلانيةٌ تشغيليةٌ تُكملُ ميثاقَ بيكون — المعرفةُ قوة — وتجعلُ العالم، عند الحدِّ الأقصى، مادةً تشملُ الإنسانَ نفسَه.`},
+{ar:'الوضعية',lat:'Positivism',c:'roots',d:`نظامُ كونت: الروحُ الإيجابيُّ يتجاوزُ الطورين اللاهوتيَّ والميتافيزيقي؛ وصيغتُه — اعرفْ لكي تتوقعْ لكي تقدر — تحملُ الميثاقَ الحديثَ كاملَه: السيطرةُ مقابلُ التخلي عن سؤال «لماذا». وهو الوعدُ الذي ستكونُ الأزمةُ تدقيقَه الحسابي.`},
+{ar:'العقل الأداتي',lat:'Instrumental Reason',c:'roots',d:`تشخيصُ هوركهايمر: عقلٌ اختُزلَ إلى حسابِ الوسائلِ وسلَّمَ سلطتَه على الغايات — كسوفُ العقلِ الموضوعي. وتحتَه ترتدُّ الأنوارُ أسطورة، وتصيرُ الإدارةُ هيمنة، وصناعةُ الثقافةِ تصنعُ الرغباتِ التي تُشبعها.`},
+{ar:'العالم المعاش',lat:'Lebenswelt · Life-World',c:'roots',d:`مفهومُ هوسرل: عالمُ الحياةِ اليوميةِ ما قبل العلمي — التربةُ المعطاةُ للمعنى التي ألبستها رياضياتُ غاليليو ثوبَ أفكارٍ ونسته. والعودةُ إليه جوابُه عن أزمةِ العلوم: فالأرضُ تُعرَض، ولا تُعاد صناعتُها.`},
+{ar:'أزمة العقل',lat:'Crisis of Reason',c:'roots',d:`المدخلُ الأخيرُ من الدفتر: تدقيقُ الحداثةِ الذي يلتقي فيه وعدُ السيطرةِ بالكارثةِ المُدارة. وردودُه ترسمُ مهامَّ القرن: النقدُ الذاتيُّ للعقل (فرانكفورت)، والعالمُ المعاش (هوسرل)، واللايقينُ إزاءَ السردياتِ الكبرى (ليوتار).`},
+{ar:'البيروقراطية',lat:'Bureaucracy',c:'roots',d:`جهازُ فيبر العقلاني-القانوني: الملفُ والمنصبُ والموظفُ المدرَّب، والسرُّ أداتُه الفنية — الشكلُ الذي لا يُبارى تقنياً في السيطرةِ على كثيرٍ من الناس. وكمالُه وخطرُه حقيقةٌ واحدة: أبردُ البنى وأكثرُها حساباً بُنيت قط.`}
+];
+const CATS={desire:'مفهوم الرغبة',society:'مفهوم المجتمع',roots:'جذور الحداثة'};
+/* ================= البناء ================= */
+let dossierCount=0;const REG=[];let currentAxis='';
+const PLAB=['التأصيلُ والتحديد','الإشكالُ والمواقف','التركيبُ والامتداد'];
+
+function lectHTML(key){
+ const L=LECT[key];if(!L)return'';
+ const rows=L.map((p,i)=>`<div class="lg"><span class="plab">${PLAB[i]||''}</span><p class="t-ar" data-scrub>${p}</p></div>`).join('');
+ return `<div class="lect"><p class="l-k">الدرسُ النظري · الموضوعُ من الألفِ إلى الياء</p>${rows}</div>`;
+}
+function quotesHTML(qs){
+ return `<div class="qstrip">${qs.map(q=>`<figure class="qs"><blockquote>«${q.ar}»</blockquote><figcaption>— ${q.who} · <span>${q.src}</span></figcaption></figure>`).join('')}</div>`;
+}
+function stampsHTML(ph){
+ return `<div class="xc-terms d-terms">${(ph.terms||[]).map(t=>'<button class="stamp" data-term="'+t+'">'+t+'</button>').join('')}</div>`;
+}
+function renderDossier(ph){
+ dossierCount++;const no=AR(String(dossierCount).padStart(3,'0'));
+ const el=document.createElement('article');
+ el.className='dossier'+(dossierCount%2?'':' flip');el.id='d'+no;
+ el.innerHTML=`<div class="slash"></div>
+  <div><span class="d-no">${no}</span><span class="d-sub">${ph.sub}</span></div>
+  <h3 class="d-name">${ph.name}</h3>
+  <div class="d-meta"><span><b>${ph.name}</b> · ${ph.life}</span><span>${ph.place}</span><span>${ph.work}</span></div>
+  <p class="d-essence">${ph.ess}</p>
+  <div class="d-body">
+   <div class="d-text">${ph.paras.map(t=>'<p>'+t+'</p>').join('')}</div>
+   <aside class="d-side">
+    <div class="d-quote"><span class="qa">«${ph.quote.ar}»</span><span class="qsrc">— ${ph.quote.src}</span></div>
+    <p class="s-lab">أختامُ المصطلحات — اضغطْ ختمَها ليفتحَ هِرمِس</p>
+    ${stampsHTML(ph)}
+   </aside>
+  </div>
+  <div class="d-bgno">${no}</div>`;
+ REG.push({no,name:ph.name,sub:ph.sub,axis:currentAxis,id:el.id,kind:'d'});
+ return el;
+}
+function renderCard(ph){
+ dossierCount++;const no=AR(String(dossierCount).padStart(3,'0'));
+ const el=document.createElement('article');
+ el.className='xcard';el.id='x'+no;
+ el.innerHTML=`<button class="xc-head" aria-expanded="false" data-cursor="افتح">
+   <span class="xc-no">${no}</span>
+   <span class="xc-id"><span class="xc-name">${ph.name}</span><span class="xc-epi">${ph.sub}</span></span>
+   <span class="xc-plus" aria-hidden="true"></span>
+  </button>
+  <div class="xc-body"><div class="xc-inner">
+   <div class="xc-meta"><span><b>${ph.name}</b> · ${ph.life}</span><span>${ph.place}</span><span>${ph.work}</span></div>
+   <p class="xc-quote">«${ph.quote.ar}»<cite>— ${ph.quote.src}</cite></p>
+   ${ph.paras.map(t=>'<p>'+t+'</p>').join('')}
+   ${stampsHTML(ph)}
+  </div></div>`;
+ REG.push({no,name:ph.name,sub:ph.sub,axis:currentAxis,id:el.id,kind:'x'});
+ return el;
+}
+function xcGroup(label,hint){
+ const g=document.createElement('div');g.className='xc-group';
+ g.innerHTML=`<div class="xc-ghead"><span class="t">${label}</span><span class="s">${hint||''}</span><button class="xc-all" data-cursor="الكل">افتحِ الملفاتِ كلَّها</button></div>`;
+ return g;
+}
+function lectEl(key){const w=document.createElement('div');w.innerHTML=lectHTML(key);return w.firstElementChild}
+
+function renderPart(p,root){
+ const s=document.createElement('section');s.id=p.id;s.dataset.th='ink';
+ s.innerHTML=`<div class="part-head"><span class="p-no">${p.no} — من دفترِ المنهاج</span>
+  <h2 class="p-name"><span class="ar-mask"><span class="ar-line">${p.ar}</span></span></h2>
+  <p class="p-sub">${p.sub}</p></div>`;
+ if(p.problem){
+  currentAxis=p.problem.tag;
+  const ps=document.createElement('div');ps.className='ps-block';ps.id=p.id+'-ps';
+  ps.innerHTML=`<p class="ps-tag">${p.problem.tag}</p><div class="ps-ar">${p.problem.ar}</div>
+   <p class="ps-note">المفهومُ أولاً من الألفِ إلى الياء، ثم المحاورة كما وردت — ومن قلبِها تتفتحُ المحاورُ الثلاثة.</p>
+   ${lectHTML(p.problem.concept)}${lectHTML(p.problem.lect)}`;
+  if(p.problem.quotes&&p.problem.quotes.length){
+   ps.insertAdjacentHTML('beforeend',`<div class="d-label"><span class="t">شهاداتٌ أولى — ثلاثُ جملٍ تختصرُ اللعبة</span><span class="s">ملفاتُ أصحابِها كاملةً في المحاور</span></div>`+quotesHTML(p.problem.quotes));
+  }
+  if(p.problem.cards&&p.problem.cards.length){
+   const g=xcGroup('ملفاتُ المحاورة — ما قاله الفلاسفةُ في «هي وهو»','الدروسُ أعلاه ممدودة، والملفاتُ مطوية — اضغط لتفتح');
+   p.problem.cards.forEach(ph=>g.appendChild(renderCard(ph)));
+   ps.appendChild(g);
+  }
+  s.appendChild(ps);
+ }
+ p.axes.forEach(a=>{
+  currentAxis=a.cat;
+  const ax=document.createElement('div');ax.className='axis';ax.id=p.id+'-ax'+a.no.replace(/[^0-9]/g,'');
+  ax.innerHTML=`<div class="a-head"><span class="a-no">${a.no}</span><span class="a-ar">${a.cat}</span><p class="a-q"><b>السؤال:</b> ${a.q}</p></div>`;
+  if(a.lect)ax.appendChild(lectEl(a.lect));
+  if(p.id==='roots'){
+   const lbl=document.createElement('div');lbl.className='d-label';
+   lbl.innerHTML='<span class="t">الملفُ الكبير — ممدودٌ في ضوءٍ كامل</span><span class="s">وصاحبُهُ أعلى المداخلِ شأناً</span>';
+   ax.appendChild(lbl);
+   a.featured.forEach(ph=>{ax.appendChild(lectEl(ph.lect));ax.appendChild(renderDossier(ph))});
+   const g=xcGroup('ملفاتُ الامتداد — الدرسُ ممدود، والملفُ مطوي','اضغط لتفتح الملف');
+   a.cards.forEach(ph=>{g.appendChild(lectEl(ph.lect));g.appendChild(renderCard(ph))});
+   ax.appendChild(g);
+  }else{
+   const lbl=document.createElement('div');lbl.className='d-label';
+   lbl.innerHTML='<span class="t">الملفاتُ الكبرى — ممدودةٌ في ضوءٍ كامل</span><span class="s">أصحابُ المواقفِ التي يقومُ عليها المحور</span>';
+   ax.appendChild(lbl);
+   a.featured.forEach(ph=>ax.appendChild(renderDossier(ph)));
+   const g=xcGroup('ملفاتُ الامتداد — مطوية، اضغط لتفتحها','أصواتٌ ثانية في المحورِ نفسه');
+   a.cards.forEach(ph=>g.appendChild(renderCard(ph)));
+   ax.appendChild(g);
+  }
+  s.appendChild(ax);
+ });
+ root.appendChild(s);
+}
+renderPart(PARTS[0],$('#parts-first'));
+PARTS.slice(1).forEach(p=>renderPart(p,$('#parts-rest')));
+
+/* السجل */
+const regList=$('#reg-list');
+REG.forEach(r=>{
+ const row=document.createElement('a');
+ row.className='rg-row'+(r.kind==='x'?' is-card':'');row.href='#'+r.id;row.dataset.g=r.name;
+ row.innerHTML=`<span class="rg-no">${r.no}</span><span class="rg-name">${r.name}</span><span class="rg-sub">${r.sub}</span><span class="rg-ax">${r.axis}</span><span class="rg-arr">↖</span>`;
+ regList.appendChild(row);
+});
+
+/* دفتر المنهاج */
+const nbp=$('#nb-paper');
+NB.forEach(r=>{
+ const el=document.createElement('div');el.className='nb-'+r.t;
+ el.innerHTML=(r.t==='part'||r.t==='roots')
+  ?`<h3 class="nb-part">${r.ar}</h3><p class="nb-part-sub">${r.sub||''}</p>`
+  :`<div class="nb-row"><span class="lab">${r.lab}</span><span>${r.ar}</span><span class="en">${r.en||''}</span></div>`;
+ nbp.appendChild(el);
+});
+
+/* خريطة المحاور */
+(function(){
+ const track=$('#ax-track');let idx=0;
+ PARTS.forEach(p=>{
+  if(p.problem){idx++;const pn=document.createElement('div');pn.className='ax-panel';pn.dataset.goto=p.id+'-ps';pn.dataset.cursor='اذهب';
+   const names=(p.problem.cards||[]).map(c=>c.name).join(' · ');
+   pn.innerHTML=`<span class="ax-num">${AR(idx)}</span><div class="ax-cat">${p.problem.tag}</div><div class="ax-ar">${p.problem.ar}</div>
+    <p class="ax-q">المفهومُ من الألفِ إلى الياء، ثم الوضعيةُ المشكلةُ كما وردت في الدفتر.</p>
+    ${names?`<div class="ax-names">${names.split(' · ').map(n=>'<span>'+n+'</span>').join('')}</div>`:''}
+    <button class="ax-go">انزل إلى المحاورة</button>`;
+   track.appendChild(pn);}
+  p.axes.forEach(a=>{idx++;const pn=document.createElement('div');pn.className='ax-panel';pn.dataset.goto=p.id+'-ax'+a.no.replace(/[^0-9]/g,'');pn.dataset.cursor='اذهب';
+   const names=[...a.featured,...a.cards].map(x=>x.name);
+   pn.innerHTML=`<span class="ax-num">${AR(idx)}</span><div class="ax-cat">${a.no} · ${p.ar}</div><div class="ax-ar">${a.cat}</div>
+    <p class="ax-q">${a.q}</p>
+    <div class="ax-names">${names.map(n=>'<span>'+n+'</span>').join('')}</div>
+    <button class="ax-go">انزل إلى المحور</button>`;
+   track.appendChild(pn);});
+ });
+})();
+
+/* الشريط */
+const MQ=[['الرغبة','ميلُ النفسِ إلى المفقود'],['الحاجة','نقصٌ يُطفأ ويطمئن'],['الإرادة','قوةُ القرارِ والتسويد'],['السعادة','غايةُ كلِّ راغب'],['المجتمع','رابطةُ التعاونِ والمعنى'],['العقد','أن يؤلِّفَ الخوفُ حرية'],['السلطة','أن يُطاعَ بلا سيف'],['العصبية','أن يصيرَ الدمُ عزما'],['العمران','تعاونٌ لا بديلَ عنه'],['الحداثة','العالمُ حين صارَ صورة'],['الأزمة','العقلُ يحاسبُ نفسه'],['الصورة','الكائناتُ رصيداً وترتيبا']];
+$('#mq').innerHTML=('<div class="mq-set">'+MQ.map(m=>`<span class="a">${m[0]}</span><span class="e">${m[1]}</span>`).join('')+'</div>').repeat(4);
+
+/* المراجع */
+const REFS=[
+ ['أفلاطون','القرن الرابع ق.م','غورغياس · الجمهورية · المأدبة'],
+ ['أرسطو','٣٨٤ — ٣٢٢ ق.م','السياسة، الكتاب الأول · الأخلاق إلى نيقوماخوس'],
+ ['أبيقور','٣٤١ — ٢٧٠ ق.م','الرسالة إلى مينوكيوس · المذاهب الرئيسية'],
+ ['سبينوزا','١٦٣٢ — ١٦٧٧م','الأخلاق، الأجزاء الثاني والثالث والخامس'],
+ ['ديكارت','١٥٩٦ — ١٦٥٠م','تأملات في الفلسفة الأولى · انفعالات النفس'],
+ ['باسكال','١٦٢٣ — ١٦٦٢م','أفكار (خاصة المقطعان ١٣٩ و٢٠٠)'],
+ ['كانط','١٧٢٤ — ١٨٠٤م','تأسيس ميتافيزيقا الأخلاق · نقد العقل العملي · نقد ملكة الحكم'],
+ ['هوبز','١٥٨٨ — ١٦٧٩م','الليفياثان (الفصول ٦، ١٣، ١٧)'],
+ ['لوك','١٦٣٢ — ١٧٠٤م','رسالة في الحكم الثاني'],
+ ['روسو','١٧١٢ — ١٧٧٨م','خطاب في أصل اللامساواة · العقد الاجتماعي'],
+ ['ابن خلدون','١٣٣٢ — ١٤٠٦م','المقدمة، الفصل الأول وما يتلوه'],
+ ['مكيافيلي','١٤٦٩ — ١٥٢٧م','الأمير (خاصة الفصلان ١٥ و١٧)'],
+ ['هيغل','١٧٧٠ — ١٨٣١م','فينومينولوجيا الروح، الفصل الرابع'],
+ ['شوبنهاور','١٧٨٨ — ١٨٦٠م','العالم كإرادة وتمثيل · في حرية الإرادة · مقالات وتفاريس'],
+ ['برغسون','١٨٥٩ — ١٩٤١م','مقالة في المعطيات المباشرة للوعي'],
+ ['نيتشه','١٨٤٤ — ١٩٠٠م','ما وراء الخير والشر · هكذا تكلم زرادشت · جينيالوجيا الأخلاق · الفجر'],
+ ['فرويد','١٨٥٦ — ١٩٣٩م','تفسير الأحلام · مقالات في نظرية الجنس · سخط الحضارة'],
+ ['ماركس','١٨١٨ — ١٨٨٣م','مخطوطات ١٨٤٤ · رأس المال، الأول · الأيديولوجيا الألمانية'],
+ ['دوركهايم','١٨٥٨ — ١٩١٧م','قواعد المنهج الاجتماعي · الانتحار · التربية والتعليم'],
+ ['تارد','١٨٤٣ — ١٩٠٤م','قوانين الاقتداء'],
+ ['فيبر','١٨٦٤ — ١٩٢٠م','الأخلاق البروتستانتية · العلم كحرفة · السياسة كحرفة'],
+ ['مل','١٨٠٦ — ١٨٧٣م','في الحرية'],
+ ['ألتوسر','١٩١٨ — ١٩٩٠م','الأيديولوجيا وأجهزة الدولة الإيديولوجية'],
+ ['سارتر','١٩٠٥ — ١٩٨٠م','الوجود والعدم، الجزء الثالث · مسرحية على الحال'],
+ ['هايدغر','١٨٨٩ — ١٩٧٦م','دروب الغابة («عصر صورة العالم») · السؤال عن التقنية'],
+ ['موسكوفيتشي','١٩٢٥ — ٢٠١٤م','مقالة في التاريخ الإنساني للطبيعة'],
+ ['كونت','١٧٩٨ — ١٨٥٧م','دروس في الوضعية'],
+ ['هوسرل','١٨٥٩ — ١٩٣٨م','أزمة العلوم الأوروبية'],
+ ['هوركهايمر وأدورنو','القرن العشرون','جدل الأنوار'],
+ ['ليوتار','١٩٢٤ — ١٩٩٨م','حالة ما بعد الحداثة']
+];
+$('#rf-grid').innerHTML=REFS.map(r=>`<div class="rf-row"><span class="who">${r[0]}<i>${r[1]}</i></span><span class="works">${r[2]}</span></div>`).join('');
+
+/* ================= الحركة ================= */
+gsap.registerPlugin(ScrollTrigger);
+const lenis=new Lenis({duration:1.15,smoothWheel:!REDUCED});
+lenis.on('scroll',ScrollTrigger.update);
+gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+
+$$('[data-anchor]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=$(a.getAttribute('href'));if(t)lenis.scrollTo(t,{offset:-64,duration:1.4})}));
+$$('.ax-panel').forEach(p=>p.addEventListener('click',()=>{const t=$('#'+p.dataset.goto);if(t)lenis.scrollTo(t,{offset:-64,duration:1.4})}));
+
+function splitWords(el){
+ const nodes=[...el.childNodes];el.innerHTML='';const out=[];
+ nodes.forEach(n=>{
+  if(n.nodeType===3){
+   n.textContent.split(' ').forEach(w=>{
+    if(!w.trim()){el.appendChild(document.createTextNode(' '));return}
+    const s=document.createElement('span');s.className='w';s.style.opacity='.13';s.textContent=w;
+    el.appendChild(s);el.appendChild(document.createTextNode(' '));out.push(s);});
+  }else{
+   const s=document.createElement('span');s.className='w';s.style.opacity='.13';s.appendChild(n);
+   el.appendChild(s);el.appendChild(document.createTextNode(' '));out.push(s);}
+ });
+ return out;
+}
+function splitNameWords(el){
+ const words=el.textContent.trim().split(/\s+/);
+ el.innerHTML=words.map(w=>`<span class="w"><span class="wi">${w}</span></span>`).join(' ');
+ return $$('.wi',el);
+}
+
+/* اللودر */
+const lcols=$$('.l-col');const cnt={v:0};
+const intro=gsap.timeline({onComplete:()=>ScrollTrigger.refresh()});
+intro.to(cnt,{v:100,duration:2.2,ease:'power2.inOut',onUpdate:()=>{$('#l-num').textContent=AR(String(Math.round(cnt.v)).padStart(3,'0'))}})
+ .to('.l-aph',{y:-40,opacity:0,duration:.5},'-=.25')
+ .to(lcols,{scaleY:0,duration:.9,stagger:.09,ease:'power4.inOut',transformOrigin:'top'},'-=.1')
+ .set('#loader',{display:'none'});
+
+/* البطل */
+intro.from('.h-ar .ar-line',{yPercent:112,duration:1.1,ease:'power4.out'},'-=.55');
+intro.from('.h-line,.h-kicker,.h-sub,.h-meta,.h-frame',{opacity:0,y:16,duration:.8,stagger:.08},'-=.6');
+gsap.to('.h-cue .line',{scaleY:0,transformOrigin:'top',duration:1.4,repeat:-1,yoyo:true,ease:'power2.inOut'});
+gsap.to('.h-block',{y:-70,opacity:.4,scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:!0}});
+
+/* نهر الرغبة — خيوطُ حبر */
+(function(){
+ const cv=$('#river');if(!cv)return;const ctx=cv.getContext('2d');
+ let W,H,dpr=1;const P=[];
+ function rs(){dpr=Math.min(devicePixelRatio||1,2);W=cv.width=innerWidth*dpr;H=cv.height=innerHeight*dpr;cv.style.width=innerWidth+'px';cv.style.height=innerHeight+'px'}
+ rs();addEventListener('resize',rs);
+ const N=REDUCED?0:Math.min(230,Math.max(120,Math.floor(innerWidth/6)));
+ for(let i=0;i<N;i++)P.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,px:0,py:0,s:.5+Math.random()*1.5,t:Math.random()*Math.PI*2,h:Math.random()<.16});
+ let mx=-9e3,my=-9e3;
+ addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY},{passive:true});
+ (function draw(t){
+  ctx.clearRect(0,0,W,H);ctx.globalCompositeOperation='lighter';ctx.lineCap='round';
+  P.forEach(p=>{
+   p.px=p.x;p.py=p.y;
+   p.x+=p.s*.85;
+   p.y+=Math.sin(t*.0011+p.t)*.65+Math.sin(p.y*.004+p.t*1.7)*.28;
+   const dx=p.x-mx,dy=p.y-my,d2=dx*dx+dy*dy;
+   if(d2<30000&&d2>1){p.x+=dx/Math.sqrt(d2)*2.4;p.y+=dy/Math.sqrt(d2)*2.4}
+   if(p.x>innerWidth+24){p.x=-14;p.px=p.x;p.py=p.y}
+   if(p.y>innerHeight+16)p.y=-12;if(p.y<-16)p.y=innerHeight+12;
+   ctx.beginPath();ctx.moveTo(p.px*dpr,p.py*dpr);ctx.lineTo(p.x*dpr,p.y*dpr);
+   ctx.strokeStyle=p.h?'rgba(193,39,45,.5)':'rgba(230,223,205,.20)';
+   ctx.lineWidth=(p.h?1.5:.9)*dpr;ctx.stroke();});
+  requestAnimationFrame(draw)})(0);
+})();
+
+/* الكشف — كلمةً كلمة */
+$$('[data-scrub]').forEach(el=>{const ws=splitWords(el);gsap.to(ws,{opacity:1,stagger:.02,ease:'none',
+ scrollTrigger:{trigger:el,start:'top 84%',end:'bottom 46%',scrub:.6}})});
+$$('.part-head').forEach(h=>{
+ gsap.from($('.ar-line',h),{yPercent:112,duration:1,ease:'power4.out',scrollTrigger:{trigger:h,start:'top 80%'}});
+ gsap.from($('.p-no',h),{opacity:0,x:30,duration:.7,scrollTrigger:{trigger:h,start:'top 85%'}});
+ gsap.from($('.p-sub',h),{opacity:0,y:18,duration:.9,scrollTrigger:{trigger:h,start:'top 78%'}});});
+$$('.dossier').forEach(d=>{
+ const ws=splitNameWords($('.d-name',d));
+ gsap.from(ws,{yPercent:112,duration:.9,stagger:.07,ease:'power4.out',scrollTrigger:{trigger:d,start:'top 78%'}});
+ gsap.from($$('.d-text p, .d-essence, .d-side, .d-meta',d),{y:34,opacity:0,duration:.9,stagger:.09,ease:'power3.out',scrollTrigger:{trigger:d,start:'top 72%'}});
+ gsap.to($('.slash',d),{scaleX:1,duration:1.1,ease:'power3.inOut',scrollTrigger:{trigger:d,start:'top 85%'}});});
+$$('.xcard').forEach(c=>{gsap.from($('.xc-head',c),{y:22,opacity:0,duration:.6,ease:'power3.out',scrollTrigger:{trigger:c,start:'top 94%'}})});
+$$('.nb-paper .nb-part,.nb-paper .nb-row,.nb-paper .nb-part-sub').forEach((r,i)=>gsap.from(r,{x:60,opacity:0,duration:.7,delay:(i%5)*.05,ease:'power3.out',scrollTrigger:{trigger:r,start:'top 90%'}}));
+gsap.from('.nb-paper',{y:80,opacity:0,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:'#notebook',start:'top 70%'}});
+gsap.from('.rf-row',{y:20,opacity:0,duration:.55,stagger:.03,ease:'power3.out',scrollTrigger:{trigger:'#refs',start:'top 75%'}});
+gsap.to('.it-ar',{y:-90,scrollTrigger:{trigger:'#interlude',start:'top bottom',end:'bottom top',scrub:!0}});
+gsap.from('.qs',{y:26,opacity:0,duration:.8,stagger:.12,ease:'power3.out',scrollTrigger:{trigger:'.qstrip',start:'top 85%'}});
+
+/* السجل + الشبح */
+$$('.rg-row').forEach((r,i)=>gsap.from(r,{y:24,opacity:0,duration:.6,delay:Math.min(i*.03,.5),ease:'power3.out',scrollTrigger:{trigger:r,start:'top 94%'}}));
+(function(){const ghost=$('#reg-ghost');if(!ghost)return;
+ $$('.rg-row').forEach(row=>{
+  row.addEventListener('mouseenter',()=>{ghost.textContent=row.dataset.g||'';gsap.to(ghost,{opacity:.07,duration:.35})});
+  row.addEventListener('mouseleave',()=>gsap.to(ghost,{opacity:0,duration:.35}));});})();
+
+/* المحور المثبت أفقياً — مصحح الاتجاه من اليمين إلى اليسار */
+(function(){
+ const trk=$('#ax-track'),pin=$('#axes .ax-pin');
+ if(!trk||!pin)return;
+ const dist=()=>Math.max(0,trk.scrollWidth-innerWidth+innerWidth*.06);
+ gsap.to(trk,{x:()=>dist(),ease:'none',
+  scrollTrigger:{trigger:pin,start:'top top',end:()=>'+='+dist(),pin:true,scrub:1,invalidateOnRefresh:true,anticipatePin:1,
+   onUpdate:s=>gsap.set('#ax-bar',{scaleX:s.progress})}});
+})();
+
+/* شريط التقدم */
+gsap.to('#progress',{scaleX:1,ease:'none',scrollTrigger:{trigger:document.body,start:'top top',end:'bottom bottom',scrub:!0}});
+
+/* المؤشر */
+(function(){const dot=$('.c-dot'),ring=$('.c-ring'),lab=$('.c-label');let x=0,y=0,rx=0,ry=0;
+ addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;gsap.set(dot,{x,y})},{passive:true});
+ gsap.ticker.add(()=>{rx+=(x-rx)*.12;ry+=(y-ry)*.12;gsap.set(ring,{x:rx,y:ry})});
+ document.addEventListener('mouseover',e=>{const t=e.target;
+  if(t.closest('a,.ax-panel,button,#h-launch')){gsap.to(ring,{scale:1,opacity:1,duration:.3})}
+  else{gsap.to(ring,{scale:.35,opacity:0,duration:.3})}
+  const c=t.closest('[data-cursor]')?.dataset.cursor;lab.textContent=c||'';
+  gsap.to(lab,{opacity:c?1:0,y:c?-34:-24,duration:.25});});})();
+
+/* البطاقاتُ القابلةُ للتوسيع */
+function openCard(c){if(c.classList.contains('open'))return;
+ c.classList.add('open');$('.xc-head',c).setAttribute('aria-expanded','true');
+ gsap.to($('.xc-body',c),{height:'auto',duration:.75,ease:'power3.inOut',
+  onComplete:()=>{gsap.set($('.xc-body',c),{height:'auto'});ScrollTrigger.refresh()}});}
+function closeCard(c){if(!c.classList.contains('open'))return;
+ c.classList.remove('open');$('.xc-head',c).setAttribute('aria-expanded','false');
+ gsap.to($('.xc-body',c),{height:0,duration:.55,ease:'power3.inOut',onComplete:()=>ScrollTrigger.refresh()});}
+$$('.xc-head').forEach(h=>h.addEventListener('click',()=>{const c=h.closest('.xcard');c.classList.contains('open')?closeCard(c):openCard(c)}));
+$$('.xc-group').forEach(g=>{const btn=$('.xc-all',g);if(!btn)return;let open=false;
+ btn.addEventListener('click',()=>{open=!open;$$('.xcard',g).forEach(c=>open?openCard(c):closeCard(c));
+  btn.textContent=open?'أغلِقِ الملفاتِ كلَّها':'افتحِ الملفاتِ كلَّها'});});
+/* صفوفُ السجل: تنزلُ إلى الملف، وتفتحُ البطاقةَ المطوية */
+$$('.rg-row').forEach(row=>row.addEventListener('click',e=>{
+ e.preventDefault();const t=$(row.getAttribute('href'));if(!t)return;
+ lenis.scrollTo(t,{offset:-70,duration:1.4,onComplete:()=>{if(t.classList.contains('xcard'))openCard(t)}});}));
+
+/* ================= هِرمِس — محرِّكُ القاموس ================= */
+const hPanel=$('#h-panel'),hMsgs=$('#h-msgs'),hBadge=$('#h-badge');let hOpen=false,hBooted=false;
+function addMsg(cls,html){const d=document.createElement('div');d.className=cls;d.innerHTML=html;hMsgs.appendChild(d);hMsgs.scrollTop=hMsgs.scrollHeight;return d}
+function botHead(t){return '<div class="m-head">'+t+'</div>'}
+function answer(entry){
+ const rel=LEX.filter(e=>e.c===entry.c&&e.ar!==entry.ar).sort(()=>.5-Math.random()).slice(0,3);
+ const m=addMsg('m-bot',botHead('هِرمِس · '+CATS[entry.c])+'<div class="m-body"><span class="js-txt"></span></div>');
+ const txt=$('.js-txt',m);const full=entry.d+'<span class="arx">'+entry.ar+' · '+entry.lat+'</span>';
+ let i=0;const caret='<span class="caret"></span>';
+ (function type(){if(i<=full.length){txt.innerHTML=full.slice(0,i)+caret;i+=3;setTimeout(type,10)}
+  else{txt.innerHTML=full;
+   const act=document.createElement('div');act.className='m-actions';
+   act.innerHTML=rel.map(r=>'<button class="chip" data-term="'+r.ar+'">'+r.ar+'</button>').join('');
+   m.appendChild(act);hMsgs.scrollTop=hMsgs.scrollHeight}})();
+}
+function norm(s){return(s||'').toLowerCase().replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[^\p{L}\p{N}\s]/gu,'').trim()}
+function findTerm(q){const n=norm(q);if(!n)return null;let best=null,bs=0;
+ LEX.forEach(e=>{const an=norm(e.ar),ln=norm(e.lat),dn=norm(e.d);let s=0;
+  if(an===n)s=100;else if(an.startsWith(n)||ln.startsWith(n))s=80;
+  else if(an.includes(n)||ln.includes(n))s=60;else if(dn.includes(n))s=35;
+  n.split(' ').forEach(w=>{if(w.length>2&&(an.includes(w)||ln.includes(w)))s=Math.max(s,45)});
+  if(s>bs){bs=s;best=e}});return bs>=35?best:null}
+function ask(q,cat){if(!q.trim())return;addMsg('m-user',q.replace(/</g,'&lt;'));
+ const t=findTerm(q);
+ setTimeout(()=>{const ty=addMsg('m-bot',botHead('هِرمِس')+'<div class="m-typing"><i></i><i></i><i></i></div>');
+  setTimeout(()=>{ty.remove();
+   if(t)answer(t);
+   else{
+    const pool=cat&&CATS[cat]?LEX.filter(e=>e.c===cat):LEX;
+    const list=pool.slice().sort(()=>.5-Math.random()).slice(0,4);
+    const intro='هذا المفتاحُ ليس في قاموسي بعد — لكن عندي كنوزاً غيره: الرغبةَ والماهيةَ والكوناتوس، والأنومي والعصبيةَ والإرادةَ العامة، والتأطيرَ والعالمَ المعاش. سمِّ مصطلحاً، أو اضغط مفتاحاً:';
+    addMsg('m-bot',botHead('هِرمِس · القاموس')+'<div class="m-body">'+intro+'</div><div class="m-actions">'+list.map(r=>'<button class="chip" data-term="'+r.ar+'">'+r.ar+'</button>').join('')+'</div>');}
+  },700)},400)}
+function bootHermes(){if(hBooted)return;hBooted=true;
+ addMsg('m-bot',botHead('هِرمِس · قاموس الأرشيف')+'<div class="m-body">أهلاً. أنا هِرمِس، حافظُ قاموسِ هذا الأرشيف — كلُّ مصطلحٍ صعبٍ من الوحدتينِ معرَّفاً على طريقةِ الدروس. اسألني بالعربية: ما الكوناتوس؟ ما الإرادةُ العامة؟ ما العصبية؟ ما التأطير؟ ومصطلحٌ إن قاومَك في أيِّ ملفٍّ، فاضغطْ ختمَهُ وأجبُك.</div>');}
+function openH(){hOpen=true;hPanel.style.display='flex';bootHermes();hBadge.classList.remove('on');
+ gsap.fromTo(hPanel,{y:18,opacity:0},{y:0,opacity:1,duration:.35,ease:'power3.out'});$('#h-in').focus()}
+function closeH(){hOpen=false;gsap.to(hPanel,{y:18,opacity:0,duration:.25,onComplete:()=>hPanel.style.display='none'})}
+$('#h-launch').onclick=openH;$('#h-close').onclick=closeH;$('#h-open-top').onclick=openH;
+setTimeout(()=>{if(!hOpen)hBadge.classList.add('on')},7000);
+$('#h-form').addEventListener('submit',e=>{e.preventDefault();const v=$('#h-in').value;$('#h-in').value='';ask(v)});
+const chips=['الرغبة','الكوناتوس','الأنومي','العصبية','الإرادة العامة','التأطير'];
+$('#h-chips').innerHTML=chips.map(c=>'<button class="chip" data-term="'+c+'">'+c+'</button>').join('');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-term]');if(!b)return;
+ if(!hOpen)openH();
+ ask(b.dataset.term,null);
+ hMsgs.scrollTop=hMsgs.scrollHeight;});
+ScrollTrigger.refresh();
+</script>
+<script>
+/* درءُ الفشل — لا يمكن للودر أن يحبسَ الأرشيف */
+setTimeout(function(){var l=document.getElementById('loader');
+ if(l&&getComputedStyle(l).display!=='none')l.style.display='none';},9000);
+</script>
+</body>
+</html>
